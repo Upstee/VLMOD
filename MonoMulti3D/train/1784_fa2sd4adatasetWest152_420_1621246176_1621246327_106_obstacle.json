@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_106_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7019588345723653, 401.285095, 295.07373, 496.539642, 372.755645, 1.382292, 1.707847, 4.287341, -13.3289720152, -5.02556226778, 67.963472775, 1.50829715622, 'white']",
+                "['car', 0, 0, -1.0464361580153037, 938.550354, 347.881165, 1104.546997, 446.03479, 1.370122, 1.461066, 4.213747, 0.63423087698, -2.8222987832, 55.9992621063, -1.03511094162, 'white']",
+                "['car', 0, 1, 4.523286895514748, 1375.668823, 808.898132, 1683.750488, 1053.155029, 0.697046, 1.741112, 4.215002, 4.38110509021, 3.08197436907, 23.1598680759, 4.71024567361, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_106_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have lengths ranging from approximately 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.040134902734395794, 40.253391, 405.308197, 326.971348, 517.912598, 1.356892, 2.453975, 4.572172, -13.8901474319, -1.25252885887, 47.7543526381, -0.242921730598, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246176_1621246327_106_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "place : left",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located on the left side and have a black appearance, are approximately 3.9 to 4.3 meters in length.",
+            "label_3": [
+                "['van', 0, 1, -0.2894406795334262, 455.958527, 382.002319, 707.885804, 499.2117, 1.541174, 1.706156, 4.057276, -7.27236598747, -1.56710750081, 49.0787751738, -0.436547672122, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

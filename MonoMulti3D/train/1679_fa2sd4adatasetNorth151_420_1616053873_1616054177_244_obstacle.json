@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_244_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "distance : 72.9 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located approximately 72.9 meters away in the top left area and are facing me, have a width ranging from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.937347449371889, 39.868534, 261.939636, 148.2663, 332.669189, 1.396615, 1.308887, 4.209309, -23.4981199147, -6.39634299644, 60.9044036711, 1.56912490239, 'white']",
+                "['car', 0, 0, 1.8832888625537991, 175.86618, 256.001892, 279.190795, 324.580933, 1.383963, 1.486777, 4.232941, -20.1723688646, -6.72522381113, 62.0831758076, 1.56912490239, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_244_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "appearance : silver-grey",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance and facing me, have a width ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.8328299033830548, 302.237152, 237.73439, 392.597687, 321.118377, 1.76712, 1.240382, 4.67695, -16.8920124955, -6.89075949471, 62.564708133, 1.56912490239, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_244_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me",
+                "place : top left",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing me and located at the top left of the scene with a black appearance, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7528764431018464, 506.40274, 178.002197, 560.495788, 221.427017, 1.454207, 1.492583, 4.247062, -17.4388018319, -14.1018498964, 93.8337005549, 1.56912490239, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_88_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles located at the bottom left of the scene, which have a length ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.3774442573138717, 249.729797, 634.776672, 524.66394, 893.717285, 1.158136, 1.802583, 4.291522, -5.39081779475, 2.29723189711, 21.9610240627, -1.61815680967, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_88_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are identified as cars, have a length ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 1, 0, 3.3640901234372294, 0.0, 402.947144, 41.448101, 504.133454, 1.092568, 2.070464, 4.120403, -17.4684674825, -1.28508476631, 36.6751772537, 2.91957984789, 'black']",
+                "['car', 0, 0, 4.536884042150156, 397.232086, 458.776489, 553.028747, 605.882019, 1.114963, 1.457545, 4.253501, -6.82895112608, -0.0021218070755, 31.9014023233, 4.32600241912, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053261_1616053566_88_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "appearance : black",
+                "place : left",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are black in appearance, located on the left side, and facing sideways towards me, have a height ranging approximately from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 1, 0, 3.3640901234372294, 0.0, 402.947144, 41.448101, 504.133454, 1.092568, 2.070464, 4.120403, -17.4684674825, -1.28508476631, 36.6751772537, 2.91957984789, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

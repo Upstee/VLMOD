@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613716687_1613719672_55_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : bottom",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene and identified as vans, have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.601718126616289, 1062.727295, 649.953186, 1292.590454, 901.612488, 0.922195, 1.751301, 4.742054, 2.00490249382, 2.14302486542, 21.9463009504, 4.69282016743, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613716687_1613719672_55_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and have a white appearance, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5235840088169206, 731.768982, 676.256714, 926.568909, 888.651795, 0.72593, 1.729361, 4.204828, -1.28322260184, 2.16413653579, 22.2089347324, -1.58129940432, 'white']",
+                "['car', 0, 0, 2.832256578237326, 1744.488159, 167.526367, 1841.025024, 203.701919, 1.378382, 1.825235, 3.774022, 38.5847405108, -16.6740841014, 102.239156348, 3.19312698125, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613716687_1613719672_55_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging approximately from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.8462764720565397, 1550.629761, 138.823654, 1644.590943, 172.361038, 1.651868, 1.825187, 5.046354, 37.8747785807, -23.1669520135, 131.343031523, 3.12702539021, 'white']",
+                "['car', 0, 0, 2.832256578237326, 1744.488159, 167.526367, 1841.025024, 203.701919, 1.378382, 1.825235, 3.774022, 38.5847405108, -16.6740841014, 102.239156348, 3.19312698125, 'white']",
+                "['car', 0, 1, 2.0091265256202435, 1739.319336, 207.989075, 1833.930664, 255.294144, 1.330978, 2.009919, 3.303581, 30.3435275587, -11.5005253901, 80.9512090243, 2.36775449232, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_202_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 100.9 m",
+                "place : top right",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located approximately 100 meters away in the top right area and have a black appearance, range in height from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.9614373018553373, 1513.46521, 290.511536, 1703.24707, 352.206971, 1.176746, 1.818418, 4.250206, 15.5812670661, -4.89798532543, 67.9491055743, 3.1868482682, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_202_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.946844373141627, 1409.132202, 329.052551, 1633.323608, 412.949646, 1.326348, 1.851806, 4.097559, 10.9756382188, -2.892104643, 55.6157205037, 3.14168841253, 'white']",
+                "['car', 0, 0, 2.8530382096154234, 1697.669067, 333.463776, 1919.0, 417.909211, 1.333978, 1.92457, 3.836516, 16.8297888151, -2.8127901605, 55.8160958831, 3.14589087938, 'white']",
+                "['car', 2, 0, -1.4709019776398893, 362.989655, 818.66864, 659.112366, 1079.0, 1.196034, 1.714797, 4.200014, -3.31542347024, 3.52992986446, 20.4654717727, -1.63150751858, 'white']",
+                "['car', 0, 1, 2.9184782521744417, 1544.441895, 308.567383, 1749.379029, 384.529267, 1.328739, 1.942534, 4.051669, 14.9614531118, -3.7811485371, 61.5552779075, 3.15691191084, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_202_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a width ranging from approximately 2.4 to 2.8 meters.",
+            "label_3": [
+                "['truck', 0, 0, 2.7779112559470414, 1893.565063, 250.179688, 1919.0, 392.750275, 2.541061, 2.572996, 10.041077, 25.8860378069, -3.69110119068, 61.2000794852, 3.17806454845, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

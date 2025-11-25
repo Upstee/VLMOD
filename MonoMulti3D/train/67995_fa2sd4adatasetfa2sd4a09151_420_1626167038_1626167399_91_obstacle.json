@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67995_fa2sd4adatasetfa2sd4a09151_420_1626167038_1626167399_91_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "occlusion : no occluded",
+                "place : top right",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and located in the top right of the scene, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7749589708116797, 1648.110718, 268.30423, 1829.276856, 326.741577, 1.378738, 1.881884, 4.51556, 22.3865652123, -6.86629019002, 63.6284906764, 3.11326529301, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67995_fa2sd4adatasetfa2sd4a09151_420_1626167038_1626167399_91_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "objectName : car",
+                "appearance : yellow-orange",
+                "distance : 134.9 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are yellow-orange cars facing away from me and located within approximately 135 meters, have a length ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.580446865743992, 956.218079, 180.160141, 997.89148, 215.863403, 1.444724, 1.589195, 4.251347, 0.344201764668, -17.3257222327, 111.704467378, 4.58352821677, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67995_fa2sd4adatasetfa2sd4a09151_420_1626167038_1626167399_91_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7749589708116797, 1648.110718, 268.30423, 1829.276856, 326.741577, 1.378738, 1.881884, 4.51556, 22.3865652123, -6.86629019002, 63.6284906764, 3.11326529301, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

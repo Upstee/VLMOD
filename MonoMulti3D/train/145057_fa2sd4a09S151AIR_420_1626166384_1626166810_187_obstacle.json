@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_187_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "distance : 135.1 m",
+                "facing_direction : side facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are approximately 135 meters away and are side facing me, have an object name of car and a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.190204506578247, 1297.036377, 155.819458, 1384.680786, 192.35968, 1.824637, 1.96031, 4.812959, 22.26388519, -21.5636674777, 130.805356724, 0.358795083542, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_187_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "objectName : car",
+                "place : top",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars located on the top, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.549366689499932, 951.819153, 267.859009, 1043.047119, 361.448975, 1.78772, 1.680163, 4.092818, 0.654954998672, -5.35171236813, 55.8002305571, 4.56110364681, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_187_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 134.4 m",
+                "place : top",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located approximately 134.4 meters away, positioned at the top, not occluded, and identified as cars, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.8863766639470716, 837.340332, 312.643219, 1003.289307, 395.136292, 1.208121, 1.172903, 4.5244, -1.17676028539, -4.0816227359, 49.2865998992, 0.862505332643, 'black']",
+                "['car', 0, 0, -1.5645075249292213, 923.128479, 223.748611, 974.579041, 272.144775, 1.315658, 1.836197, 4.115258, -0.76590150464, -10.5801648063, 80.1658821643, -1.57406119267, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

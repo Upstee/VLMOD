@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_182_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "occlusion : partially occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located at the top, have heights ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.681192935000187, 987.492981, 101.992409, 1015.585144, 132.026062, 1.817286, 1.84153, 4.176338, 4.59700547942, -26.6467316791, 193.844212693, 4.70490343903, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_182_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.681192935000187, 987.492981, 101.992409, 1015.585144, 132.026062, 1.817286, 1.84153, 4.176338, 4.59700547942, -26.6467316791, 193.844212693, 4.70490343903, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_182_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are cars located on the top, have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.681192935000187, 987.492981, 101.992409, 1015.585144, 132.026062, 1.817286, 1.84153, 4.176338, 4.59700547942, -26.6467316791, 193.844212693, 4.70490343903, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

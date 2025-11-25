@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_3_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6622787714373959, 156.337082, 270.298492, 276.400665, 351.814392, 1.172222, 2.078562, 4.261458, -16.0698436169, -4.4931074892, 60.0708232033, 1.40088457585, 'black']",
+                "['car', 0, 1, 1.690644379490793, 75.006348, 232.680313, 188.097458, 315.527771, 1.437244, 2.038197, 4.230936, -19.8411553118, -5.7376955907, 66.5472888234, 1.40088457585, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_3_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and not occluded, have a width ranging from approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 2, 0, 1.8901482902285918, 0.0, 213.333328, 35.616665, 281.124939, 1.42918, 2.242017, 4.154601, -27.8768651621, -7.56727390421, 78.1614131164, 1.54755474402, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_3_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 69.7 m",
+                "place : top left",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are located approximately 70 meters away in the top left area and are facing me, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 2, 0, 1.719528103272943, 0.0, 267.909393, 110.605431, 356.965576, 1.291684, 2.064071, 4.259827, -19.4639067067, -4.31862448026, 59.0021608839, 1.40088457585, 'yellow-orange']",
+                "['car', 0, 1, 1.690644379490793, 75.006348, 232.680313, 188.097458, 315.527771, 1.437244, 2.038197, 4.230936, -19.8411553118, -5.7376955907, 66.5472888234, 1.40088457585, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

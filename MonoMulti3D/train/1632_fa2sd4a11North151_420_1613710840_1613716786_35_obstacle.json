@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_35_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "distance : 76.4 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are approximately 76.4 meters away and facing away from me, have a height ranging from 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.663790035148722, 443.039032, 461.674377, 577.7146, 601.145629, 0.986296, 1.661055, 4.24482, -6.25885413672, -0.07051610525, 31.6085766838, 4.46830745334, 'black']",
+                "['car', 0, 1, 4.379721231953331, 329.899109, 409.782349, 482.169953, 526.930909, 1.118283, 1.12572, 4.177711, -8.96073907451, -1.05316729026, 36.5397711228, 4.13923464548, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_35_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : blue"
+            ],
+            "public_description": "Vehicles, which are blue in appearance, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.522647222387346, 1323.983276, 229.787338, 1389.63208, 283.369659, 1.32154, 1.376638, 4.281904, 14.1333145122, -9.29880452867, 74.4539870916, 4.71024138112, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_35_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "distance : 59.7 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 60 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.379721231953331, 329.899109, 409.782349, 482.169953, 526.930909, 1.118283, 1.12572, 4.177711, -8.96073907451, -1.05316729026, 36.5397711228, 4.13923464548, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

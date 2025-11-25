@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62531_fa2sd4a13East154_420_1625814455_1625815202_251_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : bottom",
+                "appearance : blue",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles at the bottom, which are blue and facing away from me, have a height of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.5249356146657507, 564.341064, 838.182434, 922.204101, 1079.0, 1.57951, 1.974254, 4.484742, -1.49210541101, 4.21574439114, 14.6547439044, -1.62640317784, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62531_fa2sd4a13East154_420_1625814455_1625815202_251_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.9385819863598233, 1491.370972, 168.920166, 1620.704346, 219.783752, 1.600494, 1.954949, 4.257171, 20.9715768149, -11.0089405041, 80.6828044598, 3.19288094041, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62531_fa2sd4a13East154_420_1625814455_1625815202_251_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 93.3 m",
+                "place : top",
+                "facing_direction : facing away from me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are approximately within 93.3 meters, are positioned at the top and facing away from me, with a black appearance, and have a length ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.67742023283637, 823.155762, 148.287003, 875.498352, 207.082108, 1.852345, 1.883693, 4.279181, -5.52288997347, -12.26683799, 85.8355351092, 4.61316610678, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.237993,0.000000,988.987324,0,0.000000,2318.340597,533.580284,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01348769,-0.9796463,-0.2002777,6.88772010803"
+        }
+    ]
+]

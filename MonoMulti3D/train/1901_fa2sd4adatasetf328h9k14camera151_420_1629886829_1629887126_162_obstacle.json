@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_162_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "place : top left",
+                "occlusion : partially occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, partially occluded, and have a white appearance, are approximately 3.9 to 4.3 meters in length.",
+            "label_3": [
+                "['car', 0, 1, 1.831349223586799, 125.508385, 169.21962, 189.881012, 210.052719, 1.094327, 1.162032, 4.146719, -28.9299105851, -11.9790791126, 99.9364612972, 1.54956872425, 'white']",
+                "['car', 0, 1, 1.7869957458116985, 145.232986, 211.836395, 243.642517, 278.79248, 1.295245, 1.592067, 4.234177, -20.2638547127, -7.18833191569, 73.4807949517, 1.51791310622, 'white']",
+                "['car', 2, 1, 1.8488232144840564, 0.0, 250.404694, 44.121025, 319.491486, 1.11605, 1.420721, 4.253357, -23.1187174833, -5.59229230134, 65.9442801105, 1.51163216612, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_162_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are not occluded, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 2, 0, 1.8041271105178414, 0.0, 277.783142, 97.086624, 369.095795, 1.345585, 1.938877, 4.212022, -19.8926516402, -4.08244107364, 59.1408198668, 1.47965434329, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_162_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles which are facing me and have a black appearance, with a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7707257283712472, 147.158234, 252.701599, 275.102936, 354.094635, 1.622019, 1.825309, 4.102679, -16.1604654236, -4.42435526548, 60.0291754286, 1.50775018979, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_168_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length ranging from approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.9644698305357426, 1395.96875, 315.452972, 1611.074219, 390.936554, 1.298274, 1.467965, 4.279196, 11.2922798396, -3.48090911217, 59.0732894598, 3.15334834236, 'white']",
+                "['car', 0, 0, 4.702608901435773, 717.351318, 133.176743, 751.799621, 166.929963, 1.604934, 1.909499, 4.253815, -13.6598209055, -20.9892183072, 156.757763694, 4.61568878483, 'white']",
+                "['car', 0, 1, 1.7615258266900902, 587.833069, 169.659088, 643.947632, 234.038467, 2.015301, 1.298918, 4.320347, -13.5139756127, -11.6333349896, 104.050827777, 1.63237020908, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_168_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 77.4 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 77 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.9644698305357426, 1395.96875, 315.452972, 1611.074219, 390.936554, 1.298274, 1.467965, 4.279196, 11.2922798396, -3.48090911217, 59.0732894598, 3.15334834236, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_168_obstacle.json",
+            "public_properties": [
+                "length : 3.4 to 3.8 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are facing sideways towards me, have a length of approximately 3.4 to 3.8 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.8618130866951, 1724.051392, 332.98999, 1919.0, 419.878784, 1.397762, 1.663353, 3.56968, 17.1072281517, -2.74445820176, 55.4742164405, 3.16094158274, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

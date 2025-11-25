@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_60_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a white appearance, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.6383256539116684, 696.706116, 147.663651, 741.668335, 205.473816, 2.467508, 1.828781, 8.245548, -13.4986735106, -18.9001974228, 117.732273495, 1.52416846928, 'white']",
+                "['car', 0, 1, 1.5848248468591886, 679.439514, 224.254822, 732.955139, 270.678864, 1.228135, 1.849782, 4.292097, -9.5611437924, -10.508600175, 79.2260438094, 1.46472382609, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_60_obstacle.json",
+            "public_properties": [
+                "height : 2.3 to 2.7 m",
+                "occlusion : no occluded",
+                "distance : 29.6 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and are located within approximately 30 meters, have heights ranging from 2.3 to 2.7 meters.",
+            "label_3": [
+                "['bus', 0, 0, -1.5473111769646315, 785.854614, 331.645721, 1034.411865, 729.916687, 2.461853, 2.591361, 13.047893, -0.629898933298, 0.147506210875, 29.5827903025, -1.56860070909, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_60_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.647989913130914, 1037.89917, 293.402832, 1117.416138, 355.512207, 0.978591, 1.722209, 4.330458, 2.68906039903, -5.45120675387, 55.2570065838, 4.69661615608, 'black']",
+                "['car', 0, 1, 1.615614317968786, 734.711975, 182.447632, 776.520264, 226.044953, 1.638131, 1.757358, 4.253818, -10.093015051, -15.5232783624, 102.836672549, 1.5177815767, 'black']",
+                "['car', 0, 0, 4.4269020152532015, 448.275177, 351.68573, 583.958191, 440.879822, 1.029258, 1.472021, 4.414484, -9.17651322293, -2.86713798341, 43.8732052575, 4.22071461696, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

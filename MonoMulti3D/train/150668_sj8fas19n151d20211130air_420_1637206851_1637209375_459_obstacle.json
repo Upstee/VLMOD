@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_459_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "place : right",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are cars located on the right side and facing me, have a width ranging approximately from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.0298288617923497, 1228.907227, 353.966949, 1485.313477, 459.818817, 1.558287, 1.911999, 4.377643, 7.58704582875, -1.42696533761, 50.1883303395, 3.17986434594, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_459_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "appearance : yellow-orange",
+                "place : right",
+                "objectName : car",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance, located on the right side, and facing sideways towards me, have a height ranging approximately from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.0298288617923497, 1228.907227, 353.966949, 1485.313477, 459.818817, 1.558287, 1.911999, 4.377643, 7.58704582875, -1.42696533761, 50.1883303395, 3.17986434594, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_459_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a length ranging from approximately 4.2 to 4.6 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 3.0298288617923497, 1228.907227, 353.966949, 1485.313477, 459.818817, 1.558287, 1.911999, 4.377643, 7.58704582875, -1.42696533761, 50.1883303395, 3.17986434594, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

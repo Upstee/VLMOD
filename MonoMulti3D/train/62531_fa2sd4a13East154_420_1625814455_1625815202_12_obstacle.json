@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62531_fa2sd4a13East154_420_1625814455_1625815202_12_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "place : top",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the top of the scene, are cars with a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.622007853491002, 676.649597, 221.355972, 749.366089, 278.663116, 1.048493, 1.748879, 4.299795, -7.59409771237, -6.8656209414, 60.2216158819, 1.49656744538, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62531_fa2sd4a13East154_420_1625814455_1625815202_12_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 48.1 m",
+                "place : top",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located approximately 48 meters away at the top of the scene and are not occluded, are cars with lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.582839755547677, 770.968262, 271.644531, 863.231385, 362.637176, 1.31128, 1.46435, 4.249636, -3.8031530498, -3.84689589034, 47.7754203649, 4.50340246341, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62531_fa2sd4a13East154_420_1625814455_1625815202_12_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : blue",
+                "occlusion : no occluded",
+                "place : top",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are blue in appearance, not occluded, located at the top, and identified as cars, have lengths ranging from approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.622007853491002, 676.649597, 221.355972, 749.366089, 278.663116, 1.048493, 1.748879, 4.299795, -7.59409771237, -6.8656209414, 60.2216158819, 1.49656744538, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.237993,0.000000,988.987324,0,0.000000,2318.340597,533.580284,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01348769,-0.9796463,-0.2002777,6.88772010803"
+        }
+    ]
+]

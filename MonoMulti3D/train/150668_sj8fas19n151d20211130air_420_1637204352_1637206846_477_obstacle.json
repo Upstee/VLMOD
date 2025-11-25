@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_477_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 111.8 m",
+                "facing_direction : facing me",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located approximately 111.8 meters away, are facing me and positioned at the top, with widths ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.613438039617239, 757.274109, 264.753174, 838.306824, 344.626221, 1.478123, 1.842809, 4.241592, -3.44542538623, -4.74399980864, 69.6773182767, 1.56402997675, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_477_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6479244100011037, 862.579041, 176.891769, 911.53949, 219.939254, 1.35504, 1.632669, 4.375229, -1.94374542782, -12.0573825028, 111.167288378, 1.63044132292, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_477_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 69.9 m",
+                "place : center",
+                "facing_direction : facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are approximately 69.9 meters away, located at the center, facing me, and appearing black, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 1, 2.021566539392552, 540.908081, 468.174164, 788.59491, 670.864624, 1.519368, 1.154896, 4.612653, -3.2785234093, 1.07804134419, 34.4729120001, 1.92674739153, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

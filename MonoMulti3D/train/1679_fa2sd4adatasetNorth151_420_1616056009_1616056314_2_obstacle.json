@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_2_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : black",
+                "facing_direction : facing me",
+                "distance : 75.0 m"
+            ],
+            "public_description": "Vehicles, which are black in appearance, are facing me and are located within approximately 75 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.927889193241283, 56.024872, 280.658966, 181.3181, 364.875946, 1.413243, 1.345968, 4.277993, -19.8298750829, -4.89987549314, 53.0057326753, 1.56990067298, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_2_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 75.0 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 75 meters, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.927889193241283, 56.024872, 280.658966, 181.3181, 364.875946, 1.413243, 1.345968, 4.277993, -19.8298750829, -4.89987549314, 53.0057326753, 1.56990067298, 'black']",
+                "['car', 0, 0, 1.8651789279000335, 215.827728, 275.797089, 328.590881, 356.472046, 1.37318, 1.402179, 4.296975, -16.3987840738, -5.16711455123, 53.9131856064, 1.56990067298, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_2_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "place : top left",
+                "distance : 75.0 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded, located in the top left of the scene, approximately within 75 meters, and facing me, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.927889193241283, 56.024872, 280.658966, 181.3181, 364.875946, 1.413243, 1.345968, 4.277993, -19.8298750829, -4.89987549314, 53.0057326753, 1.56990067298, 'black']",
+                "['car', 0, 0, 1.8651789279000335, 215.827728, 275.797089, 328.590881, 356.472046, 1.37318, 1.402179, 4.296975, -16.3987840738, -5.16711455123, 53.9131856064, 1.56990067298, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

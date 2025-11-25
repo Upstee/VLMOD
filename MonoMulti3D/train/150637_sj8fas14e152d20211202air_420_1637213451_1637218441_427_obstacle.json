@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_427_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "occlusion : no occluded",
+                "distance : 76.2 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and are located within approximately 76.2 meters, have a height ranging from 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4943958940908415, 792.923157, 614.646057, 996.429993, 832.509277, 0.743047, 1.669877, 4.414095, -0.604832992073, 1.89969412209, 21.9871901921, -1.52189738447, 'black']",
+                "['car', 2, 0, -1.4288607527234212, 553.599915, 902.558105, 966.123963, 1079.0, 0.726179, 1.897191, 4.806534, -1.09737168856, 3.73156742668, 14.1666485503, -1.50616800703, 'dark-brown']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_427_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.4019080474604095, 433.3685, 177.321884, 582.765442, 245.11261, 1.883837, 1.955741, 4.461443, -15.3748812675, -9.82147982362, 73.9341790601, 3.19687658998, 'white']",
+                "['car', 1, 0, 2.7605944744692845, 1863.417358, 163.743362, 1919.0, 208.55101, 1.15594, 1.924073, 2.623199, 30.8592343906, -10.5435924621, 71.135515051, 3.16990279324, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_427_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "objectName : car",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are cars located at the bottom of the scene, have a width ranging approximately from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4288607527234212, 553.599915, 902.558105, 966.123963, 1079.0, 0.726179, 1.897191, 4.806534, -1.09737168856, 3.73156742668, 14.1666485503, -1.50616800703, 'dark-brown']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.106926,0.000000,966.094742,0,0.000000,2328.097764,550.060838,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02378345,-0.9741321,-0.2247244,6.63694858551"
+        }
+    ]
+]

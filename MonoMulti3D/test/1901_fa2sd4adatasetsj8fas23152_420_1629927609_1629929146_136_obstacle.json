@@ -1,0 +1,13 @@
+{
+    "public_description": [
+        "Vehicles, which are cars and are not occluded, have a width ranging from approximately 1.4 to 1.8 meters.",
+        "Vehicles, which are not occluded and have a width ranging from approximately 1.6 to 2.0 meters, are present in the scene.",
+        "Vehicles facing me, which are located at the top, have a length of approximately 4.1 to 4.5 meters."
+    ],
+    "test_data": [
+        "car 0 1 1.6223816640578064 778.082947 155.659454 820.437927 198.65216 1.472933 1.609548 4.271591 -8.53612936028 -14.6313904123 98.1455643301 1.53562580592 white",
+        "car 0 0 1.6740949056069903 665.868896 178.542831 720.515502 224.047836 1.366603 1.713757 4.341775 -12.146623177 -12.4427527888 89.7371455804 1.53955479226 white",
+        "car 0 0 1.6744908948774424 720.048096 107.957817 756.71045 136.906662 1.443474 1.772866 4.288094 -15.6957146022 -23.8393400829 136.475149437 1.55998611272 white",
+        "car 0 0 1.6398211451974283 751.960266 178.848526 803.709106 225.373642 1.355551 1.696245 4.256346 -8.40481239951 -12.0094446224 86.9414278518 1.54344849459 white"
+    ]
+}

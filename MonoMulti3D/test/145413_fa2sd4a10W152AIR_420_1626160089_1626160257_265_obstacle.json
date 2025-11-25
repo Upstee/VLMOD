@@ -1,0 +1,13 @@
+{
+    "public_description": [
+        "Vehicles, which are cars, have a width ranging from approximately 1.7 to 2.1 meters.",
+        "Vehicles, which are cars facing sideways towards me and located approximately within 72.6 meters, have a width ranging from 1.8 to 2.2 meters.",
+        "Vehicles, which are cars, have a width ranging from approximately 1.8 to 2.2 meters."
+    ],
+    "test_data": [
+        "car 0 0 1.7898753054729304 278.736053 271.835022 371.827911 356.58847 1.534549 1.237887 4.171209 -15.5543853973 -5.06577730973 65.9408093633 1.55822572354 white",
+        "car 1 0 2.647069507604235 1765.939941 364.766541 1919.0 459.597535 1.284043 2.014291 4.285703 16.7674136225 -2.10128779333 49.8401722788 2.97159878081 black",
+        "car 1 1 2.649186558914199 1757.105591 330.84079 1919.0 427.37909 1.447837 1.891279 4.776212 17.6980851417 -2.78798267948 52.9773849197 2.97159878081 silver-grey",
+        "car 0 1 1.819720959090181 189.270569 251.363876 286.109253 341.619476 1.802789 1.315224 4.160515 -18.7021010914 -5.7020879632 69.882203874 1.55822572354 black"
+    ]
+}

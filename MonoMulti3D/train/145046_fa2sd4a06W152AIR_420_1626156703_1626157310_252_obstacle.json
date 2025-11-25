@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145046_fa2sd4a06W152AIR_420_1626156703_1626157310_252_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "objectName : car",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white cars facing away from me, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4503030808089652, 685.929382, 963.604126, 1007.187256, 1079.0, 1.580785, 1.720917, 4.147808, -0.712711760526, 5.00673892974, 15.4032850393, -1.49654021728, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145046_fa2sd4a06W152AIR_420_1626156703_1626157310_252_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a black appearance, and are identified as cars, measure approximately 4.1 to 4.5 meters in length.",
+            "label_3": [
+                "['car', 0, 0, -1.516235720104147, 978.228638, 286.352386, 1042.379151, 346.942504, 1.115526, 1.55973, 4.240083, 1.19509481093, -5.8357513044, 60.6707168945, -1.49654021728, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145046_fa2sd4a06W152AIR_420_1626156703_1626157310_252_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : white",
+                "objectName : car",
+                "place : left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white cars located on the left side and not occluded, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.498501208997186, 412.475464, 373.705383, 544.864075, 482.976623, 1.256332, 1.545591, 4.336689, -9.40713442605, -1.77202825957, 41.4526496921, 4.27534399577, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

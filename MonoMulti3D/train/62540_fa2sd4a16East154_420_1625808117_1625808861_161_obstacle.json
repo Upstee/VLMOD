@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_161_obstacle.json",
+            "public_properties": [
+                "width : 2.1 to 2.5 m",
+                "appearance : white",
+                "place : top right",
+                "objectName : truck",
+                "distance : 76.4 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance, located in the top right area, and identified as trucks, are positioned approximately within 76.4 meters, with widths ranging from 2.1 to 2.5 meters.",
+            "label_3": [
+                "['truck', 0, 1, 2.7702876947547384, 1636.335449, 118.048904, 1848.665893, 236.684753, 3.383608, 2.269917, 5.808713, 25.5350947129, -10.8730616544, 71.1600771239, 3.11481614107, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_161_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are side facing me, not occluded, and white in appearance, have a height ranging from approximately 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.685684037359353, 1885.112305, 186.518738, 1919.0, 224.346588, 1.035124, 1.796591, 3.753622, 34.1249029483, -11.7528354088, 74.5783783038, 3.11481614107, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_161_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : white",
+                "facing_direction : side facing me",
+                "objectName : van",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are white vans facing sideways towards me and located at the top right, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 2.830105346589017, 1522.038574, 149.774048, 1667.144409, 209.64473, 1.889369, 1.861394, 4.673259, 23.5493414568, -13.1822300251, 80.4661132357, 3.11481614107, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

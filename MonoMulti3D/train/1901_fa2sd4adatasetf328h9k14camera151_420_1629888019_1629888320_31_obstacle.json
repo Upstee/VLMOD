@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_31_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : top left",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are partially occluded and identified as cars, have a width ranging approximately from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.824360401925274, 75.692886, 228.461197, 189.526016, 318.117249, 1.604333, 1.508269, 4.335711, -19.821514659, -5.67685599922, 66.5795862387, 1.53500438376, 'black']",
+                "['car', 0, 1, 1.7710214545109522, 139.311951, 196.037766, 224.837296, 244.421418, 1.077409, 1.71378, 4.316843, -24.3444488277, -9.44508033504, 86.7904245155, 1.49755199507, 'black']",
+                "['car', 2, 1, 1.8569828462658289, 0.0, 243.578506, 71.31884, 312.82547, 1.189281, 1.650349, 4.188267, -23.3072275212, -5.91891573709, 68.1818181214, 1.52759652207, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_31_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : partially occluded",
+                "place : top left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located in the top left of the scene, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.824360401925274, 75.692886, 228.461197, 189.526016, 318.117249, 1.604333, 1.508269, 4.335711, -19.821514659, -5.67685599922, 66.5795862387, 1.53500438376, 'black']",
+                "['car', 0, 1, 1.7710214545109522, 139.311951, 196.037766, 224.837296, 244.421418, 1.077409, 1.71378, 4.316843, -24.3444488277, -9.44508033504, 86.7904245155, 1.49755199507, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629888019_1629888320_31_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 110.6 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are approximately 110 meters away and have a black appearance, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.674231560904596, 830.65741, 154.952744, 878.701233, 197.263352, 1.28938, 1.733231, 4.283532, -4.22009129293, -13.6045403052, 109.672782016, 4.63577160513, 'black']",
+                "['car', 0, 1, 1.7710214545109522, 139.311951, 196.037766, 224.837296, 244.421418, 1.077409, 1.71378, 4.316843, -24.3444488277, -9.44508033504, 86.7904245155, 1.49755199507, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

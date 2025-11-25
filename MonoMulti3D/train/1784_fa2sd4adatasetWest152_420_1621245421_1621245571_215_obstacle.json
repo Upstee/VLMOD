@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245421_1621245571_215_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : silver-grey",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance and identified as cars, have a length ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5596428802345697, 888.158142, 304.713257, 966.905823, 375.867157, 1.25222, 1.883591, 4.150833, -1.58062810756, -4.97421267641, 68.4092799363, -1.58274423315, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245421_1621245571_215_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "appearance : black",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are partially occluded, black in appearance, and located at the top, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.6497173088099135, 1079.805298, 163.577408, 1122.365723, 201.881943, 1.617839, 1.880245, 4.231995, 5.46767677167, -18.1245314635, 139.323838565, 4.68894155398, 'black']",
+                "['car', 0, 1, 4.686311628561355, 943.663452, 149.584595, 973.986389, 181.171555, 1.524617, 1.624203, 4.340137, -1.93992944046, -21.7295029513, 158.549170186, 4.67407673235, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245421_1621245571_215_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing me and have a black appearance, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['car', 0, 1, 1.84002315838344, 116.948853, 268.402313, 220.547486, 331.063568, 1.324565, 1.724881, 4.152221, -23.3816434342, -6.8586657199, 78.547031013, 1.55069892986, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

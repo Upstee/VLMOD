@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_297_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a length ranging from approximately 4.5 to 4.9 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.69435039754715, 756.819519, 109.230576, 794.636169, 143.516724, 1.640094, 1.619003, 4.53451, -12.7049581045, -22.3275666829, 129.832310587, 1.59680429715, 'white']",
+                "['car', 2, 0, 4.440302683364257, 1366.075806, 817.651794, 1836.027832, 1079.0, 1.239951, 2.148732, 4.687292, 4.34576293694, 3.95027876829, 16.545381036, 4.697158045, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_297_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 94.3 m",
+                "place : top",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white cars located at the top and approximately within 94.3 meters, have a length ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.679613651740791, 745.157227, 175.073761, 800.089173, 223.026398, 1.398643, 1.638588, 4.308217, -8.54849153613, -12.0127565406, 86.3329024341, 1.5809175978, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_297_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : top",
+                "distance : 94.3 m"
+            ],
+            "public_description": "Vehicles, which are located at the top and within approximately 94.3 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7188780880716377, 655.948608, 175.395004, 714.761535, 227.060531, 1.550389, 1.636366, 4.137164, -12.0285851959, -11.9003237735, 86.6347634842, 1.5809175978, 'black']",
+                "['car', 0, 0, 1.679613651740791, 745.157227, 175.073761, 800.089173, 223.026398, 1.398643, 1.638588, 4.308217, -8.54849153613, -12.0127565406, 86.3329024341, 1.5809175978, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

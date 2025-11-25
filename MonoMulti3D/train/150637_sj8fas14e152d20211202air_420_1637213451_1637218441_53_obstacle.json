@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_53_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "distance : 66.0 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are approximately within 66.0 meters, are not occluded, appear white, and are identified as cars, have lengths ranging from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.2001013908291855, 1587.339844, 443.024536, 1814.254273, 595.722961, 0.920544, 1.177832, 4.746168, 9.77680520368, 0.000285492316999, 28.9876283587, -0.87480745298, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_53_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are cars facing sideways towards me and located in the top left area, have a width ranging approximately between 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.6388531896993555, 0.0, 203.183624, 31.478428, 264.359924, 1.641928, 1.7, 4.665492, -33.4915518612, -8.98554858919, 72.1619319601, 3.20432209259, 'black']",
+                "['car', 0, 0, 0.3949342609767108, 79.987404, 292.308502, 290.530098, 365.535919, 1.255432, 1.745852, 3.996047, -17.5092104379, -4.0738797121, 49.366589761, 0.054098643944, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_53_obstacle.json",
+            "public_properties": [
+                "height : 1.7 to 2.1 m",
+                "appearance : white",
+                "place : top right",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are white in appearance, located at the top right of the scene, and facing sideways towards me, have a height ranging approximately between 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 1, 2.868437929944749, 1615.484985, 161.56395, 1785.268554, 241.176148, 1.878027, 1.778534, 4.139355, 20.7496551279, -8.36719216158, 62.1197250026, 3.19081250585, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.106926,0.000000,966.094742,0,0.000000,2328.097764,550.060838,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02378345,-0.9741321,-0.2247244,6.63694858551"
+        }
+    ]
+]

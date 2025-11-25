@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_97_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : top left",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, partially occluded, and identified as cars, have a width ranging approximately from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6180541053899946, 573.360901, 276.784973, 642.751526, 349.690338, 1.471233, 1.624396, 4.301116, -10.3967592979, -6.09776877924, 74.9470063249, 1.48021233061, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_97_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : partially occluded",
+                "distance : 24.1 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 24 meters, have an object name of car and a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.4909222806958842, 656.172668, 739.969971, 908.222473, 1019.146607, 1.141303, 1.799135, 4.128952, -1.70256139177, 2.93705369305, 23.7268141864, -1.56255634774, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243139_1621243290_97_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "appearance : white",
+                "distance : 114.1 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white cars located approximately within 114.1 meters, have a height ranging from 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.3861231259019748, 278.039978, 838.530823, 577.950012, 1079.0, 0.931743, 1.556229, 4.408021, -4.45833019287, 3.53111927626, 22.472762235, -1.58196837069, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

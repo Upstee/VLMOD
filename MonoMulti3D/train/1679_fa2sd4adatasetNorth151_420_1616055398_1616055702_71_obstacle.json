@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_71_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.565817652406395, 1404.245239, 257.223083, 1482.119507, 323.279357, 1.350065, 1.546296, 4.226122, 14.5249660541, -6.90178241176, 63.4171078093, 4.79097275867, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_71_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : no occluded",
+                "distance : 47.3 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and are located within approximately 47 meters, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.187118654605898, 230.476471, 402.310638, 446.272949, 516.646057, 1.104597, 1.49881, 4.271706, -10.120788817, -1.20294657815, 36.6672303148, 3.91780694189, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_71_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a silver-grey appearance, are approximately 1.5 to 1.9 meters in width.",
+            "label_3": [
+                "['car', 0, 0, 4.565817652406395, 1404.245239, 257.223083, 1482.119507, 323.279357, 1.350065, 1.546296, 4.226122, 14.5249660541, -6.90178241176, 63.4171078093, 4.79097275867, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

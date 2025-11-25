@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_159_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : partially occluded",
+                "distance : 101.8 m",
+                "place : top left",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located approximately 100 meters away in the top left area, are side facing me and have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.39923407944708195, 468.243256, 196.785446, 627.972779, 264.297973, 1.747607, 1.979192, 4.68092, -15.1947564199, -9.11841563243, 89.7983924086, 0.23161215268, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_159_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7913742352252329, 177.766205, 191.513977, 261.176392, 238.898773, 1.23986, 1.877947, 4.378555, -27.9847718383, -10.7146917237, 97.3202612545, 1.51137509192, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_159_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : facing me",
+                "occlusion : partially occluded",
+                "place : top left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me, partially occluded, and located in the top left of the scene, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7913742352252329, 177.766205, 191.513977, 261.176392, 238.898773, 1.23986, 1.877947, 4.378555, -27.9847718383, -10.7146917237, 97.3202612545, 1.51137509192, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

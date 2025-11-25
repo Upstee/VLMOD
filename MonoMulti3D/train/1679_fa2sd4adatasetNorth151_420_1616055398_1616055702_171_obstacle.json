@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_171_obstacle.json",
+            "public_properties": [
+                "width : 2.2 to 2.6 m",
+                "appearance : black",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located at the top left of the scene, have a width ranging from approximately 2.2 to 2.6 meters.",
+            "label_3": [
+                "['truck', 0, 1, 0.39009935833922055, 50.039246, 116.201187, 153.028092, 169.295975, 2.738925, 2.423954, 4.813042, -48.6011224671, -21.7556765962, 126.862239362, 0.0242449325434, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_171_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles facing me, which have a height ranging from approximately 1.2 to 1.6 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.7516922895506675, 411.462128, 256.722626, 505.271027, 319.66864, 1.233067, 1.821537, 4.299028, -13.6945434568, -6.88908626266, 62.3651128794, 1.53553632839, 'red']",
+                "['car', 0, 1, 1.741652409920879, 466.476837, 223.748413, 540.441345, 287.028473, 1.513679, 1.576581, 4.158494, -13.9115433314, -8.62567207228, 69.844951437, 1.54504783329, 'white']",
+                "['car', 0, 0, 1.7991935153510126, 313.060791, 210.722412, 388.28421, 264.617737, 1.407442, 1.552174, 4.262902, -20.5887086206, -10.1493941647, 76.5046728888, 1.53630485979, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_171_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "distance : 137.6 m",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are approximately 137.6 meters away and have a red appearance, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7991935153510126, 313.060791, 210.722412, 388.28421, 264.617737, 1.407442, 1.552174, 4.262902, -20.5887086206, -10.1493941647, 76.5046728888, 1.53630485979, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

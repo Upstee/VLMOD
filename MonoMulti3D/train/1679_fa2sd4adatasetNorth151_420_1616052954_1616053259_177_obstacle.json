@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_177_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : top left",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are facing me, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.645176948793851, 354.348236, 302.323853, 434.659088, 387.761994, 1.303337, 1.425419, 4.253271, -12.6120977875, -4.23511037243, 50.7427471987, 1.40156367973, 'black']",
+                "['car', 0, 0, 1.8966965187720592, 218.390366, 275.285004, 327.90799, 353.210053, 1.357105, 1.276017, 4.259975, -16.7376051988, -5.34520414872, 55.0867060608, 1.60171951816, 'yellow-orange']",
+                "['car', 2, 0, 1.9356307983316645, 0.0, 283.608765, 96.632629, 364.170258, 1.359842, 1.683597, 4.618071, -22.9992738757, -5.13475096141, 55.2217774354, 1.54099090284, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_177_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.645176948793851, 354.348236, 302.323853, 434.659088, 387.761994, 1.303337, 1.425419, 4.253271, -12.6120977875, -4.23511037243, 50.7427471987, 1.40156367973, 'black']",
+                "['car', 0, 0, 1.8966965187720592, 218.390366, 275.285004, 327.90799, 353.210053, 1.357105, 1.276017, 4.259975, -16.7376051988, -5.34520414872, 55.0867060608, 1.60171951816, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_177_obstacle.json",
+            "public_properties": [
+                "length : 4.7 to 5.1 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left area of the scene, have a length ranging from approximately 4.7 to 5.1 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.3457260816891494, 51.132351, 115.156891, 156.202389, 167.95134, 2.70813, 2.735754, 4.866838, -48.5600251296, -21.8811493063, 127.09204779, -0.0192419934686, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67995_fa2sd4adatasetfa2sd4a09151_420_1626167038_1626167399_109_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are located at the top and facing me, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.662337734348905, 698.408447, 208.68454, 753.702087, 258.964325, 1.490818, 1.736738, 4.252487, -9.44439959144, -11.6347891021, 84.6473994405, 1.55122386842, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67995_fa2sd4adatasetfa2sd4a09151_420_1626167038_1626167399_109_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "distance : 47.7 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 47.7 meters, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.7113790826352435, 813.051819, 651.35437, 994.92572, 844.892822, 0.534192, 1.648086, 4.543166, -0.670003388024, 1.8330184922, 22.0553628766, 4.68101016945, 'white']",
+                "['car', 2, 0, 4.542347435669589, 1113.924927, 935.211792, 1493.277344, 1079.0, 0.834488, 1.763487, 4.274587, 2.06141773268, 3.88582112771, 14.7710119452, 4.68101016945, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67995_fa2sd4adatasetfa2sd4a09151_420_1626167038_1626167399_109_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are not occluded, are side-facing me and located in the center, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.005702152144830648, 820.455017, 349.022095, 1059.776855, 437.598419, 1.313543, 2.491457, 4.729045, -0.605192154062, -2.80912500431, 44.4922291733, -0.0078992080313, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

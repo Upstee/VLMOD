@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_32_obstacle.json",
+            "public_properties": [
+                "length : 9.6 to 10.0 m",
+                "place : top left",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and have a white appearance, are approximately 9.6 to 10.0 meters in length.",
+            "label_3": [
+                "['bus', 1, 0, 3.4922642717762296, 0.0, 212.433472, 119.277786, 369.946381, 3.088433, 2.782601, 9.814856, -27.9846390888, -4.5821056354, 56.4712291071, 3.03217842497, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_32_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing me",
+                "place : top"
+            ],
+            "public_description": "Vehicles facing me, which are located at the top, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.674889762596947, 749.230774, 169.497177, 803.963135, 221.125732, 1.580566, 1.689913, 4.301437, -8.57532052724, -12.3464947274, 88.2555395842, 1.57802914678, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_32_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "facing_direction : side facing me",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me, white in appearance, and not occluded, have a height ranging from approximately 2.9 to 3.3 meters.",
+            "label_3": [
+                "['bus', 1, 0, 3.4922642717762296, 0.0, 212.433472, 119.277786, 369.946381, 3.088433, 2.782601, 9.814856, -27.9846390888, -4.5821056354, 56.4712291071, 3.03217842497, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

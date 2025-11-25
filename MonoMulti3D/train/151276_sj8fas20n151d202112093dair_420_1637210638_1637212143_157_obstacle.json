@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_157_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles which are facing away from me have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6843959995290385, 963.4505, 181.417389, 1009.045837, 227.729965, 1.241616, 1.583438, 4.202054, 0.840822920972, -12.5761927137, 82.7470548785, 4.69455701353, 'blue']",
+                "['car', 0, 1, 4.704025345652026, 948.467346, 155.639984, 987.123291, 193.68573, 1.214205, 1.645937, 4.275346, 0.173486276532, -16.0155265097, 96.4797820179, 4.7058235057, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_157_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : top",
+                "occlusion : no occluded",
+                "distance : 171.4 m"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are not occluded and are within approximately 171.4 meters, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6843959995290385, 963.4505, 181.417389, 1009.045837, 227.729965, 1.241616, 1.583438, 4.202054, 0.840822920972, -12.5761927137, 82.7470548785, 4.69455701353, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_157_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a width ranging from approximately 2.4 to 2.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, -1.3700031174885918, 506.718262, 43.132736, 571.570618, 104.729179, 3.878085, 2.622379, 11.091005, -32.0251913213, -33.6497492917, 164.990082073, -1.56172281769, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

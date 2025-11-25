@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_273_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "distance : 66.6 m",
+                "facing_direction : side facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are approximately 66.6 meters away, are side facing me and have a black appearance, with a height ranging from 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.05503847718355065, 0.0, 410.067383, 38.384819, 484.263733, 0.730144, 1.818967, 4.162952, -18.1952556637, -1.64466329511, 46.6111797638, -0.427209136684, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_273_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a height ranging from approximately 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.05503847718355065, 0.0, 410.067383, 38.384819, 484.263733, 0.730144, 1.818967, 4.162952, -18.1952556637, -1.64466329511, 46.6111797638, -0.427209136684, 'black']",
+                "['car', 0, 0, 4.684601514667906, 957.711304, 771.027771, 1221.59607, 1036.407471, 0.740424, 1.828667, 4.202171, 0.804056771407, 2.67537243957, 21.2573561384, 4.72240836302, 'black']",
+                "['car', 0, 0, -1.4581499895359404, 543.243896, 732.741821, 785.201721, 971.681152, 0.732822, 1.484835, 4.210803, -2.4719927817, 2.44080294192, 22.6424944273, -1.56689423902, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_273_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "distance : 66.6 m",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles, which are located at the bottom and approximately 66.6 meters away, have a height ranging from 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.684601514667906, 957.711304, 771.027771, 1221.59607, 1036.407471, 0.740424, 1.828667, 4.202171, 0.804056771407, 2.67537243957, 21.2573561384, 4.72240836302, 'black']",
+                "['car', 0, 0, -1.4581499895359404, 543.243896, 732.741821, 785.201721, 971.681152, 0.732822, 1.484835, 4.210803, -2.4719927817, 2.44080294192, 22.6424944273, -1.56689423902, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

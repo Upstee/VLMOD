@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613716796_1613719782_120_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a height ranging from approximately 2.9 to 3.3 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.30819707109987177, 71.555695, 111.251335, 168.048066, 168.297424, 3.077124, 2.365803, 4.756971, -49.6631226953, -22.7916502513, 132.547313114, -0.0502949761166, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613716796_1613719782_120_obstacle.json",
+            "public_properties": [
+                "width : 2.2 to 2.6 m",
+                "appearance : black",
+                "place : top left",
+                "occlusion : no occluded",
+                "distance : 143.4 m"
+            ],
+            "public_description": "Vehicles, which are black in appearance, located in the top left area, not occluded, and within approximately 143.4 meters, have a width ranging from 2.2 to 2.6 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.30819707109987177, 71.555695, 111.251335, 168.048066, 168.297424, 3.077124, 2.365803, 4.756971, -49.6631226953, -22.7916502513, 132.547313114, -0.0502949761166, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613716796_1613719782_120_obstacle.json",
+            "public_properties": [
+                "width : 2.2 to 2.6 m",
+                "place : top left",
+                "appearance : black",
+                "distance : 143.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, appear black, are approximately within 143.4 meters, and are not occluded, have widths ranging from 2.2 to 2.6 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.30819707109987177, 71.555695, 111.251335, 168.048066, 168.297424, 3.077124, 2.365803, 4.756971, -49.6631226953, -22.7916502513, 132.547313114, -0.0502949761166, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145047_fa2sd4a08E154AIR_420_1626239765_1626240189_42_obstacle.json",
+            "public_properties": [
+                "length : 3.2 to 3.6 m",
+                "place : top right",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene and are partially occluded, have lengths ranging from approximately 3.2 to 3.6 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.6612856860286698, 1792.71875, 271.922516, 1919.0, 359.951264, 1.481641, 1.916482, 3.39562, 20.7765328969, -4.09537988025, 49.6144300017, 3.05785904821, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145047_fa2sd4a08E154AIR_420_1626239765_1626240189_42_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.744270714568142, 230.041107, 282.703125, 326.051788, 362.180786, 1.414473, 1.563746, 4.547221, -18.4448357304, -4.87647994115, 58.80137565, 1.44031087683, 'silver-grey']",
+                "['car', 0, 1, 1.7263279530655866, 304.830017, 265.495972, 382.115539, 328.628785, 1.316233, 1.534421, 4.26288, -19.2080682338, -6.47406264848, 67.5442158761, 1.44926444838, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145047_fa2sd4a08E154AIR_420_1626239765_1626240189_42_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles facing me, which are approximately 4.3 to 4.7 meters in length, are positioned in the scene.",
+            "label_3": [
+                "['van', 0, 0, 1.744270714568142, 230.041107, 282.703125, 326.051788, 362.180786, 1.414473, 1.563746, 4.547221, -18.4448357304, -4.87647994115, 58.80137565, 1.44031087683, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.359688,0.000000,968.712906,0,0.000000,2332.160319,542.356703,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04369905,-0.9752986,-0.2165251,7.15786361694"
+        }
+    ]
+]

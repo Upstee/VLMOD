@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_40_obstacle.json",
+            "public_properties": [
+                "width : 2.1 to 2.5 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing me",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are partially occluded, facing me, and have a silver-grey appearance, have a width of approximately 2.1 to 2.5 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.6763335661940295, 726.797119, 191.479141, 858.790588, 341.792114, 2.836722, 2.343988, 10.316639, -3.62191687454, -5.33021562266, 72.6082638101, 1.62649189517, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_40_obstacle.json",
+            "public_properties": [
+                "width : 2.1 to 2.5 m",
+                "appearance : silver-grey",
+                "place : top",
+                "distance : 72.9 m",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are silver-grey buses located at the top and within approximately 72.9 meters, have a width ranging from 2.1 to 2.5 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.6763335661940295, 726.797119, 191.479141, 858.790588, 341.792114, 2.836722, 2.343988, 10.316639, -3.62191687454, -5.33021562266, 72.6082638101, 1.62649189517, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637204352_1637206846_40_obstacle.json",
+            "public_properties": [
+                "length : 10.1 to 10.5 m",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance, have lengths ranging approximately from 10.1 to 10.5 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.6763335661940295, 726.797119, 191.479141, 858.790588, 341.792114, 2.836722, 2.343988, 10.316639, -3.62191687454, -5.33021562266, 72.6082638101, 1.62649189517, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

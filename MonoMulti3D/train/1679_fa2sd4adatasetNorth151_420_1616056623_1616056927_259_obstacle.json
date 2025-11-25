@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_259_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are cars located in the top left of the scene, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8257031967794541, 247.875443, 228.566437, 332.187348, 286.490845, 1.376232, 1.545193, 4.225339, -21.1036195705, -8.7997947324, 71.1266358653, 1.53727218809, 'black']",
+                "['car', 0, 1, 1.9554024518494586, 153.117569, 232.464935, 244.093857, 293.229492, 1.428696, 1.179431, 4.262984, -23.7486789785, -8.48874273194, 70.1782502091, 1.62909425829, 'white']",
+                "['car', 0, 0, 1.8810836490030034, 161.134216, 257.114075, 265.20816, 325.738648, 1.391473, 1.522495, 4.238164, -20.6915125976, -6.73154647751, 62.4216837818, 1.56100241276, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_259_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 137.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 137.4 meters and partially occluded, have heights ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8257031967794541, 247.875443, 228.566437, 332.187348, 286.490845, 1.376232, 1.545193, 4.225339, -21.1036195705, -8.7997947324, 71.1266358653, 1.53727218809, 'black']",
+                "['car', 0, 1, 1.9554024518494586, 153.117569, 232.464935, 244.093857, 293.229492, 1.428696, 1.179431, 4.262984, -23.7486789785, -8.48874273194, 70.1782502091, 1.62909425829, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_259_obstacle.json",
+            "public_properties": [
+                "length : 2.9 to 3.3 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length of approximately 2.9 to 3.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.933053364108964, 36.360435, 259.189087, 133.67424, 326.580261, 1.452161, 1.463694, 3.053609, -24.0011557877, -6.54521977204, 61.5060141224, 1.56100241276, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

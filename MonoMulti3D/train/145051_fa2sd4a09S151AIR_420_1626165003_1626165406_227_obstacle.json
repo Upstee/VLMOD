@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_227_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "appearance : white",
+                "place : top right",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are white in appearance, located at the top right of the scene, and facing sideways towards me, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.7939118676380548, 1669.856812, 260.886627, 1837.802002, 337.051849, 1.756833, 1.918581, 3.848626, 21.7698940923, -6.2998977604, 60.7413483537, 3.13805313855, 'white']",
+                "['car', 0, 1, 0.23990626743429289, 1298.753296, 155.90506, 1376.301636, 190.278382, 1.717868, 1.882778, 4.17621, 22.0504724134, -21.6566740073, 130.711828864, 0.407028107737, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_227_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a length ranging from approximately 4.4 to 4.8 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, -1.143251297470791, 1618.912231, 425.10672, 1840.357177, 586.52002, 1.563011, 1.323244, 4.574828, 11.6768923534, -0.264252313879, 33.4739354998, -0.807614395485, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_227_obstacle.json",
+            "public_properties": [
+                "width : 2.5 to 2.9 m",
+                "facing_direction : facing away from me",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are facing away from me and identified as trucks, have a width of approximately 2.5 to 2.9 meters.",
+            "label_3": [
+                "['truck', 2, 0, -1.4836788099746978, 184.007797, 636.20166, 1077.11412, 1079.0, 3.476995, 2.695857, 10.551181, -1.03110470137, 5.01113299056, 12.4676150284, -1.56619366744, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

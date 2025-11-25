@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145052_fa2sd4a09S151AIR_420_1626164733_1626165003_80_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 138.4 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located approximately 138.4 meters away and positioned at the top, have lengths ranging from about 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.554747312936995, 973.369751, 175.61232, 1017.455078, 216.358719, 1.653146, 1.568293, 4.233366, 1.25910508409, -16.9881655876, 109.661987776, 4.56622849967, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145052_fa2sd4a09S151AIR_420_1626164733_1626165003_80_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.693948331246778, 883.788818, 158.09433, 913.305053, 186.818848, 1.449828, 1.769124, 4.250339, -4.48674126613, -22.8205721403, 136.459647982, 4.66108055272, 'white']",
+                "['car', 0, 0, 4.554747312936995, 973.369751, 175.61232, 1017.455078, 216.358719, 1.653146, 1.568293, 4.233366, 1.25910508409, -16.9881655876, 109.661987776, 4.56622849967, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145052_fa2sd4a09S151AIR_420_1626164733_1626165003_80_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top",
+                "distance : 138.4 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the top and within approximately 138.4 meters, are cars that have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.554747312936995, 973.369751, 175.61232, 1017.455078, 216.358719, 1.653146, 1.568293, 4.233366, 1.25910508409, -16.9881655876, 109.661987776, 4.56622849967, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

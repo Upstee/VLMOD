@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_154_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "appearance : black",
+                "place : top left",
+                "distance : 88.5 m"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located at the top left of the scene at a distance of approximately 88.5 meters, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.908336681271124, 78.228065, 255.818314, 187.904785, 318.659424, 1.277787, 1.617758, 4.204041, -23.4042372401, -7.03658853503, 63.57264787, 1.55558543111, 'black']",
+                "['car', 0, 0, 1.749681160126079, 402.217743, 255.65126, 494.641846, 323.575775, 1.338833, 1.748859, 4.216548, -13.7278497148, -6.66812202666, 61.2628998953, 1.52924164069, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_154_obstacle.json",
+            "public_properties": [
+                "width : 2.7 to 3.1 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me have a width of approximately 2.7 to 3.1 meters.",
+            "label_3": [
+                "['bus', 2, 1, 1.9591942258472679, 0.0, 147.563477, 91.68486, 320.001801, 3.982987, 2.896855, 12.159232, -29.9305197844, -7.90226590652, 67.7130535985, 1.54299630437, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_154_obstacle.json",
+            "public_properties": [
+                "height : 3.8 to 4.2 m",
+                "facing_direction : facing me",
+                "place : top left"
+            ],
+            "public_description": "Vehicles facing me, which are located at the top left of the scene, have a height ranging approximately between 3.8 to 4.2 meters.",
+            "label_3": [
+                "['bus', 2, 1, 1.9591942258472679, 0.0, 147.563477, 91.68486, 320.001801, 3.982987, 2.896855, 12.159232, -29.9305197844, -7.90226590652, 67.7130535985, 1.54299630437, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

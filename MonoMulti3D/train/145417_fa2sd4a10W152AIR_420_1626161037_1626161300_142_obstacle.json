@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145417_fa2sd4a10W152AIR_420_1626161037_1626161300_142_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "facing_direction : facing me",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans facing me, have a height of approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.8655780789419827, 121.285355, 271.441193, 227.103104, 361.759034, 1.629462, 1.193949, 4.028231, -18.7667705551, -4.84615512954, 64.5777870485, 1.58276064235, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145417_fa2sd4a10W152AIR_420_1626161037_1626161300_142_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.8655780789419827, 121.285355, 271.441193, 227.103104, 361.759034, 1.629462, 1.193949, 4.028231, -18.7667705551, -4.84615512954, 64.5777870485, 1.58276064235, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145417_fa2sd4a10W152AIR_420_1626161037_1626161300_142_obstacle.json",
+            "public_properties": [
+                "height : 0.6 to 1.0 m",
+                "distance : 68.2 m",
+                "facing_direction : facing away from me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are approximately 68.2 meters away and facing away from me, are cars with a height ranging from 0.6 to 1.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.520886465159961, 1277.111572, 709.489075, 1557.975952, 930.481324, 0.727681, 1.606737, 4.11902, 3.6883320134, 2.28786570261, 23.7212743248, 4.67513757318, 'black']",
+                "['car', 0, 0, 4.682203092864755, 891.995483, 761.725037, 1151.598632, 1023.512818, 0.766943, 1.825477, 4.118485, 0.284054536769, 2.63584771369, 21.4863967231, 4.69542252625, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

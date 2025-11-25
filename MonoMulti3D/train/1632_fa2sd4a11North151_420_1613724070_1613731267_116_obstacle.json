@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_116_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "appearance : white",
+                "distance : 80.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, located approximately within 80.6 meters, and not occluded, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.366775646956341, 275.719849, 410.969849, 458.810486, 527.216553, 1.029421, 1.516015, 4.269024, -9.47086473557, -1.06520598049, 35.9914845143, 4.10946696578, 'white']",
+                "['car', 0, 0, 0.9042946619721395, 427.867798, 333.398071, 616.351746, 423.817413, 1.210851, 1.328438, 4.441778, -8.66860970228, -3.09843522692, 45.1802880132, 0.714731312312, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_116_obstacle.json",
+            "public_properties": [
+                "height : 2.1 to 2.5 m",
+                "distance : 136.5 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 136.5 meters and partially occluded, have heights ranging from 2.1 to 2.5 meters.",
+            "label_3": [
+                "['van', 0, 1, 0.32556997273903826, 79.053673, 126.059341, 160.009033, 170.677475, 2.275028, 2.106432, 3.734376, -47.3365878442, -21.5650202768, 126.198689087, -0.0332846116977, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_116_obstacle.json",
+            "public_properties": [
+                "length : 3.5 to 3.9 m",
+                "place : top left",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and are facing sideways towards me, have lengths ranging approximately from 3.5 to 3.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 0.32556997273903826, 79.053673, 126.059341, 160.009033, 170.677475, 2.275028, 2.106432, 3.734376, -47.3365878442, -21.5650202768, 126.198689087, -0.0332846116977, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

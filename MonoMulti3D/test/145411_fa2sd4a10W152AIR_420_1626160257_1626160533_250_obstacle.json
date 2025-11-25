@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles, which are not occluded and are located on the right side of the scene, are cars with lengths ranging from approximately 3.3 to 3.7 meters.",
+        "Vehicles, which are not occluded, side-facing me, and have a black appearance, are cars with a width of approximately 1.9 to 2.3 meters.",
+        "Vehicles, which are black cars located approximately within 52.7 meters, have a height ranging from 1.3 to 1.7 meters."
+    ],
+    "test_data": [
+        "car 0 0 2.572877645004483 1299.482422 367.711761 1552.327881 489.839294 1.51379 2.071566 3.615944 7.5465856263 -1.54968190702 46.4168620854 2.73405026492 black",
+        "van 0 0 1.7585427206945066 131.336243 229.311996 262.177399 365.44577 2.565701 1.876894 5.498908 -18.4443695393 -4.91793036054 65.4971394171 1.48404564938 white",
+        "car 1 0 2.6489845658752302 1803.928955 365.43692 1919.0 455.73172 1.222923 2.052465 3.530681 17.1156576633 -2.15634297742 49.8274228712 2.97985592997 black"
+    ]
+}

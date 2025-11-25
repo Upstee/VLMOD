@@ -1,0 +1,13 @@
+{
+    "public_description": [
+        "Vehicles, which are white in appearance and located at the top, have a length ranging from approximately 4.0 to 4.4 meters.",
+        "Vehicles, which are located on the left side of the scene and are approximately within 137.6 meters, have lengths ranging from 4.0 to 4.4 meters.",
+        "Vehicles, which are located in the top left of the scene, have a height ranging approximately from 2.5 to 2.9 meters."
+    ],
+    "test_data": [
+        "truck 0 0 0.38020844280013544 51.705029 115.896057 156.823544 168.475662 2.708046 2.516511 4.915832 -48.4719083727 -21.8169130392 126.940488949 0.0154480408025 black",
+        "car 0 0 -1.553392176936429 900.805542 138.75737 930.857239 166.234406 1.374729 1.774489 4.246428 -1.51006538761 -23.3304362228 134.776601549 -1.56459591844 white",
+        "car 0 0 1.1136017894028152 372.267853 320.342468 535.830811 441.830993 1.695476 1.343258 4.390375 -9.7943819674 -2.72707050304 43.9608048633 0.894384172525 white",
+        "car 0 0 4.251113901379004 280.07547 420.983917 471.203369 532.23999 1.001969 1.252305 4.227458 -9.31773204019 -0.954769972939 35.9426257846 3.99745874497 silver-grey"
+    ]
+}

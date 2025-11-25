@@ -1,0 +1,11 @@
+{
+    "public_description": [
+        "Vehicles, which are silver-grey in appearance, have a length of approximately 4.1 to 4.5 meters.",
+        "Vehicles, which are not occluded and are side-facing me, have a width of approximately 1.5 to 1.9 meters.",
+        "Vehicles, which are side facing me and not occluded, have a width of approximately 1.8 to 2.2 meters."
+    ],
+    "test_data": [
+        "car 0 0 0.3588995922334139 510.882477 212.85257 651.899597 263.420014 1.24263 1.969412 4.013261 -13.9583921722 -9.02593573373 88.7788106512 0.202949649306 black",
+        "car 1 0 4.182646039264365 0.0 336.857574 175.604401 454.006683 1.40446 1.681217 4.266094 -16.8454609749 -2.05403847861 49.0827907556 3.85203741798 silver-grey"
+    ]
+}

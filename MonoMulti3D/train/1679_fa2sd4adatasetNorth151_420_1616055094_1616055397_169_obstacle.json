@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055094_1616055397_169_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5571129709168574, 833.523987, 248.276596, 898.162537, 307.209167, 1.257949, 1.894393, 4.253135, -2.24318647145, -7.68401244785, 66.6273006619, -1.59076793615, 'white']",
+                "['car', 0, 0, 1.8180751103815584, 293.969543, 264.40976, 385.937347, 330.246003, 1.225303, 1.368691, 4.18469, -16.2372129263, -6.29703942024, 59.3295645923, 1.55093811094, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055094_1616055397_169_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "objectName : car",
+                "facing_direction : facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars facing me, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.183499039554366, 378.533539, 340.356384, 524.801148, 437.840484, 1.423387, 1.984483, 2.951555, -10.3126915363, -2.86194634018, 46.1409745892, 0.963608984431, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055094_1616055397_169_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left area of the scene, have a height ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.7022125570980822, 572.282166, 151.59082, 617.602234, 194.828994, 1.762282, 1.629976, 4.296608, -17.1972284925, -17.5769404738, 108.985189387, 1.54570879339, 'silver-grey']",
+                "['van', 0, 0, 1.8658042800492705, 135.845551, 243.949219, 249.928833, 337.582337, 1.83719, 1.426127, 4.865076, -19.9242605976, -6.08578083525, 58.5849202258, 1.53798334075, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

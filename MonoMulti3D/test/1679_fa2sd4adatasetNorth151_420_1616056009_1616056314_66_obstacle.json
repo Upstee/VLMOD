@@ -1,0 +1,14 @@
+{
+    "public_description": [
+        "Vehicles facing me, which are approximately within 116.5 meters and not occluded, have a height ranging from 1.3 to 1.7 meters.",
+        "Vehicles, which are silver-grey in appearance, not occluded, and facing me, have a height ranging from approximately 1.2 to 1.6 meters.",
+        "Vehicles, which are partially occluded cars located in the top left of the scene and are within approximately 130 meters, have lengths ranging from 4.0 to 4.4 meters."
+    ],
+    "test_data": [
+        "car 0 1 1.6683183500373326 525.065002 133.262863 565.075439 164.340713 1.590783 1.985345 4.204028 -24.4967831461 -23.570887754 135.527033367 1.48949710179 yellow-orange",
+        "car 0 0 1.943472644504125 19.582748 343.384766 172.835235 439.594696 1.059697 1.028305 4.888194 -16.3984107186 -2.75240703406 42.747580094 1.57717469544 white",
+        "car 0 1 1.8040606437812492 306.467651 157.973129 364.017608 192.57782 1.392462 1.827387 4.212958 -30.6771762758 -17.9884328014 110.910189544 1.53421241077 white",
+        "car 0 0 1.6514994941399395 561.781372 140.893097 604.054993 171.042847 1.456061 2.104145 4.218548 -21.2707658722 -22.2721563936 130.148431854 1.48949710179 black",
+        "car 0 0 1.8096938011701138 490.924438 163.248962 541.393798 200.811126 1.440254 1.392408 4.21553 -20.4615865747 -16.7576201761 105.553378867 1.61821805066 silver-grey"
+    ]
+}

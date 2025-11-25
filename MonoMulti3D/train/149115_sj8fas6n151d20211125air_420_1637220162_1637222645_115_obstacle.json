@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_115_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a height ranging from approximately 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.1558187315323645, 1823.340942, 752.229187, 1919.0, 992.695618, 0.907775, 1.534856, 4.243088, 10.4261535443, 3.25171815667, 21.8662482142, 4.60074684349, 'white']",
+                "['car', 0, 0, 4.598959649726059, 1044.876953, 553.574585, 1188.568115, 680.128967, 0.85945, 1.627852, 4.219367, 2.18026479776, 1.11429935618, 31.9512547768, 4.66709125312, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_115_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : bottom right",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located at the bottom right of the scene, which are not occluded and identified as cars, have a height ranging approximately from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.420033313223936, 1203.613403, 877.532837, 1615.151245, 1079.0, 1.18819, 1.964633, 4.408244, 3.34519164981, 4.23679848385, 17.3974647786, 4.60999529108, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_115_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.2 to 1.6 meters, are present in the scene.",
+            "label_3": [
+                "['van', 0, 0, 4.270067722896607, 1539.002075, 753.275452, 1919.0, 1079.0, 1.413352, 2.184748, 4.629878, 7.21796819524, 3.67324576795, 20.1651534834, 4.61380078979, 'black']",
+                "['car', 0, 0, 4.45684081049806, 1298.538696, 404.907593, 1431.009033, 499.230286, 1.270407, 1.700472, 4.556488, 8.59472238224, -1.65668007754, 47.0573219964, 4.63749327467, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

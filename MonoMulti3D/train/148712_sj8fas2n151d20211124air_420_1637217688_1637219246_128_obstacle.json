@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148712_sj8fas2n151d20211124air_420_1637217688_1637219246_128_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black cars, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.8488953644989756, 1206.643066, 231.692596, 1481.233154, 321.815185, 1.184925, 1.935267, 4.697946, 6.94029222299, -4.23376996102, 51.6913542411, 2.98236127607, 'black']",
+                "['car', 0, 0, 1.748994938952956, 37.359898, 124.470726, 135.702504, 193.229797, 1.453312, 1.899502, 4.276361, -25.6549390721, -9.99962241428, 80.5050206327, 1.44049436107, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148712_sj8fas2n151d20211124air_420_1637217688_1637219246_128_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "appearance : silver-grey",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance, facing me, and not occluded, have lengths ranging from approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6672874677472254, 382.61319, 109.594444, 462.888428, 177.856857, 1.475962, 1.828848, 4.284268, -15.9957139181, -10.4767632456, 81.0593545049, 1.47245730505, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148712_sj8fas2n151d20211124air_420_1637217688_1637219246_128_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "appearance : dark-brown"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a dark-brown appearance, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.4827879203043315, 1374.56189, 630.425476, 1692.616089, 919.53595, 0.932036, 1.560959, 4.458082, 4.50874781899, 2.08233157598, 22.8374724229, 4.67770881836, 'dark-brown']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

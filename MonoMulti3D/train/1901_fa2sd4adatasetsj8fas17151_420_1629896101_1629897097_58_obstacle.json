@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_58_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "occlusion : no occluded",
+                "place : right",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded, located on the right side, and facing away from me, have a height ranging from approximately 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.497878392316833, 1364.074829, 562.830994, 1543.320312, 708.471863, 0.7746, 1.208335, 4.214836, 5.12226299955, 1.19240482537, 33.0934102032, 4.65144176403, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_58_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned on the top, have a height ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.695079111234045, 897.750244, 200.86821, 944.221374, 243.003571, 1.187421, 1.656208, 3.932875, -3.65424049527, -11.2825551486, 104.038431888, 4.65996959637, 'black']",
+                "['car', 0, 0, 4.589299625226467, 1184.902954, 226.858841, 1245.077881, 274.566376, 1.160619, 1.482953, 4.292161, 6.64490066363, -9.22582378219, 93.8706325312, 4.65996959637, 'black']",
+                "['car', 0, 0, -1.5655079333267794, 837.739319, 168.165344, 877.217224, 206.726547, 1.330426, 1.708531, 4.375156, -7.1314805413, -14.8643070535, 123.441981379, -1.62321571081, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629896101_1629897097_58_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.589299625226467, 1184.902954, 226.858841, 1245.077881, 274.566376, 1.160619, 1.482953, 4.292161, 6.64490066363, -9.22582378219, 93.8706325312, 4.65996959637, 'black']",
+                "['car', 0, 0, -1.5655079333267794, 837.739319, 168.165344, 877.217224, 206.726547, 1.330426, 1.708531, 4.375156, -7.1314805413, -14.8643070535, 123.441981379, -1.62321571081, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

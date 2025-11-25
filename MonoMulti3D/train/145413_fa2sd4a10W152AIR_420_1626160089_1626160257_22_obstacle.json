@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_22_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : bottom",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles located at the bottom of the scene, which are not occluded, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6503662331318125, 917.135254, 675.75238, 1123.835205, 897.432617, 0.822419, 1.576914, 4.231876, 0.314873369152, 2.132668584, 24.688802683, 4.66311923306, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_22_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : black",
+                "objectName : car",
+                "distance : 24.8 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are black cars facing away from me and located within approximately 24.8 meters, have a length ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6503662331318125, 917.135254, 675.75238, 1123.835205, 897.432617, 0.822419, 1.576914, 4.231876, 0.314873369152, 2.132668584, 24.688802683, 4.66311923306, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_22_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and located in the bottom left of the scene, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.323672390084757, 90.099869, 774.596558, 401.960526, 1027.034668, 0.622678, 1.280541, 4.294942, -5.51923508073, 2.60308588945, 21.2865340512, -1.57736867315, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

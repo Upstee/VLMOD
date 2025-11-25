@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629923103_1629924598_211_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.28573472780756, 952.045837, 169.760086, 1033.590576, 211.473633, 1.289752, 1.778888, 4.217636, 0.08876929392, -13.0153119662, 90.5595636211, 4.28671495852, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629923103_1629924598_211_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 91.5 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are approximately 91.5 meters away, are not occluded and are facing away from me, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.28573472780756, 952.045837, 169.760086, 1033.590576, 211.473633, 1.289752, 1.778888, 4.217636, 0.08876929392, -13.0153119662, 90.5595636211, 4.28671495852, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629923103_1629924598_211_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "place : top",
+                "distance : 91.5 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, white in appearance, located at the top, and within approximately 91.5 meters, have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.28573472780756, 952.045837, 169.760086, 1033.590576, 211.473633, 1.289752, 1.778888, 4.217636, 0.08876929392, -13.0153119662, 90.5595636211, 4.28671495852, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

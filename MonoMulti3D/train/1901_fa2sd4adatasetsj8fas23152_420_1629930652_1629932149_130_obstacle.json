@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_130_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white cars without occlusion, have a height ranging approximately from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7636742304843656, 633.500854, 191.610367, 698.568237, 239.799362, 1.311208, 1.579315, 4.329913, -12.25236845, -10.9699260182, 82.9681010844, 1.61705825499, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_130_obstacle.json",
+            "public_properties": [
+                "height : 2.3 to 2.7 m",
+                "place : left",
+                "objectName : truck",
+                "appearance : white",
+                "distance : 93.0 m"
+            ],
+            "public_description": "Vehicles on the left, which are white trucks located approximately within 93.0 meters, have a height ranging from 2.3 to 2.7 meters.",
+            "label_3": [
+                "['truck', 0, 0, 2.053965171081895, 240.854584, 267.472656, 487.752747, 480.476562, 2.698678, 1.297539, 6.433934, -11.2257131707, -1.68663564884, 40.2185371714, 1.78177463701, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_130_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "facing_direction : facing me",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me, are white and not occluded, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7636742304843656, 633.500854, 191.610367, 698.568237, 239.799362, 1.311208, 1.579315, 4.329913, -12.25236845, -10.9699260182, 82.9681010844, 1.61705825499, 'white']",
+                "['car', 0, 0, 1.6227020194681225, 835.21875, 90.907082, 867.329529, 121.629296, 1.697062, 1.858527, 4.232935, -9.26527980476, -26.4711355859, 146.184563163, 1.55940598558, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles, which are cars, have a height ranging from approximately 0.9 to 1.3 meters.",
+        "Vehicles, which have a yellow-orange appearance, are approximately 1.6 to 2.0 meters in width.",
+        "Vehicles, which are located at the top right of the scene, facing sideways towards me, and have a yellow-orange appearance, are approximately 4.3 to 4.7 meters in length."
+    ],
+    "test_data": [
+        "car 0 1 0.11058765803033832 1563.946045 227.119843 1753.996094 293.900727 1.380797 1.767795 4.489568 17.3579171203 -6.18983158632 56.8327580297 0.407010386059 yellow-orange",
+        "truck 1 0 2.8407607601932585 0.0 264.35025 316.938049 468.007019 2.596831 2.96785 9.458127 -19.1038310677 -2.29342622101 45.3149484827 2.44179128766 black",
+        "car 0 0 4.663478757815449 981.546875 445.177643 1125.329712 593.853028 1.077074 1.820104 4.226539 0.84969228944 0.165621973706 31.2700157584 4.69064482204 yellow-orange"
+    ]
+}

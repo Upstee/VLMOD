@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_193_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me, partially occluded, and have a white appearance, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 1, -1.490385060299852, 615.188416, 821.794922, 877.151062, 1079.0, 0.929095, 1.74781, 4.247309, -1.89129614978, 3.36134238671, 22.4317415049, -1.57449950971, 'white']",
+                "['car', 2, 1, 4.5938838430409605, 1015.587341, 833.615784, 1298.311157, 1079.0, 1.30051, 1.721186, 4.213164, 1.19331105652, 3.7828930007, 21.9268890029, 4.64825247855, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_193_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : bottom right"
+            ],
+            "public_description": "Vehicles, which are located at the bottom right of the scene, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['truck', 0, 0, 4.413910143101121, 1466.521973, 915.399963, 1919.0, 1079.0, 1.218278, 1.56333, 6.088472, 4.59956337957, 4.23060710051, 18.3458050507, 4.65956137083, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_193_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : bottom",
+                "distance : 22.8 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located at the bottom and are approximately within 22.8 meters, have a white appearance and a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.5938838430409605, 1015.587341, 833.615784, 1298.311157, 1079.0, 1.30051, 1.721186, 4.213164, 1.19331105652, 3.7828930007, 21.9268890029, 4.64825247855, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

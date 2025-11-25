@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_110_obstacle.json",
+            "public_properties": [
+                "length : 11.6 to 12.0 m",
+                "facing_direction : side facing me",
+                "objectName : truck",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are side facing me and identified as black trucks, have a length of approximately 11.6 to 12.0 meters.",
+            "label_3": [
+                "['truck', 1, 0, 2.66019689341756, 1733.206421, 90.583923, 1919.0, 263.687042, 4.111013, 2.671776, 11.755246, 27.9912683371, -7.96834906962, 63.8872690316, 3.07314045328, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_110_obstacle.json",
+            "public_properties": [
+                "width : 2.7 to 3.1 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "distance : 48.4 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, side facing me, and located within approximately 48.4 meters, have a width ranging from 2.7 to 3.1 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.13326290222069462, 404.443512, 194.19838, 823.498535, 397.965149, 3.52481, 2.930115, 8.408493, -7.90110332091, -3.30898888928, 47.5886860439, -0.0312653066071, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_110_obstacle.json",
+            "public_properties": [
+                "height : 3.3 to 3.7 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "distance : 48.4 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, are side-facing me and located within approximately 48.4 meters, have a height ranging from 3.3 to 3.7 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.13326290222069462, 404.443512, 194.19838, 823.498535, 397.965149, 3.52481, 2.930115, 8.408493, -7.90110332091, -3.30898888928, 47.5886860439, -0.0312653066071, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

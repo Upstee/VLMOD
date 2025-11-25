@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_28_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "objectName : car",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and have a white appearance, are approximately 1.2 to 1.6 meters in width.",
+            "label_3": [
+                "['car', 0, 1, 4.537404323079902, 1286.739136, 607.399353, 1528.424927, 836.106384, 1.119676, 1.554924, 4.731528, 4.06356199481, 1.9784231846, 27.7773707196, 4.68266431665, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_28_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 25.1 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 25 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.676053840442401, 878.378845, 863.754333, 1163.792602, 1079.0, 0.838686, 1.829859, 4.234235, 0.131906254972, 3.43939730635, 19.9538322909, 4.68266431665, 'white']",
+                "['car', 2, 0, -1.4380137685870709, 347.353943, 883.741882, 684.894165, 1079.0, 0.972996, 1.721025, 4.23475, -3.16837810536, 3.6487559223, 19.3249138909, -1.60052099053, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_28_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "facing_direction : facing me",
+                "place : top left"
+            ],
+            "public_description": "Vehicles facing me, which are located at the top left of the scene, have a width ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6658320163753606, 620.632935, 173.81221, 659.862549, 209.840561, 1.378002, 1.390736, 4.290059, -16.3252202442, -15.4599444546, 129.076862683, 1.5400232704, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2767.086857,0.000000,990.854246,0,0.000000,2948.181539,560.504816,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.002893861,-0.9856085,-0.1690191,6.65987062454"
+        }
+    ]
+]

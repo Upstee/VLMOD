@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_49_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.7 to 2.1 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.4766482700823516, 750.180786, 176.808182, 817.389038, 239.924286, 1.709717, 1.913733, 4.463599, -7.4070664326, -10.3878875807, 78.4173622921, 1.38247072461, 'red']",
+                "['van', 1, 0, 2.624409263021814, 1854.641846, 156.685608, 1919.0, 242.172379, 2.112431, 1.851196, 4.644413, 28.9708268491, -8.71825505497, 66.4728052028, 3.03541694022, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_49_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are red in appearance, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.4766482700823516, 750.180786, 176.808182, 817.389038, 239.924286, 1.709717, 1.913733, 4.463599, -7.4070664326, -10.3878875807, 78.4173622921, 1.38247072461, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629930652_1629932149_49_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top right",
+                "appearance : yellow-orange",
+                "objectName : van",
+                "distance : 98.3 m"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene, have a yellow-orange appearance and are identified as vans, are positioned approximately within 98.3 meters. These vans, which have a width ranging from 1.6 to 2.0 meters, are part of the scene.",
+            "label_3": [
+                "['van', 1, 0, 2.624409263021814, 1854.641846, 156.685608, 1919.0, 242.172379, 2.112431, 1.851196, 4.644413, 28.9708268491, -8.71825505497, 66.4728052028, 3.03541694022, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

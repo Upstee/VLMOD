@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_56_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4389490881278058, 987.335571, 569.476074, 1198.943115, 770.744385, 0.787034, 1.806726, 4.777232, 1.59480367014, 1.31534771953, 25.2843808652, -1.37595787692, 'white']",
+                "['car', 0, 0, -1.5450886316626165, 959.207397, 180.04306, 1007.178344, 227.917511, 1.285625, 1.676235, 4.217364, 0.7645952525, -12.5243639372, 82.4224620136, -1.5358123579, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_56_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "distance : 67.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and located at a distance of approximately 67.9 meters without any occlusion, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4389490881278058, 987.335571, 569.476074, 1198.943115, 770.744385, 0.787034, 1.806726, 4.777232, 1.59480367014, 1.31534771953, 25.2843808652, -1.37595787692, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_56_obstacle.json",
+            "public_properties": [
+                "height : 2.8 to 3.2 m",
+                "distance : 83.4 m",
+                "objectName : truck",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are trucks facing me at a distance of approximately 80 meters, have a height ranging from 2.8 to 3.2 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.634937678540408, 820.138916, 149.483093, 900.296753, 271.216705, 2.888052, 2.039293, 6.238251, -3.1496486156, -9.16122103016, 67.2437265934, 1.58813259435, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_105_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans and not occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.699447434306503, 1527.076172, 572.49231, 1715.991211, 834.956849, 1.205722, 1.668172, 5.240893, 6.97162010309, 1.77033543449, 23.6231090882, 4.986419933, 'white']",
+                "['van', 0, 0, 1.6685611144651646, 685.940674, 204.431732, 744.996704, 259.003723, 1.644329, 1.846107, 4.376454, -9.87832761028, -11.6704369991, 84.8789489611, 1.55270097119, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_105_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : no occluded",
+                "distance : 81.1 m",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles, which are not occluded and located approximately 81.1 meters away in the bottom left area, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.426562678403507, 468.447327, 635.792969, 713.241944, 855.764527, 0.82835, 1.771215, 4.371913, -3.67163117611, 1.93272983159, 21.8707422054, -1.59289037282, 'white']",
+                "['van', 2, 0, -1.3148681339519002, 0.0, 943.749939, 548.913086, 1079.0, 2.009871, 2.154151, 4.363047, -4.03316370042, 4.86841269881, 13.4960060118, -1.60526154308, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_105_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are cars facing sideways towards me, are not occluded and have a black appearance, with a width ranging approximately from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.4257725982824927, 236.180023, 262.734467, 406.659271, 321.473114, 1.36775, 1.830349, 4.306415, -18.6628466698, -6.93055105718, 62.8847101065, 3.13727367806, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

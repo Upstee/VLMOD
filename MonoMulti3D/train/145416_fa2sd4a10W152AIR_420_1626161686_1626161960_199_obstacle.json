@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_199_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "place : center",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me, not occluded, located in the center, and identified as cars, have a height ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.5731646542898305, 1018.601868, 322.83432, 1134.426514, 447.268707, 1.754928, 1.64084, 4.285398, 1.87257620843, -2.55107841387, 52.9751554559, 4.60849813942, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_199_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : truck",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white trucks facing away from me, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.4724449731948577, 739.1297, 239.8647, 852.472473, 400.438476, 2.734225, 1.852348, 5.741153, -3.84001454698, -3.82842795997, 59.5683995929, -1.53681985328, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_199_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are not occluded and located in the center of the scene, have a width ranging approximately from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.656672925637021, 919.191162, 489.195282, 1089.00354, 659.962463, 1.344491, 1.976202, 4.327078, 0.294873061875, 0.634668980055, 36.1465573268, 4.66483045274, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

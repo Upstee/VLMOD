@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_132_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "place : bottom right"
+            ],
+            "public_description": "Vehicles, which are located in the bottom right of the scene, have a width ranging approximately from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.491729833112647, 1457.28772, 688.384888, 1733.302979, 938.935974, 0.915512, 1.572944, 4.103546, 5.76403929081, 2.59169338212, 20.4658205286, 4.76626072348, 'black']",
+                "['car', 0, 0, 4.403757711583888, 1601.480713, 1048.191895, 1919.0, 1079.0, 0.757808, 1.548869, 4.254401, 5.17968328154, 4.45235530656, 13.3701142485, 4.77336162252, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_132_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : bottom",
+                "objectName : car",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the bottom, are white cars facing away from me, with a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3853696526546648, 552.98999, 641.873413, 788.010803, 845.185669, 0.750962, 1.634086, 4.209691, -2.96465422674, 2.06563532666, 22.4053301851, -1.5169245837, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_132_obstacle.json",
+            "public_properties": [
+                "length : 6.0 to 6.4 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a length of approximately 6.0 to 6.4 meters.",
+            "label_3": [
+                "['truck', 2, 0, -1.1392370912056318, 0.0, 564.867859, 379.883789, 1079.0, 2.795521, 2.812589, 6.226584, -7.02292758059, 3.45845484028, 17.1730035997, -1.52743648026, 'dark-brown']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

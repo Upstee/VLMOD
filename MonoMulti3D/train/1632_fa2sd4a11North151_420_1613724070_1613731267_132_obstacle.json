@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_132_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5585103459425498, 843.917419, 214.370255, 899.11322, 262.918732, 1.294747, 1.93121, 4.140824, -2.46750207963, -10.5301333504, 79.045264193, -1.5897165299, 'white']",
+                "['car', 0, 1, 1.652483704445464, 644.20459, 115.291183, 676.602112, 146.451293, 1.925485, 1.938505, 4.240879, -20.2749315644, -28.7216828708, 158.352552551, 1.52513989598, 'black']",
+                "['car', 0, 0, 4.673129627857229, 948.928467, 257.575989, 1023.83667, 330.559204, 1.483662, 1.946717, 4.216481, 1.25752008785, -6.54565103897, 61.8190393667, 4.69346877728, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_132_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a height ranging approximately between 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.673129627857229, 948.928467, 257.575989, 1023.83667, 330.559204, 1.483662, 1.946717, 4.216481, 1.25752008785, -6.54565103897, 61.8190393667, 4.69346877728, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_132_obstacle.json",
+            "public_properties": [
+                "length : 3.8 to 4.2 m",
+                "appearance : white",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white in appearance, not occluded, and facing away from me, have a length of approximately 3.8 to 4.2 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5585103459425498, 843.917419, 214.370255, 899.11322, 262.918732, 1.294747, 1.93121, 4.140824, -2.46750207963, -10.5301333504, 79.045264193, -1.5897165299, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

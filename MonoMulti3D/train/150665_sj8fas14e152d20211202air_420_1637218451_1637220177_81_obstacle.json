@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150665_sj8fas14e152d20211202air_420_1637218451_1637220177_81_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "place : top left",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded, identified as cars, located in the top left of the scene, and facing sideways towards me, have lengths ranging approximately from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.4372126998596342, 0.0, 292.443237, 194.830627, 372.560425, 1.394732, 1.863587, 4.446202, -20.1347345833, -3.98080030651, 49.9069161059, 0.0537393587509, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150665_sj8fas14e152d20211202air_420_1637218451_1637220177_81_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.57555625632622, 983.736694, 128.364944, 1023.264587, 179.765197, 1.829002, 1.701147, 4.523108, 1.71271591447, -15.8413896271, 98.4475966486, 1.59295173587, 'white']",
+                "['car', 1, 0, 0.4372126998596342, 0.0, 292.443237, 194.830627, 372.560425, 1.394732, 1.863587, 4.446202, -20.1347345833, -3.98080030651, 49.9069161059, 0.0537393587509, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150665_sj8fas14e152d20211202air_420_1637218451_1637220177_81_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : white",
+                "facing_direction : side facing me",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, side facing me, located at the top left of the scene, and not occluded, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 1, 0, 0.4372126998596342, 0.0, 292.443237, 194.830627, 372.560425, 1.394732, 1.863587, 4.446202, -20.1347345833, -3.98080030651, 49.9069161059, 0.0537393587509, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.106926,0.000000,966.094742,0,0.000000,2328.097764,550.060838,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02378345,-0.9741321,-0.2247244,6.63694858551"
+        }
+    ]
+]

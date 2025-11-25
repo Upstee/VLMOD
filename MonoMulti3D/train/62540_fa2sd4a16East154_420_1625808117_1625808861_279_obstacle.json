@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_279_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are cars facing sideways towards me and located in the top right area, have a height ranging approximately between 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.7600455043147303, 1251.18689, 139.663574, 1360.824097, 185.422851, 1.515731, 1.83113, 4.289367, 14.8671434839, -16.1727438563, 92.4785590081, 3.91944476858, 'black']",
+                "['car', 1, 1, 2.6997921139050667, 1807.736206, 183.24791, 1919.0, 233.45337, 1.341141, 1.884086, 4.020179, 30.2897440294, -10.9630479067, 71.2449455071, 3.10178927622, 'white']",
+                "['car', 0, 1, 2.7508554080097416, 1701.079346, 157.210373, 1832.696167, 202.605286, 1.403587, 1.865115, 4.066383, 30.0672466798, -13.4858761551, 80.8431166647, 3.10692388587, 'yellow-orange']",
+                "['car', 0, 1, 2.7503680920516445, 1671.038208, 195.878693, 1841.334229, 252.004929, 1.351932, 1.868884, 4.248715, 23.7066216335, -9.45024386189, 64.6591457792, 3.10178927622, 'black']",
+                "['car', 0, 1, 2.791884717245659, 1589.604736, 180.863876, 1719.139648, 232.472595, 1.385248, 1.841598, 3.505597, 22.726589063, -10.947276009, 70.9712936978, 3.10178927622, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_279_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : partially occluded",
+                "appearance : silver-grey",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are partially occluded, silver-grey in appearance, and located in the top right of the scene, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.8204455153811034, 1515.277222, 166.364151, 1657.675171, 222.778061, 1.620398, 1.819365, 4.214891, 21.5322215617, -11.7955128579, 74.5034403297, 3.10178927622, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62540_fa2sd4a16East154_420_1625808117_1625808861_279_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7804923445113734, 347.597656, 287.453583, 478.337097, 387.533051, 1.2609, 1.601394, 4.270978, -10.6643720396, -4.07156616997, 43.2795073261, 1.53889820998, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

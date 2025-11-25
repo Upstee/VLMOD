@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_179_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "facing_direction : side facing me",
+                "distance : 134.6 m"
+            ],
+            "public_description": "Vehicles, which are side facing me and located within approximately 130 meters, have lengths ranging from 4.5 to 4.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.2881172490332107, 583.41803, 252.988037, 766.299317, 333.287353, 1.840802, 1.793077, 4.736885, -8.07719491158, -6.32536230038, 60.0382099383, 3.1543859733, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_179_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : black",
+                "facing_direction : side facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance, side-facing me, and not occluded, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.69191743916204, 1848.251953, 264.774475, 1919.0, 319.027069, 1.273311, 1.796414, 3.825931, 27.784322824, -7.01909761625, 63.1921633237, 3.10615608554, 'black']",
+                "['car', 1, 0, 2.715373968515523, 1815.501221, 272.902283, 1919.0, 339.539734, 1.486015, 1.885129, 4.334763, 25.796691147, -6.14396345895, 59.8674327628, 3.12222872133, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_179_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : side facing me",
+                "place : top right",
+                "appearance : white",
+                "distance : 69.4 m"
+            ],
+            "public_description": "Vehicles, which are side facing me, located at the top right, white in appearance, and approximately within 69.4 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.933674588626704, 1292.777954, 265.274536, 1459.476929, 326.198059, 1.42938, 1.741076, 4.364962, 11.5872925274, -6.74596524283, 62.4276083492, 3.11719771671, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

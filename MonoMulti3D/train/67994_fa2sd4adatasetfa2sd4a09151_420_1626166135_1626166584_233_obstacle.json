@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_233_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me",
+                "place : top",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing me, located at the top, and partially occluded, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6087007984013122, 662.657349, 244.530624, 716.496949, 297.539367, 1.198211, 1.526097, 4.268268, -8.93959063301, -8.48458508549, 69.705474254, 1.48114901996, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_233_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7980297077037364, 539.386658, 216.948349, 600.144532, 260.524872, 1.223309, 1.364959, 4.172403, -15.2940191338, -11.413897252, 83.4363185737, 1.61674053702, 'black']",
+                "['car', 0, 1, -1.5647115214045515, 946.917603, 254.34581, 1006.2641, 300.166657, 0.944496, 1.803441, 4.196526, 0.220087864248, -8.2804662927, 68.5853358168, -1.56150256856, 'white']",
+                "['car', 0, 1, 1.6087007984013122, 662.657349, 244.530624, 716.496949, 297.539367, 1.198211, 1.526097, 4.268268, -8.93959063301, -8.48458508549, 69.705474254, 1.48114901996, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_233_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "facing_direction : facing me",
+                "place : top"
+            ],
+            "public_description": "Vehicles facing me, which are located at the top, have a width of approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6087007984013122, 662.657349, 244.530624, 716.496949, 297.539367, 1.198211, 1.526097, 4.268268, -8.93959063301, -8.48458508549, 69.705474254, 1.48114901996, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

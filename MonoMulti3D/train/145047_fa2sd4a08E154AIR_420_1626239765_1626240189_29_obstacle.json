@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145047_fa2sd4a08E154AIR_420_1626239765_1626240189_29_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car",
+                "appearance : white",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are white cars facing me, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8504652122753413, 65.907066, 280.946686, 159.822433, 347.458618, 1.314716, 1.336771, 4.252713, -25.2241122888, -5.70911089625, 64.7704815471, 1.47909669429, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145047_fa2sd4a08E154AIR_420_1626239765_1626240189_29_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8173639462764801, 149.366562, 279.349487, 241.200104, 347.710052, 1.331506, 1.396921, 4.242921, -22.3836541689, -5.6080289721, 63.6281570276, 1.47909669429, 'red']",
+                "['car', 0, 0, 1.7353291079447613, 372.440338, 164.998718, 415.834411, 200.981033, 1.613582, 1.594215, 4.278527, -32.9003114502, -18.5515773349, 125.57785233, 1.47909669429, 'white']",
+                "['car', 0, 1, 1.8504652122753413, 65.907066, 280.946686, 159.822433, 347.458618, 1.314716, 1.336771, 4.252713, -25.2241122888, -5.70911089625, 64.7704815471, 1.47909669429, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145047_fa2sd4a08E154AIR_420_1626239765_1626240189_29_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "appearance : white",
+                "objectName : car",
+                "occlusion : no occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are white cars facing me without occlusion, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7353291079447613, 372.440338, 164.998718, 415.834411, 200.981033, 1.613582, 1.594215, 4.278527, -32.9003114502, -18.5515773349, 125.57785233, 1.47909669429, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.359688,0.000000,968.712906,0,0.000000,2332.160319,542.356703,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04369905,-0.9752986,-0.2165251,7.15786361694"
+        }
+    ]
+]

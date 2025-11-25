@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_118_obstacle.json",
+            "public_properties": [
+                "length : 5.3 to 5.7 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are identified as cars, have a length ranging from approximately 5.3 to 5.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.389893663827141, 1367.879028, 161.737335, 1427.71936, 206.61647, 1.589882, 1.64377, 5.492404, 19.0082210079, -15.0082913029, 123.973636575, 1.54203355816, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_118_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6402324641800992, 532.925842, 223.47879, 601.119201, 289.130584, 1.457635, 1.665289, 4.463193, -11.939995133, -7.61182240665, 80.9578373061, 1.49380394153, 'black']",
+                "['car', 0, 0, -1.554110179143155, 392.237091, 703.266907, 648.792114, 1049.452759, 1.346841, 1.75058, 4.149945, -3.45822012868, 2.84845866924, 21.3412391635, -1.71475779998, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_118_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are not occluded, have a height ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.554110179143155, 392.237091, 703.266907, 648.792114, 1049.452759, 1.346841, 1.75058, 4.149945, -3.45822012868, 2.84845866924, 21.3412391635, -1.71475779998, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

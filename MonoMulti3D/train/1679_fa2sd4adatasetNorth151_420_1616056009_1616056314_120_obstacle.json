@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_120_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top left",
+                "appearance : white",
+                "objectName : car",
+                "distance : 67.4 m"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, appear white and are identified as cars, are positioned within approximately 67.4 meters. These vehicles, which have a length ranging from 4.0 to 4.4 meters, are part of the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.878128569443734, 157.792755, 261.922424, 262.370605, 331.671692, 1.367867, 1.478488, 4.227859, -20.2715508879, -6.42346993312, 60.9008859011, 1.55680286327, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_120_obstacle.json",
+            "public_properties": [
+                "length : 4.9 to 5.3 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length ranging from approximately 4.9 to 5.3 meters.",
+            "label_3": [
+                "['van', 0, 1, -0.09386251273638752, 176.412247, 339.781738, 467.033951, 456.477783, 1.556273, 2.036147, 5.115616, -11.9178826584, -2.34432628168, 42.2606107705, -0.368733408377, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_120_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top left",
+                "occlusion : partially occluded",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, partially occluded, and identified as white cars, have a length ranging approximately from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7999892018231054, 418.46991, 210.123886, 494.616028, 262.500702, 1.391549, 1.669129, 4.238318, -17.1290327189, -10.3558575283, 77.5952215355, 1.58272501539, 'white']",
+                "['car', 0, 1, 1.8936892583576153, 148.399048, 235.131104, 240.90921, 295.879364, 1.404304, 1.432143, 4.219279, -23.55887182, -8.30040427827, 69.2522248549, 1.56578100023, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

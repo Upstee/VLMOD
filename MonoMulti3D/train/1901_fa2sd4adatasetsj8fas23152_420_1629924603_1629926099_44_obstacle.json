@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_44_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : truck",
+                "place : top left",
+                "facing_direction : side facing me",
+                "distance : 69.6 m"
+            ],
+            "public_description": "Vehicles, which are trucks located in the top left area and facing sideways towards me at a distance of approximately 70 meters, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['truck', 1, 0, 3.552520584712659, 0.0, 212.656555, 37.1647, 349.773102, 3.066221, 1.601214, 6.414315, -29.3708791892, -5.09538258691, 59.1214497995, 3.09144516502, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_44_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "place : top",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are located at the top and facing sideways towards me, have a height ranging approximately between 2.9 to 3.3 meters.",
+            "label_3": [
+                "['truck', 0, 0, 2.9093852204874247, 1007.45166, 152.458038, 1265.494873, 270.606994, 2.958623, 2.482352, 7.683215, 4.61743782605, -8.32550940473, 68.9836836914, 2.97622074139, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_44_obstacle.json",
+            "public_properties": [
+                "length : 7.5 to 7.9 m",
+                "facing_direction : side facing me",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me, black in appearance, and not occluded, have a length of approximately 7.5 to 7.9 meters.",
+            "label_3": [
+                "['truck', 0, 0, 2.9093852204874247, 1007.45166, 152.458038, 1265.494873, 270.606994, 2.958623, 2.482352, 7.683215, 4.61743782605, -8.32550940473, 68.9836836914, 2.97622074139, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

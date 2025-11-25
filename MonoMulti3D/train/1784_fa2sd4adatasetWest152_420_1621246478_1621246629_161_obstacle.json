@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246478_1621246629_161_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "distance : 43.9 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 43.9 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.2883974601469269, 1525.13562, 460.12027, 1830.2948, 577.961975, 1.408953, 1.632758, 4.128693, 10.3151484635, -0.150163302991, 41.8200119675, -0.0465687485657, 'white']",
+                "['car', 0, 1, -0.1062975833024482, 951.618286, 463.779816, 1273.885132, 582.229676, 1.355167, 1.811348, 4.648804, 1.75966977894, -0.116974742817, 41.5089710642, -0.0639304334262, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246478_1621246629_161_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "facing_direction : facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles which are facing me and partially occluded, which have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6415212583872965, 684.011536, 254.79567, 768.859681, 323.84491, 1.505033, 2.084582, 4.224448, -7.53710163806, -7.06286811415, 78.6521351991, 1.54598466964, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246478_1621246629_161_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles facing me, which are approximately 4.0 to 4.4 meters in length, are present in the scene.",
+            "label_3": [
+                "['car', 0, 1, 1.6415212583872965, 684.011536, 254.79567, 768.859681, 323.84491, 1.505033, 2.084582, 4.224448, -7.53710163806, -7.06286811415, 78.6521351991, 1.54598466964, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

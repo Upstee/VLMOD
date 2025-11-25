@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_12_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "place : bottom left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located at the bottom left of the scene, which are cars, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4843229216538385, 291.060883, 987.06311, 643.227417, 1079.0, 0.846953, 1.694681, 4.250673, -2.93686550367, 3.95137943472, 16.7578149607, -1.657814532, 'black']",
+                "['car', 0, 1, -1.5063138556419549, 412.231079, 754.21106, 650.196045, 996.960389, 0.718126, 1.641014, 4.118918, -3.54202772656, 2.71324382312, 22.6175673585, -1.66165727329, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_12_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.0562610266133543, 1324.950439, 518.16571, 1607.216918, 688.003784, 1.177099, 1.360248, 4.343879, 6.00069370655, 1.03682978371, 33.4133755643, -0.878565667466, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_12_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : top left",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and have a black appearance, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 0, 3.504758678650194, 0.0, 287.896729, 83.50621, 363.605958, 1.312452, 1.939246, 4.053586, -21.9649398701, -4.15274176543, 60.6436459144, 3.15725962349, 'black']",
+                "['car', 0, 0, 3.405276883622168, 190.308151, 278.220123, 407.901794, 348.079803, 1.304734, 1.703972, 4.642211, -15.8182347365, -4.75438042202, 64.7173621413, 3.16555659198, 'black']",
+                "['car', 0, 1, 1.6828885182243722, 587.347839, 177.70993, 645.480896, 228.709121, 1.59287, 1.767505, 4.277996, -13.9009740938, -12.1702116946, 107.173809217, 1.55390366679, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

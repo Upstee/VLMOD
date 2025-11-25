@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056315_1616056622_198_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a length of approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.36855155651896293, 50.087917, 116.828766, 150.665615, 167.098709, 2.58334, 2.537103, 4.662032, -48.7294848278, -21.9047798373, 127.007741575, 0.0021986259096, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056315_1616056622_198_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are cars located in the top left of the scene, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7553407761626212, 380.327576, 193.557343, 445.476624, 237.203232, 1.269476, 1.659524, 4.269086, -20.5072953034, -12.2504737321, 85.134706617, 1.51896336543, 'white']",
+                "['car', 0, 1, 1.6853895726068293, 540.802124, 203.199265, 603.720764, 250.795517, 1.295356, 1.763246, 4.238987, -13.4794633387, -11.1000468466, 80.2444710725, 1.51896336543, 'white']",
+                "['car', 0, 0, 1.9054947375744444, 190.419983, 283.794098, 305.76828, 355.40509, 1.122422, 1.210003, 4.629898, -17.0058261444, -5.2147000011, 53.9406639514, 1.60008909657, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056315_1616056622_198_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 82.1 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which are approximately within 82.1 meters and have a yellow-orange appearance, range in length from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.435484783051154, 1492.791626, 377.311127, 1632.24292, 489.477173, 1.303361, 1.364174, 4.20025, 11.6049062898, -1.77070418008, 41.1247512371, 4.71052115023, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_45_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : partially occluded",
+                "distance : 122.1 m",
+                "appearance : silver-grey",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are partially occluded, located approximately within 122 meters, have a silver-grey appearance, and are facing me, range in height from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.743216571136648, 606.150269, 212.244781, 678.078431, 266.499511, 1.21976, 1.510146, 4.260106, -11.2504476973, -8.16447345798, 69.2885676961, 1.58225043938, 'silver-grey']",
+                "['car', 0, 1, 1.7578332857281982, 578.247803, 184.734985, 641.051148, 227.97789, 1.176807, 1.512463, 4.245884, -14.4658903039, -10.8842068952, 81.5394341539, 1.58225043938, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_45_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 129.7 m",
+                "appearance : white",
+                "objectName : car",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are white cars facing sideways towards me at a distance of approximately 130 meters, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.6185877604980242, 814.807556, 284.261627, 1004.632995, 364.270355, 1.263543, 1.901618, 4.0375, -2.06545960475, -3.960953483, 50.7498727927, 0.577911395837, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_45_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7543517644931972, 591.386414, 147.352539, 644.293213, 183.31665, 1.306877, 1.652946, 4.251571, -17.7539503919, -15.5085079711, 102.139360792, 1.58225043938, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles, which are cars located on the top and facing sideways towards me without any occlusion, have a height ranging from approximately 1.2 to 1.6 meters.",
+        "Vehicles, which are cars, have a length of approximately 4.2 to 4.6 meters.",
+        "Vehicles, which are located within approximately 66 meters, have a width ranging from 1.8 to 2.2 meters."
+    ],
+    "test_data": [
+        "car 0 0 2.7623424565196766 1513.647583 211.452271 1677.415894 274.682526 1.37221 1.874419 4.092109 17.376236377 -7.38967724496 62.9156413124 3.03180824596 black",
+        "truck 0 0 2.893964161860771 1144.436523 154.56926 1355.889526 279.146149 3.012811 2.709675 5.698783 7.70512646898 -7.60054311894 65.1194576113 3.01173952019 silver-grey",
+        "car 0 0 3.1667882949084625 613.240662 246.276093 778.405213 315.219605 1.392986 2.037034 4.370879 -8.08264475943 -6.08795044058 60.42631541 3.03381723376 white"
+    ]
+}

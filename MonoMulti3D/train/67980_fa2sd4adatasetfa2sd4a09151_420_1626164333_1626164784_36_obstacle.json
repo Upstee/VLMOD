@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_36_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a length ranging from approximately 4.1 to 4.5 meters, are present in the scene.",
+            "label_3": [
+                "['car', 2, 0, -1.4819584222724698, 532.652771, 992.272156, 928.196228, 1079.0, 1.049595, 1.879731, 4.303306, -1.22328279844, 4.18624585023, 13.0008336819, -1.57577485003, 'blue']",
+                "['car', 0, 0, -1.5271630492595085, 745.442078, 701.8927, 967.452759, 939.707702, 0.691428, 1.781162, 4.151641, -0.922334755608, 2.32880641611, 19.6343066822, -1.57410421324, 'black']",
+                "['car', 0, 0, 1.692122728005701, 620.420837, 217.163773, 671.314941, 260.132508, 1.212033, 1.419706, 4.299165, -12.5112253648, -11.5459733168, 84.2926862153, 1.54477250922, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_36_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "distance : 19.8 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 20 meters, have a height ranging from 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5271630492595085, 745.442078, 701.8927, 967.452759, 939.707702, 0.691428, 1.781162, 4.151641, -0.922334755608, 2.32880641611, 19.6343066822, -1.57410421324, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_36_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 86.0 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are approximately 86 meters away and facing away from me, have a length ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4819584222724698, 532.652771, 992.272156, 928.196228, 1079.0, 1.049595, 1.879731, 4.303306, -1.22328279844, 4.18624585023, 13.0008336819, -1.57577485003, 'blue']",
+                "['car', 0, 0, -1.5271630492595085, 745.442078, 701.8927, 967.452759, 939.707702, 0.691428, 1.781162, 4.151641, -0.922334755608, 2.32880641611, 19.6343066822, -1.57410421324, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

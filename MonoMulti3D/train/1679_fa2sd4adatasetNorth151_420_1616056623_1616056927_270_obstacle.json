@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_270_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "objectName : van",
+                "appearance : white",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are white vans side facing me, have a height ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 3.1273522931291904, 799.841919, 323.623932, 1048.243408, 431.271698, 1.847154, 1.539614, 4.998856, -0.343988397954, -2.7764567907, 45.0890901209, 3.11972335842, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_270_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, have a height ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.791107200634536, 390.929871, 208.683838, 476.371338, 279.478027, 1.798949, 1.730022, 4.499661, -16.668334288, -9.1518125681, 72.1960253205, 1.56420692175, 'white']",
+                "['van', 0, 0, 1.8282283227844391, 294.706909, 244.026871, 398.098022, 326.525849, 1.692629, 1.568534, 4.792816, -16.7014079779, -6.67729053569, 61.7810617503, 1.56420692175, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_270_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.791107200634536, 390.929871, 208.683838, 476.371338, 279.478027, 1.798949, 1.730022, 4.499661, -16.668334288, -9.1518125681, 72.1960253205, 1.56420692175, 'white']",
+                "['van', 0, 1, 1.8063144592963492, 358.820953, 172.988205, 438.508056, 242.05423, 2.135727, 1.847037, 4.529269, -20.6098414222, -11.8514518592, 83.4570040862, 1.56420692175, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

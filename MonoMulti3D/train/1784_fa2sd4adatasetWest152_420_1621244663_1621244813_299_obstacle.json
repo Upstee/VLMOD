@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_299_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top left",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and have a white appearance, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6098201940813668, 602.683228, 236.938049, 666.569764, 293.145233, 1.360551, 1.834082, 4.589739, -11.5197729666, -8.91802678089, 89.1419825065, 1.48130296899, 'white']",
+                "['car', 0, 0, 1.6536316474933275, 457.198853, 265.939636, 543.580872, 340.337646, 1.510271, 1.903669, 4.58428, -13.4072931237, -6.3941757712, 75.5077028191, 1.47790126883, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_299_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "distance : 77.0 m",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are located approximately 77 meters to the left, have lengths ranging from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.691868130831576, 335.950134, 335.860382, 443.617187, 422.838165, 1.253861, 1.690143, 4.581207, -12.9975439645, -3.47794715033, 59.815736915, 1.47790126883, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_299_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "distance : 23.5 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 23.5 meters, have lengths ranging from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.561043878592789, 1043.634521, 1012.74115, 1444.274536, 1079.0, 0.928018, 1.808925, 4.725709, 1.43571471386, 4.34582930261, 17.6807862342, 4.64206807822, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

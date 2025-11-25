@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244053_1621244206_54_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5293224266699614, 884.455017, 152.343323, 916.026184, 181.04628, 1.368276, 1.623096, 4.200494, -5.2587237378, -21.6349851185, 157.841876381, -1.5626265121, 'black']",
+                "['car', 0, 1, 4.654081866254828, 973.097229, 789.755432, 1211.882202, 1023.853149, 0.732181, 1.840655, 4.221251, 0.790954437406, 3.04332494754, 24.3424933928, 4.68656318373, 'black']",
+                "['car', 0, 0, -1.542763738250402, 854.020569, 234.912125, 911.07605, 290.213196, 1.317462, 1.736774, 5.84243, -3.65219273743, -9.39422304657, 92.5901740401, -1.58218801205, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244053_1621244206_54_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5293224266699614, 884.455017, 152.343323, 916.026184, 181.04628, 1.368276, 1.623096, 4.200494, -5.2587237378, -21.6349851185, 157.841876381, -1.5626265121, 'black']",
+                "['car', 0, 0, -1.542763738250402, 854.020569, 234.912125, 911.07605, 290.213196, 1.317462, 1.736774, 5.84243, -3.65219273743, -9.39422304657, 92.5901740401, -1.58218801205, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244053_1621244206_54_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the center of the scene, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.546920483869464, 1183.504761, 540.011902, 1372.452637, 709.97937, 1.216069, 1.694748, 4.260515, 3.56129340019, 1.12459845574, 35.2050940096, 4.64773600302, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

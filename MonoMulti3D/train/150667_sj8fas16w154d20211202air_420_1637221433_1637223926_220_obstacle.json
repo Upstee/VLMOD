@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637221433_1637223926_220_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : top left",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and are side facing me, have a height ranging approximately between 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.1526466729499745, 65.940331, 129.948318, 133.708039, 168.85852, 1.485866, 1.826855, 2.876539, -39.9496045821, -18.4797959256, 101.894534806, 0.778996719586, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637221433_1637223926_220_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "distance : 82.4 m",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are located approximately 80 meters away in the top right area, have lengths ranging from 4.5 to 4.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.7367918743480284, 1623.810303, 181.698059, 1808.208008, 250.954575, 1.713109, 1.840735, 4.666326, 22.4207439244, -9.44657103426, 64.4360926885, 3.07164209146, 'white']",
+                "['car', 1, 0, 2.647028156472206, 1856.367188, 201.296829, 1919.0, 252.216781, 1.21593, 1.818309, 4.766528, 29.6084177172, -9.47397551838, 64.8759817473, 3.07517905545, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637221433_1637223926_220_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "distance : 111.0 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 111 meters, have heights ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.069173677055616, 1553.344604, 147.284943, 1670.2229, 199.159821, 1.680996, 1.839215, 4.140038, 25.490506799, -14.2874637192, 84.7963903304, 3.36118853858, 'white']",
+                "['car', 0, 1, 2.7367918743480284, 1623.810303, 181.698059, 1808.208008, 250.954575, 1.713109, 1.840735, 4.666326, 22.4207439244, -9.44657103426, 64.4360926885, 3.07164209146, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

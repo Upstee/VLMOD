@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_90_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : black",
+                "distance : 94.8 m"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located within approximately 94.8 meters, have a width ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.22859178618377, 1402.0896, 558.553711, 1714.156617, 810.927673, 1.378407, 1.357739, 5.718616, 6.33488878109, 1.83779528633, 29.5176026447, -1.01718466545, 'black']",
+                "['car', 0, 0, 1.724878537181139, 448.12851, 224.144012, 517.746399, 279.868255, 1.285266, 1.471366, 4.121302, -15.0320368195, -8.17510772689, 84.4380320559, 1.548699777, 'black']",
+                "['car', 0, 0, 4.608477352700977, 765.942871, 758.258118, 991.696594, 1010.360108, 0.810221, 1.426262, 3.939949, -0.862498778771, 2.81650978615, 22.5408868011, 4.57023226397, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_90_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "appearance : yellow-orange",
+                "place : top left",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance, located at the top left of the scene, and not occluded, have lengths ranging from approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7108570540818828, 555.201965, 147.443939, 603.714294, 183.599518, 1.495971, 1.850306, 4.14856, -19.877248924, -17.816810239, 138.790720967, 1.56860694607, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62454_fa2sd4adatasetSouth151_420_1625823749_1625824503_90_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "distance : 141.3 m",
+                "place : right",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans located on the right side and are not occluded, are positioned at a distance of approximately 140 meters, with heights ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.22859178618377, 1402.0896, 558.553711, 1714.156617, 810.927673, 1.378407, 1.357739, 5.718616, 6.33488878109, 1.83779528633, 29.5176026447, -1.01718466545, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

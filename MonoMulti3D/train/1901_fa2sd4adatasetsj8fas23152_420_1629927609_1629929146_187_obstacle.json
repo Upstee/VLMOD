@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_187_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "place : top",
+                "objectName : car",
+                "occlusion : no occluded",
+                "distance : 109.8 m"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, are cars that are not occluded and are within approximately 110 meters, with heights ranging from 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5479272495919214, 869.538879, 301.048035, 961.876037, 380.32901, 1.005273, 1.874299, 4.239892, -1.56746825269, -3.64580716891, 47.6561022686, -1.5808066354, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_187_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5479272495919214, 869.538879, 301.048035, 961.876037, 380.32901, 1.005273, 1.874299, 4.239892, -1.56746825269, -3.64580716891, 47.6561022686, -1.5808066354, 'white']",
+                "['car', 0, 0, 4.671922856518004, 1029.598633, 134.570267, 1070.030884, 171.70517, 1.423204, 1.803084, 4.283777, 2.94223031139, -17.3710737653, 108.380610052, 4.69906339255, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_187_obstacle.json",
+            "public_properties": [
+                "length : 11.4 to 11.8 m",
+                "distance : 165.3 m"
+            ],
+            "public_description": "Vehicles, which are located approximately within 165 meters, have lengths ranging from about 11.4 to 11.8 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.6899188267972025, 791.01178, 58.603153, 841.952149, 109.528343, 3.10457, 2.283307, 11.561838, -12.7637848278, -30.2909631703, 161.969069485, 1.61127750563, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_182_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "facing_direction : facing me",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are red cars that are not occluded and are facing me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6730819165271507, 449.441467, 114.201523, 485.298584, 147.43573, 1.714146, 1.722932, 4.250268, -33.8591469861, -23.8676569365, 170.60976013, 1.47716793573, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_182_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "distance : 175.6 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are approximately 175 meters away and facing me, have a height ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6730819165271507, 449.441467, 114.201523, 485.298584, 147.43573, 1.714146, 1.722932, 4.250268, -33.8591469861, -23.8676569365, 170.60976013, 1.47716793573, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_182_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "appearance : black",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are not occluded, facing away from me, black in appearance, and located at the top, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5266504001338965, 883.191833, 163.362091, 921.533264, 199.070938, 1.314416, 1.600079, 4.178267, -5.41279543407, -15.9979047861, 130.221044889, -1.56819269729, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

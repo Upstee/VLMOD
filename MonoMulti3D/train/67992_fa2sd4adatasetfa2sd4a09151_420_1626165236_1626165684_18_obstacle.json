@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_18_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a width ranging from approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.761756023129019, 1677.978394, 259.299377, 1851.659546, 332.042785, 1.674407, 1.974991, 3.971614, 22.0812938986, -6.42705061356, 60.7465694868, 3.11040536048, 'white']",
+                "['car', 0, 1, 0.12996397658941466, 1294.383423, 155.43158, 1369.437622, 187.758942, 1.625686, 1.876968, 4.162109, 21.7751037751, -21.8427518449, 131.041765792, 0.294628581392, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_18_obstacle.json",
+            "public_properties": [
+                "length : 3.8 to 4.2 m",
+                "objectName : van",
+                "place : top right",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are vans located in the top right of the scene and appear white, have a length of approximately 3.8 to 4.2 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.761756023129019, 1677.978394, 259.299377, 1851.659546, 332.042785, 1.674407, 1.974991, 3.971614, 22.0812938986, -6.42705061356, 60.7465694868, 3.11040536048, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_18_obstacle.json",
+            "public_properties": [
+                "length : 10.0 to 10.4 m",
+                "distance : 17.8 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 17.8 meters, have lengths ranging from 10.0 to 10.4 meters.",
+            "label_3": [
+                "['truck', 2, 0, -1.4903837943407738, 173.367783, 641.55481, 1098.424179, 1079.0, 2.302168, 2.77002, 10.246017, -1.05401750179, 3.85702575348, 12.0226391489, -1.57782961285, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

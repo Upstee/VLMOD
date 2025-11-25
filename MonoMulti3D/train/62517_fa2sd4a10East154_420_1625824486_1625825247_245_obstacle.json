@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62517_fa2sd4a10East154_420_1625824486_1625825247_245_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "appearance : white",
+                "distance : 100.9 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white cars located approximately within 100 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.2235143062685432, 0.0, 892.810486, 490.101166, 1079.0, 1.158222, 1.995331, 4.338238, -4.78112624288, 3.96881311662, 14.9395767134, -1.53324528406, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62517_fa2sd4a10East154_420_1625824486_1625825247_245_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 0, 2.026820604512892, 0.0, 377.106842, 151.728912, 550.018738, 1.697854, 1.593514, 5.072511, -15.0901558966, -0.911352783926, 35.5042188134, 1.62492937139, 'white']",
+                "['car', 0, 0, 1.7555243018977371, 608.806396, 159.069412, 665.295227, 203.131729, 1.548073, 1.724998, 4.30779, -14.7511876526, -15.8685287709, 98.5855291339, 1.60699786984, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62517_fa2sd4a10East154_420_1625824486_1625825247_245_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "distance : 38.6 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 38.6 meters and are not occluded, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.2235143062685432, 0.0, 892.810486, 490.101166, 1079.0, 1.158222, 1.995331, 4.338238, -4.78112624288, 3.96881311662, 14.9395767134, -1.53324528406, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.712031,0.000000,963.763539,0,0.000000,2315.806501,571.831867,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0001480018,-0.9738427,-0.2272234,7.07289743423"
+        }
+    ]
+]

@@ -1,0 +1,10 @@
+{
+    "public_description": [
+        "Vehicles, which are located at the top, facing me, and identified as trucks, have a width ranging approximately from 2.1 to 2.5 meters.",
+        "Vehicles, which are not occluded, are black trucks, and have a length of approximately 6.1 to 6.5 meters.",
+        "Vehicles, which are facing me, are located approximately within 87.0 meters and are not occluded, have a width ranging from 2.1 to 2.5 meters."
+    ],
+    "test_data": [
+        "truck 0 0 1.6544403920054782 732.565369 127.779236 807.927735 227.218201 3.144468 2.262853 6.28585 -8.50977317735 -11.8775942475 85.7614153716 1.555538008 black"
+    ]
+}

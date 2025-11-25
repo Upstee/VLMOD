@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_379_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6612495041993969, 704.887207, 133.461472, 752.17926, 169.6904, 1.499065, 2.009255, 4.338987, -13.9297088867, -17.8028110324, 113.036630204, 1.53863587088, 'white']",
+                "['car', 1, 1, 2.829679841790397, 1876.595215, 134.673523, 1919.0, 168.630798, 1.485782, 1.87364, 4.13755, 47.1403470754, -17.4993303854, 111.220918264, 3.23057115441, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_379_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "facing_direction : side facing me",
+                "objectName : car",
+                "distance : 155.0 m"
+            ],
+            "public_description": "Vehicles, which are side facing me and identified as cars, are located at a distance of approximately 155 meters, with heights ranging from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.829679841790397, 1876.595215, 134.673523, 1919.0, 168.630798, 1.485782, 1.87364, 4.13755, 47.1403470754, -17.4993303854, 111.220918264, 3.23057115441, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_379_obstacle.json",
+            "public_properties": [
+                "width : 2.3 to 2.7 m",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are located in the top right area of the scene, have a width ranging approximately from 2.3 to 2.7 meters.",
+            "label_3": [
+                "['bus', 0, 0, 2.8218396938702606, 1658.412964, 116.666061, 1835.235718, 155.641388, 1.636934, 2.469861, 7.667157, 36.3960952349, -17.3658506233, 106.545567462, 3.15101279396, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

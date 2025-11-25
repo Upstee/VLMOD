@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles, which are not occluded, have a length of approximately 3.5 to 3.9 meters.",
+        "Vehicles, which are located within approximately 114.3 meters, have a height ranging from 1.3 to 1.7 meters.",
+        "Vehicles, which are side facing me, have a height of approximately 1.1 to 1.5 meters."
+    ],
+    "test_data": [
+        "van 0 0 4.6852685679378965 877.53009 175.196518 911.176025 211.45813 1.489443 1.625765 4.272779 -3.93169057003 -17.7133500451 112.831290078 4.65043691437 silver-grey",
+        "car 0 0 2.740929219451782 1627.210449 275.677734 1788.949951 335.232483 1.353554 1.821527 3.743586 20.4418107359 -6.30043559708 60.5014979334 3.06675971829 silver-grey",
+        "car 0 0 1.6493630664853134 626.138855 183.774689 670.495605 218.780731 1.308618 1.774449 4.391932 -15.6384441045 -16.3386884057 106.086083664 1.50300436646 white"
+    ]
+}

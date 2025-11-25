@@ -1,0 +1,11 @@
+{
+    "public_description": [
+        "Vehicles, which are not occluded, appear blue, and are facing away from me, have a length of approximately 4.2 to 4.6 meters.",
+        "Vehicles, which are identified as trucks, have a width ranging approximately from 1.8 to 2.2 meters.",
+        "Vehicles, which are not occluded and have a blue appearance, are approximately 1.0 to 1.4 meters in height."
+    ],
+    "test_data": [
+        "car 0 0 -1.5395301354936912 876.077026 202.612289 924.862671 240.539642 1.201743 1.962515 4.36832 -2.96760064073 -13.6035714732 93.7720547289 -1.57116653858 blue",
+        "truck 0 0 -1.4199636973361147 551.97345 379.086639 778.758057 672.308899 2.427193 1.977591 5.267838 -3.67282265837 0.485875084514 27.4815437613 -1.55282328959 white"
+    ]
+}

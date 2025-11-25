@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_104_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "distance : 134.5 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 134.5 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5371520489133437, 859.513123, 199.396317, 906.329163, 247.412903, 1.58272, 1.844118, 4.365575, -3.6831152016, -13.1915896733, 92.7767854656, -1.57682988606, 'white']",
+                "['car', 0, 1, 0.16064736041331043, 1297.428467, 154.919189, 1366.5094, 185.943878, 1.559876, 1.827927, 3.770994, 21.7555473806, -21.916145998, 130.897236299, 0.325345121683, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_104_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : white",
+                "distance : 93.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, are located approximately within 93.8 meters and are not occluded, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5371520489133437, 859.513123, 199.396317, 906.329163, 247.412903, 1.58272, 1.844118, 4.365575, -3.6831152016, -13.1915896733, 92.7767854656, -1.57682988606, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_104_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "objectName : truck",
+                "distance : 134.5 m"
+            ],
+            "public_description": "Vehicles, which are trucks located approximately within 134.5 meters, have a width ranging from 2.4 to 2.8 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.5648042993395086, 914.225769, 149.872665, 971.513, 229.717453, 3.011934, 2.597727, 9.002668, -1.27579965266, -15.7240606282, 104.072837164, -1.5770624042, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

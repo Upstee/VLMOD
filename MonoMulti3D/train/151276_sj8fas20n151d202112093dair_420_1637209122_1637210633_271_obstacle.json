@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_271_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from 1.4 to 1.8 meters, are positioned at a distance of approximately 10 to 15 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.822962521071929, 1689.327881, 333.251251, 1833.982544, 435.167511, 1.626473, 1.604367, 2.210991, 16.1047107112, -2.83315582055, 44.2101879275, 3.17229834874, 'black']",
+                "['car', 0, 0, 4.710972970083048, 955.854248, 179.426559, 1005.117615, 225.889511, 1.227436, 1.775821, 4.226481, 0.63378880884, -12.5302130727, 81.9875628933, 4.71870312039, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_271_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.710972970083048, 955.854248, 179.426559, 1005.117615, 225.889511, 1.227436, 1.775821, 4.226481, 0.63378880884, -12.5302130727, 81.9875628933, 4.71870312039, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_271_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "distance : 82.9 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and located within approximately 80 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.822962521071929, 1689.327881, 333.251251, 1833.982544, 435.167511, 1.626473, 1.604367, 2.210991, 16.1047107112, -2.83315582055, 44.2101879275, 3.17229834874, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

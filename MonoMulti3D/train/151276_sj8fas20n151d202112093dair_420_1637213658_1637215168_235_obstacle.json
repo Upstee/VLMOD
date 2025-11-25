@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_235_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5536019529772924, 875.375305, 539.049744, 1043.135986, 726.351624, 0.918289, 1.791746, 4.282163, -0.02337623514, 1.0050487391, 25.6911723126, -1.5545118464, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_235_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "appearance : black",
+                "distance : 156.0 m"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located approximately within 156 meters, have a height ranging from 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.662071528592034, 804.446472, 267.45694, 878.502502, 341.580963, 1.094427, 1.389828, 4.222649, -2.89509995758, -5.56108218156, 52.2491204595, 1.60671858646, 'black']",
+                "['car', 2, 0, -1.5491203670634546, 797.151062, 803.725952, 1062.485596, 1079.0, 1.094082, 1.806674, 4.552134, -0.23229792726, 3.53056025137, 17.3287939342, -1.56252487835, 'black']",
+                "['car', 0, 0, 2.6090165191345998, 1795.08728, 379.989532, 1919.0, 458.147979, 1.06122, 1.837679, 3.175864, 17.656756409, -2.23729443805, 41.0655382912, 3.01508529023, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_235_obstacle.json",
+            "public_properties": [
+                "height : 2.0 to 2.4 m",
+                "facing_direction : facing me",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are facing me and identified as trucks, have a height ranging approximately from 2.0 to 2.4 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.5557981719485148, 908.631714, 94.242386, 944.61554, 142.453659, 2.164469, 1.947569, 8.118449, -2.20191857839, -24.0675424411, 127.928218618, 1.53858773006, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

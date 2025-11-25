@@ -1,0 +1,58 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_209_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "facing_direction : facing me",
+                "distance : 130.5 m",
+                "appearance : black",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing me, are located approximately 130 meters away, appear black, and are partially occluded, with heights ranging from 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7701073738148263, 272.321655, 156.740112, 323.143493, 189.110061, 1.131306, 1.417859, 4.137296, -32.5359459841, -15.8164211628, 125.340789637, 1.51613288227, 'black']",
+                "['car', 0, 1, 1.7483136771414836, 282.44693, 171.581131, 336.533417, 210.770126, 1.21363, 1.373489, 4.213866, -28.5455484744, -13.3203578263, 111.819455346, 1.49836947579, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_209_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : facing me",
+                "appearance : black",
+                "occlusion : no occluded",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are facing me, appear black, are not occluded, and are located in the top left of the scene, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.734706307609359, 280.91507, 194.227859, 357.515381, 247.520782, 1.371788, 1.819821, 4.244142, -23.5769490232, -10.0500878522, 93.7115989869, 1.4882312546, 'black']",
+                "['car', 0, 0, 1.76596339183912, 193.920441, 188.102524, 268.952362, 237.628967, 1.325223, 1.710392, 4.314085, -27.6423562092, -10.7800437571, 97.5843465643, 1.48992843098, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_209_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, facing me, not occluded, and identified as cars, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.734706307609359, 280.91507, 194.227859, 357.515381, 247.520782, 1.371788, 1.819821, 4.244142, -23.5769490232, -10.0500878522, 93.7115989869, 1.4882312546, 'black']",
+                "['car', 0, 0, 1.76596339183912, 193.920441, 188.102524, 268.952362, 237.628967, 1.325223, 1.710392, 4.314085, -27.6423562092, -10.7800437571, 97.5843465643, 1.48992843098, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

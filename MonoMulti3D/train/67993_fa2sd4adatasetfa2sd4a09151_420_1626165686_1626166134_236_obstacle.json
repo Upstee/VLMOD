@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_236_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.1922097999486918, 1297.192749, 155.878891, 1373.298096, 189.596237, 1.759443, 1.880162, 4.174926, 22.0108604778, -21.7661469027, 131.388583139, -0.0262261920102, 'white']",
+                "['car', 0, 0, 2.7932556442038727, 1622.376587, 262.155914, 1781.873657, 326.519073, 1.518923, 1.980179, 3.82139, 21.117370676, -6.81399073031, 63.0386379708, 3.1164972747, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_236_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 122.0 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located approximately 122.0 meters away and positioned at the top, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.599741451747754, 760.597351, 168.666107, 797.957764, 200.48172, 1.375242, 1.909734, 4.458573, -10.4799596692, -19.3892124894, 119.96825083, 1.51260653768, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_236_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.7 to 2.1 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.599741451747754, 760.597351, 168.666107, 797.957764, 200.48172, 1.375242, 1.909734, 4.458573, -10.4799596692, -19.3892124894, 119.96825083, 1.51260653768, 'black']",
+                "['car', 0, 0, 2.7932556442038727, 1622.376587, 262.155914, 1781.873657, 326.519073, 1.518923, 1.980179, 3.82139, 21.117370676, -6.81399073031, 63.0386379708, 3.1164972747, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_272_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6988452976006565, 276.97522, 271.737762, 372.288513, 355.650146, 1.499767, 1.636678, 4.200918, -15.5473097227, -5.08782552201, 65.8515050583, 1.4669944784, 'white']",
+                "['car', 0, 1, 1.7968489671053391, 188.078461, 251.774948, 290.668549, 342.598938, 1.806177, 1.534217, 4.197373, -18.6284925991, -5.67480637256, 69.7783331696, 1.53596646531, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_272_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "occlusion : no occluded",
+                "distance : 56.0 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded, are located approximately within 56 meters, and have a black appearance, which range in length from 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.64295213879399, 1759.203491, 367.282776, 1919.0, 459.818207, 1.231357, 2.118433, 4.118889, 16.5866641194, -2.10408319875, 49.8304873109, 2.9642782246, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145413_fa2sd4a10W152AIR_420_1626160089_1626160257_272_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.9 to 2.3 meters, are present in the scene.",
+            "label_3": [
+                "['car', 1, 0, 2.64295213879399, 1759.203491, 367.282776, 1919.0, 459.818207, 1.231357, 2.118433, 4.118889, 16.5866641194, -2.10408319875, 49.8304873109, 2.9642782246, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

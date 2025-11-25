@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_232_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6175853757202052, 688.71991, 217.265701, 744.527039, 263.47995, 1.305415, 1.899466, 4.32434, -9.65029843476, -11.2900217315, 83.2648122635, 1.5022012928, 'white']",
+                "['car', 0, 0, -0.3975115759733898, 1611.456177, 138.859222, 1712.172364, 181.755828, 1.970803, 1.932754, 4.497009, 36.2115822975, -19.2982483281, 114.155567714, -0.0903391738734, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_232_obstacle.json",
+            "public_properties": [
+                "height : 0.4 to 0.8 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars with no occlusion, have a height ranging from approximately 0.4 to 0.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.553577652614232, 1098.43457, 673.252747, 1316.17456, 881.371521, 0.618903, 1.424616, 4.290076, 2.20641541913, 2.07950651798, 21.2760949393, 4.65691223701, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_232_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "distance : 48.8 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and located within approximately 48.8 meters, have a width ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.553577652614232, 1098.43457, 673.252747, 1316.17456, 881.371521, 0.618903, 1.424616, 4.290076, 2.20641541913, 2.07950651798, 21.2760949393, 4.65691223701, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

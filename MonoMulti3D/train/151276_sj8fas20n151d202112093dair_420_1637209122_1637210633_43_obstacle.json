@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_43_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 94.5 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 94.5 meters and partially occluded, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.7933675821632122, 1730.770752, 390.149994, 1916.196777, 472.982758, 1.077523, 1.716265, 2.706209, 16.0094530589, -1.9925188043, 40.7467515165, 3.16773948099, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_43_obstacle.json",
+            "public_properties": [
+                "length : 2.5 to 2.9 m",
+                "place : right",
+                "distance : 94.5 m",
+                "appearance : black",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are located on the right side, are approximately within 94.5 meters, appear black, and are side-facing me, have lengths ranging from 2.5 to 2.9 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.7933675821632122, 1730.770752, 390.149994, 1916.196777, 472.982758, 1.077523, 1.716265, 2.706209, 16.0094530589, -1.9925188043, 40.7467515165, 3.16773948099, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637209122_1637210633_43_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "distance : 94.5 m",
+                "place : top",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located approximately 94.5 meters away and positioned at the top, are cars with heights ranging from 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.682133556682331, 949.101257, 159.484375, 994.361877, 199.015518, 1.205682, 1.778683, 4.33564, 0.331139385252, -15.2734155428, 93.2083090854, 4.6856862227, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

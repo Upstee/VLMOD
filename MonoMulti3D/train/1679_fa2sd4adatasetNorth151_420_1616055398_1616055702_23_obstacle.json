@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_23_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.07435872591245711, 670.981323, 234.406952, 832.194336, 294.983643, 1.562541, 1.870856, 4.810206, -5.7993211002, -8.02249749025, 67.655672255, -0.0111504337626, 'white']",
+                "['car', 0, 0, 4.6733076217801015, 922.448914, 140.819717, 954.064148, 168.009689, 1.332636, 1.770616, 4.777808, -0.15861579416, -23.3077456348, 135.144289055, 4.67213394495, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_23_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "place : top",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars located on the top and facing away from me, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6733076217801015, 922.448914, 140.819717, 954.064148, 168.009689, 1.332636, 1.770616, 4.777808, -0.15861579416, -23.3077456348, 135.144289055, 4.67213394495, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055398_1616055702_23_obstacle.json",
+            "public_properties": [
+                "length : 5.0 to 5.4 m",
+                "facing_direction : facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me and identified as cars, have a length of approximately 5.0 to 5.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.096057132081658, 400.516907, 319.432007, 560.979248, 417.238007, 1.328356, 1.049362, 5.224937, -9.87609518914, -3.38595438025, 46.7761976188, 0.887978070405, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

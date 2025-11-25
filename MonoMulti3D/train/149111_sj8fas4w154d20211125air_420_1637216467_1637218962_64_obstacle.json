@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_64_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 121.8 m"
+            ],
+            "public_description": "Vehicles, which are located approximately within 120 meters, have widths ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.697894918902658, 853.952637, 158.380417, 898.844727, 196.880402, 1.350103, 1.963568, 4.171242, -5.57633219519, -14.5520087091, 99.5423661523, 4.64193372224, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_64_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "distance : 135.7 m"
+            ],
+            "public_description": "Vehicles, which are side facing me, not occluded, and located within approximately 135 meters, have a width ranging from 2.0 to 2.4 meters.",
+            "label_3": [
+                "['bus', 0, 0, -0.3493962083190534, 1690.016724, 123.951614, 1840.212159, 180.878982, 2.393085, 2.212275, 6.242449, 36.6010621327, -15.9294547709, 104.634971319, -0.0129017096513, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_64_obstacle.json",
+            "public_properties": [
+                "length : 6.0 to 6.4 m",
+                "facing_direction : side facing me",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are facing sideways towards me and located in the top right area of the scene, have lengths ranging from approximately 6.0 to 6.4 meters.",
+            "label_3": [
+                "['bus', 0, 0, -0.3493962083190534, 1690.016724, 123.951614, 1840.212159, 180.878982, 2.393085, 2.212275, 6.242449, 36.6010621327, -15.9294547709, 104.634971319, -0.0129017096513, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

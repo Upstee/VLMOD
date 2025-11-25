@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_33_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "place : top right",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are cars not occluded and positioned at the top right of the scene, are side-facing me and have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.6676920144336713, 1862.603882, 190.156158, 1919.0, 244.441116, 1.266234, 1.864007, 3.537404, 28.6603774455, -8.61880125202, 66.3965589851, 3.0751856048, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_33_obstacle.json",
+            "public_properties": [
+                "length : 3.3 to 3.7 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are side-facing me, have a length of approximately 3.3 to 3.7 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.6676920144336713, 1862.603882, 190.156158, 1919.0, 244.441116, 1.266234, 1.864007, 3.537404, 28.6603774455, -8.61880125202, 66.3965589851, 3.0751856048, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_33_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : side facing me",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are side facing me, black in appearance, and not occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.6676920144336713, 1862.603882, 190.156158, 1919.0, 244.441116, 1.266234, 1.864007, 3.537404, 28.6603774455, -8.61880125202, 66.3965589851, 3.0751856048, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

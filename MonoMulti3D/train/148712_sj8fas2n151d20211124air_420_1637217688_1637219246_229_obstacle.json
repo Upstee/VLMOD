@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148712_sj8fas2n151d20211124air_420_1637217688_1637219246_229_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8326754050922238, 222.353165, 105.327965, 281.726807, 162.160553, 1.342881, 0.685102, 4.293944, -22.9641885611, -11.8778436128, 88.5820003211, 1.57901733704, 'white']",
+                "['car', 0, 0, 1.7717775306163825, 393.41214, 110.913567, 464.637756, 173.06308, 1.349516, 1.189084, 4.258648, -16.004152717, -10.7149878086, 81.9953553608, 1.57901733704, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148712_sj8fas2n151d20211124air_420_1637217688_1637219246_229_obstacle.json",
+            "public_properties": [
+                "width : 0.9 to 1.3 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 0.9 to 1.3 meters in width.",
+            "label_3": [
+                "['car', 0, 0, 1.7717775306163825, 393.41214, 110.913567, 464.637756, 173.06308, 1.349516, 1.189084, 4.258648, -16.004152717, -10.7149878086, 81.9953553608, 1.57901733704, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148712_sj8fas2n151d20211124air_420_1637217688_1637219246_229_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "place : top",
+                "distance : 84.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars located on the top and are not occluded, are positioned within approximately 84.2 meters, and their lengths range from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.657252160378264, 1008.392151, 162.888107, 1089.9646, 237.1418, 1.245078, 1.764448, 4.252043, 1.90735455668, -7.4830392172, 67.9062469825, 4.68533283459, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

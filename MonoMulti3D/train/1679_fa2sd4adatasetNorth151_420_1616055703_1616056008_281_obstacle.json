@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_281_obstacle.json",
+            "public_properties": [
+                "width : 1.0 to 1.4 m",
+                "place : top left",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are facing me, have a width ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8966238962712987, 169.896561, 262.026703, 267.847992, 327.82312, 1.267516, 1.23183, 4.228508, -19.9865610839, -6.50385451477, 60.7555304105, 1.57880822765, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_281_obstacle.json",
+            "public_properties": [
+                "length : 4.8 to 5.2 m",
+                "objectName : van",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "distance : 65.5 m"
+            ],
+            "public_description": "Vehicles, which are vans facing sideways towards me, are not occluded and are located within approximately 65 meters, have a length ranging from 4.8 to 5.2 meters.",
+            "label_3": [
+                "['van', 0, 0, 3.0894257064258603, 389.078796, 352.105652, 677.250671, 467.386505, 1.566939, 1.833396, 5.130055, -7.62013675954, -2.03257680008, 40.9803699695, 2.90557937975, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055703_1616056008_281_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 65.7 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately 65 meters away, facing me, and not occluded, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.830866409522802, 288.562195, 256.223999, 381.076142, 318.593842, 1.239147, 1.459517, 4.251886, -17.3224676737, -6.95177327042, 62.7441144476, 1.56149533422, 'white']",
+                "['car', 0, 0, 1.8966238962712987, 169.896561, 262.026703, 267.847992, 327.82312, 1.267516, 1.23183, 4.228508, -19.9865610839, -6.50385451477, 60.7555304105, 1.57880822765, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

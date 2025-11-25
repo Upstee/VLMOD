@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_263_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "appearance : white",
+                "occlusion : no occluded",
+                "distance : 100.5 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance, not occluded, and located within approximately 100 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.04825457904622937, 1480.536621, 258.789917, 1696.468628, 336.74939, 1.450943, 1.942408, 4.708154, 13.8194597998, -4.60398624394, 50.8376877856, 0.217166726105, 'white']",
+                "['car', 0, 0, 3.9080782824403393, 1109.92395, 179.155502, 1227.855224, 234.804504, 1.590919, 1.968085, 4.055833, 6.51242868067, -10.6956082495, 79.8565679108, 3.9894497823, 'white']",
+                "['van', 0, 0, 2.7127601940439847, 1865.013428, 176.429321, 1919.0, 236.790405, 1.452476, 1.887303, 3.692654, 28.8693919081, -8.85037899136, 66.5452619539, 3.12208686541, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_263_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : partially occluded",
+                "distance : 100.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 100 meters, are cars with widths ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.7221290322254936, 1849.284912, 200.911987, 1919.0, 259.313324, 1.326608, 1.864367, 3.007863, 26.8148895986, -7.82704076967, 63.4306349525, 3.12208686541, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_263_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : top right",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located in the top right corner of the scene, which are identified as cars, have a height ranging approximately from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.04825457904622937, 1480.536621, 258.789917, 1696.468628, 336.74939, 1.450943, 1.942408, 4.708154, 13.8194597998, -4.60398624394, 50.8376877856, 0.217166726105, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

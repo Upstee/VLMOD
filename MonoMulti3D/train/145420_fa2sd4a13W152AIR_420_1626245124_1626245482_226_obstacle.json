@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145420_fa2sd4a13W152AIR_420_1626245124_1626245482_226_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 1, 1, 0.3743432387610801, 0.0, 242.510284, 135.740784, 317.344482, 1.418407, 1.796104, 4.271775, -22.3916543819, -6.26146125666, 52.418051144, -0.0293677805109, 'black']",
+                "['car', 0, 1, 2.8671124847514378, 1436.182739, 231.338684, 1617.58789, 295.320007, 1.405625, 1.854197, 4.485852, 15.7443264565, -7.83346442692, 60.9414302963, 3.11993606095, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145420_fa2sd4a13W152AIR_420_1626245124_1626245482_226_obstacle.json",
+            "public_properties": [
+                "height : 1.7 to 2.1 m",
+                "occlusion : partially occluded",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located in the top left of the scene, have a height ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 1, 1, 0.4116593101683558, 0.0, 254.05867, 78.58242, 359.705261, 1.770694, 1.977521, 5.260397, -21.7580406758, -4.71722857682, 46.094041446, -0.0293677805109, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145420_fa2sd4a13W152AIR_420_1626245124_1626245482_226_obstacle.json",
+            "public_properties": [
+                "height : 3.0 to 3.4 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a height ranging from approximately 3.0 to 3.4 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.548301261303489, 973.227539, 68.536194, 1005.974548, 117.835251, 3.240739, 2.314124, 6.639565, 2.13087579103, -34.202981804, 168.016387478, -1.53561939386, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

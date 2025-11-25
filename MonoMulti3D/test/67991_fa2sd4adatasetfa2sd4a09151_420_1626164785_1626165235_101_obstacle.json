@@ -1,0 +1,11 @@
+{
+    "public_description": [
+        "Vehicles, which are side facing me, located approximately 47.8 meters away, not occluded, and positioned in the center, have a width ranging from 1.7 to 2.1 meters.",
+        "Vehicles, which are cars facing sideways towards me and located in the center, have a width ranging approximately from 1.9 to 2.3 meters.",
+        "Vehicles, which are side facing me and located approximately within 67.5 meters, have a width ranging from 1.9 to 2.3 meters."
+    ],
+    "test_data": [
+        "car 0 0 -0.11363916954993288 1041.366821 314.576721 1245.571655 406.312256 1.61485 1.915502 4.199214 3.72140637519 -3.55561233724 47.4963858603 -0.0354475539762 white",
+        "van 0 0 2.798794013090025 1637.382202 236.94664 1859.196655 325.813019 2.163968 2.051178 5.524419 22.4717289054 -6.87063522273 63.2374316355 3.14023132462 silver-grey"
+    ]
+}

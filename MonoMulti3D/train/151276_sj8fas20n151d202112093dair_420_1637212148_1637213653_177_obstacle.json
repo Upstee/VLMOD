@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_177_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "occlusion : no occluded",
+                "place : bottom",
+                "distance : 15.0 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the bottom of the scene, are within approximately 15.0 meters, and have a height ranging from 0.7 to 1.1 meters.",
+            "label_3": [
+                "['van', 2, 0, -1.567783894160845, 792.623535, 935.624146, 1093.110718, 1079.0, 0.866624, 1.680804, 4.266647, -0.145931102104, 3.90817243734, 14.4761646928, -1.57786433758, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_177_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "distance : 154.8 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and located within approximately 150 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.692037037413298, 929.814087, 186.916672, 984.318237, 238.834198, 1.290524, 1.818075, 4.33503, -0.258127922076, -11.4245337442, 77.3883145857, 4.68870156014, 'silver-grey']",
+                "['van', 2, 0, -1.567783894160845, 792.623535, 935.624146, 1093.110718, 1079.0, 0.866624, 1.680804, 4.266647, -0.145931102104, 3.90817243734, 14.4761646928, -1.57786433758, 'black']",
+                "['car', 0, 0, 4.69965470630379, 829.346985, 692.367249, 1042.755127, 923.481202, 0.395016, 1.747856, 4.779492, -0.291218137636, 2.11002527149, 20.2624591175, 4.68528339595, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_177_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.1 to 1.5 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 4.692037037413298, 929.814087, 186.916672, 984.318237, 238.834198, 1.290524, 1.818075, 4.33503, -0.258127922076, -11.4245337442, 77.3883145857, 4.68870156014, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

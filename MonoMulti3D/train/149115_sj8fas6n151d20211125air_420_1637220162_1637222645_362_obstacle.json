@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_362_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white in appearance and facing away from me, have a width ranging approximately between 1.6 to 2.0 meters.",
+            "label_3": [
+                "['bus', 0, 0, -1.2783597693911566, 347.620483, 220.748917, 480.255798, 324.730561, 3.074768, 1.815023, 10.572432, -20.9246419516, -9.03668432245, 83.7773896776, -1.52311704404, 'white']",
+                "['car', 2, 0, -1.4100482642426395, 211.034576, 855.035095, 511.180023, 1079.0, 1.022341, 1.745804, 4.202247, -5.00650522666, 4.02193105564, 18.7392674003, -1.67111728427, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_362_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "occlusion : no occluded",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are buses and are not occluded, have a height ranging from approximately 2.9 to 3.3 meters.",
+            "label_3": [
+                "['bus', 0, 0, -1.2783597693911566, 347.620483, 220.748917, 480.255798, 324.730561, 3.074768, 1.815023, 10.572432, -20.9246419516, -9.03668432245, 83.7773896776, -1.52311704404, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149115_sj8fas6n151d20211125air_420_1637220162_1637222645_362_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a height ranging from approximately 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.258692170434664, 1538.83728, 847.154724, 1919.0, 1079.0, 0.976807, 2.126602, 4.227941, 6.65269468437, 3.87496754083, 18.3641491258, 4.60625173505, 'black']",
+                "['car', 2, 0, -1.4100482642426395, 211.034576, 855.035095, 511.180023, 1079.0, 1.022341, 1.745804, 4.202247, -5.00650522666, 4.02193105564, 18.7392674003, -1.67111728427, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148710_sj8fas2e152d20211124air_420_1637218742_1637221303_498_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "appearance : white",
+                "distance : 22.4 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, are facing away from me, have a white appearance, and are located within approximately 22.4 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4494562911488929, 1135.812622, 892.599548, 1480.550903, 1079.0, 1.016859, 1.687811, 4.492966, 2.41181404491, 4.09274992433, 14.963696074, -1.28965294165, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148710_sj8fas2e152d20211124air_420_1637218742_1637221303_498_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "occlusion : no occluded",
+                "distance : 91.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and located within approximately 90 meters, have a length ranging from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4494562911488929, 1135.812622, 892.599548, 1480.550903, 1079.0, 1.016859, 1.687811, 4.492966, 2.41181404491, 4.09274992433, 14.963696074, -1.28965294165, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148710_sj8fas2e152d20211124air_420_1637218742_1637221303_498_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8077013761107774, 1242.703491, 167.754623, 1293.937988, 204.622955, 1.184937, 1.353823, 4.294549, 13.4457037255, -14.5640762189, 102.535372326, 1.93808974404, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.969252,0.000000,982.541072,0,0.000000,2334.065991,530.992877,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.09104858,-0.9770212,-0.1927169,6.88000822067"
+        }
+    ]
+]

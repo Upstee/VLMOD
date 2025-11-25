@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62516_fa2sd4a10East154_420_1625823740_1625824485_180_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "objectName : car",
+                "appearance : white",
+                "place : top",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are white cars located at the top and facing me, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.755004676544085, 643.683533, 201.24762, 710.522339, 254.379395, 1.359755, 1.55243, 4.148634, -9.98070087385, -10.6487948147, 76.1465171945, 1.62467531581, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62516_fa2sd4a10East154_420_1625823740_1625824485_180_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.4 to 1.8 meters, are present in the scene.",
+            "label_3": [
+                "['truck', 0, 0, 1.8862741107808247, 344.52179, 183.004822, 467.949707, 300.300171, 2.669302, 1.599486, 6.149176, -16.4850799734, -7.99369417769, 64.9956752858, 1.63787862661, 'red']",
+                "['car', 0, 0, 1.755004676544085, 643.683533, 201.24762, 710.522339, 254.379395, 1.359755, 1.55243, 4.148634, -9.98070087385, -10.6487948147, 76.1465171945, 1.62467531581, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62516_fa2sd4a10East154_420_1625823740_1625824485_180_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : truck",
+                "occlusion : no occluded",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are red trucks that are not occluded, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.8862741107808247, 344.52179, 183.004822, 467.949707, 300.300171, 2.669302, 1.599486, 6.149176, -16.4850799734, -7.99369417769, 64.9956752858, 1.63787862661, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.712031,0.000000,963.763539,0,0.000000,2315.806501,571.831867,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0001480018,-0.9738427,-0.2272234,7.07289743423"
+        }
+    ]
+]

@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_16_obstacle.json",
+            "public_properties": [
+                "height : 2.8 to 3.2 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles which are facing me and not occluded, whose heights range from approximately 2.8 to 3.2 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.78535879871954, 288.808746, 171.386337, 468.687103, 314.050323, 3.047989, 2.689329, 11.593327, -16.7032434744, -7.86575228121, 66.219735743, 1.53827333585, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_16_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "appearance : black",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located at the top, have a height ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.681065958746611, 645.478699, 152.150024, 693.364685, 187.259948, 1.486486, 2.01377, 4.214929, -14.2298982687, -18.8950370354, 114.946051644, 1.55789630044, 'black']",
+                "['car', 0, 0, 4.681599661353264, 947.289429, 257.535797, 1014.336792, 319.65741, 1.263571, 1.822383, 4.175961, 1.14076442758, -7.02870382223, 63.7599325424, 4.69948930902, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052954_1616053259_16_obstacle.json",
+            "public_properties": [
+                "length : 5.0 to 5.4 m",
+                "distance : 137.7 m"
+            ],
+            "public_description": "Vehicles, which are located approximately within 137.7 meters, have lengths ranging from 5.0 to 5.4 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.3570770512852598, 47.308338, 120.664063, 155.591709, 170.603745, 2.569149, 2.201518, 5.232572, -48.5955684822, -21.6763986803, 126.817783789, -0.00885628968529, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

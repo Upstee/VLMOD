@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_111_obstacle.json",
+            "public_properties": [
+                "height : 1.9 to 2.3 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a height ranging from approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['bus', 2, 0, 4.32896095570587, 1285.55835, 865.137695, 1919.0, 1079.0, 2.256579, 2.581936, 10.043413, 3.18242546407, 5.1400044151, 8.53335062006, 4.68592413828, 'white']",
+                "['bus', 0, 0, 2.840108785902534, 1661.483765, 117.784836, 1847.395874, 166.696366, 2.07229, 2.700348, 8.005195, 36.7949367489, -16.8993943469, 106.710699194, 3.17215270823, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_111_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 1.7 to 2.1 meters in width.",
+            "label_3": [
+                "['car', 1, 0, 2.688838873756503, 1799.072021, 287.588074, 1919.0, 367.799073, 1.505295, 1.905253, 4.373757, 21.5355021866, -3.84708710403, 51.8288868902, 3.08264536599, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_111_obstacle.json",
+            "public_properties": [
+                "height : 2.1 to 2.5 m",
+                "occlusion : no occluded",
+                "objectName : bus",
+                "distance : 108.5 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are buses that are not occluded, appear white, and are located within approximately 108.5 meters, have a height ranging from 2.1 to 2.5 meters.",
+            "label_3": [
+                "['bus', 2, 0, 4.32896095570587, 1285.55835, 865.137695, 1919.0, 1079.0, 2.256579, 2.581936, 10.043413, 3.18242546407, 5.1400044151, 8.53335062006, 4.68592413828, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

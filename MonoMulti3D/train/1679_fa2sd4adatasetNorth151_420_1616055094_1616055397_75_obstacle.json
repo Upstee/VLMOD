@@ -1,0 +1,46 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055094_1616055397_75_obstacle.json",
+            "public_properties": [
+                "length : 9.9 to 10.3 m",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are buses, have a length of approximately 9.9 to 10.3 meters.",
+            "label_3": [
+                "['bus', 2, 0, -1.2962105722988781, 0.0, 452.234314, 542.025879, 1079.0, 3.45387, 2.51741, 10.078087, -5.97009625473, 3.23083366901, 20.9657098216, -1.57362336501, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055094_1616055397_75_obstacle.json",
+            "public_properties": [
+                "height : 3.3 to 3.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a height ranging from approximately 3.3 to 3.7 meters.",
+            "label_3": [
+                "['bus', 2, 0, -1.2962105722988781, 0.0, 452.234314, 542.025879, 1079.0, 3.45387, 2.51741, 10.078087, -5.97009625473, 3.23083366901, 20.9657098216, -1.57362336501, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616055094_1616055397_75_obstacle.json",
+            "public_properties": [
+                "length : 9.9 to 10.3 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length of approximately 9.9 to 10.3 meters.",
+            "label_3": [
+                "['bus', 2, 0, -1.2962105722988781, 0.0, 452.234314, 542.025879, 1079.0, 3.45387, 2.51741, 10.078087, -5.97009625473, 3.23083366901, 20.9657098216, -1.57362336501, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

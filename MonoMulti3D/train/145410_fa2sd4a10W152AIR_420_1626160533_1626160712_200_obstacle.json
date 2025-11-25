@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_200_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "place : top left",
+                "distance : 70.3 m",
+                "occlusion : no occluded",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, are approximately within 70.3 meters and are not occluded, with the object name being trucks, have a width ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.8975746662760635, 5.51971, 206.909058, 155.064952, 362.374237, 3.050652, 1.427776, 6.015586, -21.5667463178, -5.08782985809, 66.6859862323, 1.58478382665, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_200_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a red appearance, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7884443179695315, 263.856049, 284.018616, 367.962281, 361.690857, 1.319636, 1.43596, 4.341145, -15.5218636897, -4.88741064321, 64.8765060754, 1.55360628362, 'red']",
+                "['truck', 0, 0, 1.8975746662760635, 5.51971, 206.909058, 155.064952, 362.374237, 3.050652, 1.427776, 6.015586, -21.5667463178, -5.08782985809, 66.6859862323, 1.58478382665, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_200_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 70.3 m",
+                "appearance : red",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are red cars without occlusion and located within approximately 70 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7884443179695315, 263.856049, 284.018616, 367.962281, 361.690857, 1.319636, 1.43596, 4.341145, -15.5218636897, -4.88741064321, 64.8765060754, 1.55360628362, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

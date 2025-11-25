@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_271_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.8253950132574803, 1802.151245, 154.808197, 1919.0, 209.120956, 1.44115, 1.807806, 4.301344, 29.7809164671, -10.5779123288, 71.4628427859, 3.22024255224, 'white']",
+                "['car', 0, 0, 1.6471085860421604, 966.110596, 139.21199, 1010.500672, 185.08435, 1.53672, 1.576336, 4.344501, 1.00368991907, -15.0948989193, 95.1478405374, 1.65765693572, 'silver-grey']",
+                "['car', 2, 0, -1.4401327069442964, 573.930115, 894.467651, 943.338257, 1079.0, 1.100689, 1.799774, 4.464157, -1.18373372702, 4.04815499775, 14.7412884166, -1.52026133497, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_271_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "appearance : white",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white cars facing away from me and not occluded, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4401327069442964, 573.930115, 894.467651, 943.338257, 1079.0, 1.100689, 1.799774, 4.464157, -1.18373372702, 4.04815499775, 14.7412884166, -1.52026133497, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_271_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing away from me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me and identified as cars, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4401327069442964, 573.930115, 894.467651, 943.338257, 1079.0, 1.100689, 1.799774, 4.464157, -1.18373372702, 4.04815499775, 14.7412884166, -1.52026133497, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.106926,0.000000,966.094742,0,0.000000,2328.097764,550.060838,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02378345,-0.9741321,-0.2247244,6.63694858551"
+        }
+    ]
+]

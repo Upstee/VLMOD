@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_215_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "objectName : car",
+                "distance : 52.5 m",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are cars that are approximately within 52.5 meters, are not occluded and appear white, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.2516809196277856, 378.714813, 329.58902, 510.540008, 430.397949, 1.33476, 1.301829, 4.326333, -10.2154497396, -2.9993933857, 44.9432236989, 1.02818145339, 'white']",
+                "['car', 0, 0, -1.3414862614445253, 208.907242, 650.474915, 482.001053, 889.130433, 0.939665, 1.630542, 4.366697, -5.81804367729, 2.25186199027, 21.9679974859, -1.60038415318, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_215_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.1 to 1.5 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.2516809196277856, 378.714813, 329.58902, 510.540008, 430.397949, 1.33476, 1.301829, 4.326333, -10.2154497396, -2.9993933857, 44.9432236989, 1.02818145339, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_215_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "distance : 52.5 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 52.5 meters, have a width ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.4611297981432791, 340.539154, 300.213562, 418.780304, 387.018311, 1.297867, 1.197623, 4.589192, -13.0056580962, -4.26292583141, 50.6475034693, 1.20977294451, 'white']",
+                "['car', 0, 0, 1.2516809196277856, 378.714813, 329.58902, 510.540008, 430.397949, 1.33476, 1.301829, 4.326333, -10.2154497396, -2.9993933857, 44.9432236989, 1.02818145339, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

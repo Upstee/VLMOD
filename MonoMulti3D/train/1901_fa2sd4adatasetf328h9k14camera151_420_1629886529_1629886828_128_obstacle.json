@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_128_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "distance : 24.2 m",
+                "place : bottom right",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located approximately 24.2 meters away in the bottom right of the scene and are not occluded, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.500765344157931, 1314.996826, 671.024536, 1618.317261, 959.081116, 1.077491, 1.575941, 4.540282, 4.17932847432, 2.47441486642, 23.6863058735, 4.67541265533, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_128_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : yellow-orange",
+                "distance : 24.2 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance and located approximately 24.2 meters away, are vans with a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.500765344157931, 1314.996826, 671.024536, 1618.317261, 959.081116, 1.077491, 1.575941, 4.540282, 4.17932847432, 2.47441486642, 23.6863058735, 4.67541265533, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_128_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 4.3 to 4.7 meters in length.",
+            "label_3": [
+                "['van', 0, 0, 4.500765344157931, 1314.996826, 671.024536, 1618.317261, 959.081116, 1.077491, 1.575941, 4.540282, 4.17932847432, 2.47441486642, 23.6863058735, 4.67541265533, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

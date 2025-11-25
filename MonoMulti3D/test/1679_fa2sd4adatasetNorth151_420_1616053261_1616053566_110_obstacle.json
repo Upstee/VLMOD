@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles, which are located at the top of the scene, have a length of approximately 4.0 to 4.4 meters.",
+        "Vehicles, which are partially occluded, have a width ranging from approximately 1.1 to 1.5 meters.",
+        "Vehicles, which are cars, have a height ranging from approximately 1.0 to 1.4 meters."
+    ],
+    "test_data": [
+        "car 0 1 1.8738339924341372 176.878082 257.948456 270.009002 318.128815 1.174602 1.265972 4.226149 -20.4208733314 -6.930496772 62.4464690107 1.55778152528 white",
+        "truck 0 0 0.36928554260131935 53.618729 118.194054 154.008042 165.933686 2.448636 2.422085 4.700218 -48.456180021 -21.9279403689 126.795255114 0.00425171089628 black",
+        "car 0 1 1.6677548112495153 641.148499 136.051193 677.200928 163.522094 1.400409 1.804918 4.208508 -17.5818216343 -23.8218449029 136.715736418 1.53985550569 black"
+    ]
+}

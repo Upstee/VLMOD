@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_264_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are cars with a silver-grey appearance and are not occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5626879481553784, 711.656738, 594.802429, 893.670715, 776.011047, 0.887183, 1.786148, 4.215256, -2.27686080901, 1.6399516761, 29.5235240726, -1.6396558245, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_264_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and identified as cars, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.4847213113349658, 1348.909546, 295.439117, 1546.943482, 368.510589, 1.246218, 1.953306, 4.380288, 10.6213226023, -4.6718964802, 68.6455596882, 3.63823102087, 'black']",
+                "['car', 0, 0, 1.698553625986746, 317.584808, 184.494598, 375.970886, 227.779571, 1.195463, 1.533838, 4.228073, -24.5446766324, -11.534133892, 101.514037144, 1.46132056788, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629892099_1629893096_264_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : silver-grey",
+                "distance : 29.7 m"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance and located within approximately 30 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5626879481553784, 711.656738, 594.802429, 893.670715, 776.011047, 0.887183, 1.786148, 4.215256, -2.27686080901, 1.6399516761, 29.5235240726, -1.6396558245, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247234_1621247385_36_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : bottom right"
+            ],
+            "public_description": "Vehicles, which are located at the bottom right of the scene, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.488249433628429, 1355.332275, 809.791443, 1674.340942, 1065.627442, 0.675597, 1.6474, 4.550682, 4.28051704177, 3.13540598218, 23.3462521936, 4.66958457441, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247234_1621247385_36_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : white",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white in appearance and partially occluded, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.618189544988349, 1022.721863, 756.200562, 1269.469727, 1017.773011, 0.901373, 1.706658, 4.398482, 1.23138005446, 2.902253116, 23.9380280185, 4.66958457441, 'white']",
+                "['car', 0, 1, 1.7173881265721824, 411.610748, 300.158966, 510.775818, 374.402618, 1.318296, 1.774607, 4.153244, -13.0687247334, -4.99406969302, 68.1750630438, 1.52799207698, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247234_1621247385_36_obstacle.json",
+            "public_properties": [
+                "height : 0.7 to 1.1 m",
+                "distance : 24.1 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 24 meters, have a height ranging from 0.7 to 1.1 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.5226878952886256, 611.588379, 818.2995, 846.333557, 1079.0, 0.761851, 1.681164, 4.15951, -2.05882305594, 3.17891899226, 22.5836947626, -1.61360073277, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

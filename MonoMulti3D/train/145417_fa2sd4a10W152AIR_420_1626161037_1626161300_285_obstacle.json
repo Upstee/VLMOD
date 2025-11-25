@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145417_fa2sd4a10W152AIR_420_1626161037_1626161300_285_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are identified as cars, have a width ranging approximately from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.670813072646071, 912.201477, 758.54541, 1162.523437, 1002.774414, 0.671063, 1.817277, 4.2426, 0.393030447133, 2.5765985806, 22.1670363047, 4.68854161625, 'silver-grey']",
+                "['car', 2, 0, 4.505274626727158, 1422.252686, 941.079895, 1882.350342, 1079.0, 1.309757, 1.846318, 4.239049, 3.99043825202, 4.0567500751, 17.1071186514, 4.73443877246, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145417_fa2sd4a10W152AIR_420_1626161037_1626161300_285_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "facing_direction : facing away from me",
+                "distance : 59.6 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are approximately within 60 meters, appear white and have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.53251674099576, 1262.210449, 700.285095, 1526.804809, 920.912536, 0.787121, 1.593734, 4.264833, 3.66084596714, 2.32938704488, 24.8351082113, 4.67886888804, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145417_fa2sd4a10W152AIR_420_1626161037_1626161300_285_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.5 to 1.9 meters, are present in the scene.",
+            "label_3": [
+                "['van', 0, 0, 4.70601922192066, 824.328979, 254.477234, 904.151672, 345.134491, 1.777529, 1.94091, 4.396009, -2.85655978564, -5.62446571339, 69.7336550106, 4.66507825035, 'silver-grey']",
+                "['car', 0, 0, -1.0783686457723687, 527.321411, 297.060974, 689.800232, 398.040375, 1.579919, 1.609209, 4.241748, -7.81699689419, -3.76396675876, 58.9222887873, -1.21026465295, 'yellow-orange']",
+                "['car', 0, 0, -0.2660389996567202, 1252.896606, 380.841064, 1572.649414, 522.243591, 1.750485, 2.114722, 4.533045, 6.81549880785, -0.946550110369, 43.4628382573, -0.110493603866, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

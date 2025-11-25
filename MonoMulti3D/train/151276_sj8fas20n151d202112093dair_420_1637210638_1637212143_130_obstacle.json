@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_130_obstacle.json",
+            "public_properties": [
+                "length : 10.8 to 11.2 m",
+                "occlusion : no occluded",
+                "appearance : black",
+                "place : top",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are not occluded, black in appearance, located at the top, and identified as buses, have lengths ranging approximately from 10.8 to 11.2 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.5949029560962122, 801.564453, 151.264236, 903.559875, 298.686645, 2.811657, 2.58676, 11.015643, -3.05595760904, -8.09665458693, 62.1358001125, 1.54576063887, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_130_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "distance : 62.7 m"
+            ],
+            "public_description": "Vehicles, which are located approximately within 62.7 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.25848080600583984, 1440.368408, 384.963989, 1727.766357, 504.620849, 1.450111, 2.021359, 4.252924, 10.5317203908, -1.39954098882, 37.4042081554, 0.0159786426468, 'black']",
+                "['van', 0, 0, 2.759854188276432, 836.663269, 328.297791, 1115.448852, 457.474854, 1.716291, 1.896121, 4.613756, 0.199482495452, -2.2801140731, 39.4546028897, 2.76491014578, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_130_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.25848080600583984, 1440.368408, 384.963989, 1727.766357, 504.620849, 1.450111, 2.021359, 4.252924, 10.5317203908, -1.39954098882, 37.4042081554, 0.0159786426468, 'black']",
+                "['van', 0, 0, 2.759854188276432, 836.663269, 328.297791, 1115.448852, 457.474854, 1.716291, 1.896121, 4.613756, 0.199482495452, -2.2801140731, 39.4546028897, 2.76491014578, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

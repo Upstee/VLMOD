@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145420_fa2sd4a13W152AIR_420_1626245124_1626245482_165_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "objectName : car",
+                "appearance : black",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are black cars located at the top, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6184603802896125, 825.792725, 133.671951, 869.619324, 179.143951, 1.692136, 1.84892, 4.271183, -5.3547005897, -18.1722977886, 102.212298313, 1.56612020146, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145420_fa2sd4a13W152AIR_420_1626245124_1626245482_165_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located at the top and have a white appearance, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6246170525838461, 780.609375, 171.177979, 844.535156, 232.238724, 1.606976, 1.989549, 4.295861, -5.17796503198, -11.832313395, 75.7910292217, 1.55640407867, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145420_fa2sd4a13W152AIR_420_1626245124_1626245482_165_obstacle.json",
+            "public_properties": [
+                "length : 10.5 to 10.9 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are facing me, have a length of approximately 10.5 to 10.9 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.6306527393243628, 828.969055, 92.625511, 888.536926, 166.81308, 3.016109, 2.452826, 10.659577, -5.3212587754, -20.9259626877, 113.332331881, 1.58373449884, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

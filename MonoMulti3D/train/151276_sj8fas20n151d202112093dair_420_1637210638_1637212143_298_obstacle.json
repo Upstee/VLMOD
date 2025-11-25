@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_298_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "place : top",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are buses located on the top, have a height ranging approximately from 2.9 to 3.3 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.614604021475306, 863.038513, 63.342278, 907.564758, 117.919732, 3.066925, 2.632186, 10.125312, -5.42576151195, -30.2298882952, 152.325124859, 1.57899946441, 'white']",
+                "['bus', 0, 1, 1.6270266898375256, 887.82196, 54.166805, 925.82904, 101.449569, 3.118755, 2.438456, 10.686334, -4.54898177862, -36.1763189428, 176.34698823, 1.60123677848, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_298_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "appearance : white",
+                "facing_direction : facing me",
+                "distance : 180.1 m"
+            ],
+            "public_description": "Vehicles, which are white in appearance and facing me, are located at a distance of approximately 180 meters, with heights ranging from 2.9 to 3.3 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.614604021475306, 863.038513, 63.342278, 907.564758, 117.919732, 3.066925, 2.632186, 10.125312, -5.42576151195, -30.2298882952, 152.325124859, 1.57899946441, 'white']",
+                "['bus', 0, 1, 1.6270266898375256, 887.82196, 54.166805, 925.82904, 101.449569, 3.118755, 2.438456, 10.686334, -4.54898177862, -36.1763189428, 176.34698823, 1.60123677848, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_298_obstacle.json",
+            "public_properties": [
+                "length : 11.5 to 11.9 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "facing_direction : facing me",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are not occluded, white in appearance, facing me, and located at the top, have a length of approximately 11.5 to 11.9 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.613204753274362, 767.361389, 170.778427, 891.740234, 327.632141, 2.474236, 2.64706, 11.700871, -3.29354007081, -6.78137827812, 55.9756012342, 1.55443366164, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

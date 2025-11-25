@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629926104_1629927604_280_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : truck",
+                "occlusion : no occluded",
+                "place : top",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which are trucks that are not occluded, located at the top, and have a yellow-orange appearance, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.5635396093808585, 899.760925, 107.77858, 938.134155, 157.284287, 2.05711, 1.871082, 6.044227, -3.66691647996, -18.9786815603, 113.836646693, -1.59574056653, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629926104_1629927604_280_obstacle.json",
+            "public_properties": [
+                "height : 1.9 to 2.3 m",
+                "facing_direction : facing away from me",
+                "distance : 115.5 m",
+                "appearance : yellow-orange",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are facing away from me and are approximately 115.5 meters away, are yellow-orange trucks with a height ranging from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.5635396093808585, 899.760925, 107.77858, 938.134155, 157.284287, 2.05711, 1.871082, 6.044227, -3.66691647996, -18.9786815603, 113.836646693, -1.59574056653, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629926104_1629927604_280_obstacle.json",
+            "public_properties": [
+                "height : 1.9 to 2.3 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and not occluded, have a height ranging from approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.5635396093808585, 899.760925, 107.77858, 938.134155, 157.284287, 2.05711, 1.871082, 6.044227, -3.66691647996, -18.9786815603, 113.836646693, -1.59574056653, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_204_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "place : top left",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene and have a white appearance, are approximately 0.9 to 1.3 meters in height.",
+            "label_3": [
+                "['car', 0, 1, 1.709018721180346, 439.378204, 287.233398, 524.201965, 353.827331, 1.256818, 1.58715, 4.275745, -13.420773238, -5.82362146916, 72.7888818256, 1.52668704607, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_204_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars facing me without any occlusion, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7493024985134602, 390.279846, 311.097595, 489.54837, 388.510162, 1.306114, 1.547534, 4.230907, -13.0956197973, -4.51299616237, 65.6887324576, 1.55252365673, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621246630_1621246780_204_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "place : top left",
+                "occlusion : partially occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, partially occluded, and have a black appearance, are approximately 1.3 to 1.7 meters in height.",
+            "label_3": [
+                "['car', 0, 1, 1.7184736413333832, 488.992706, 260.078583, 567.527099, 323.565796, 1.398378, 1.619589, 4.267228, -13.5522518615, -7.26206441924, 80.8433930641, 1.55238211178, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

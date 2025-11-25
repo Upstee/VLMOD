@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_91_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white in appearance and facing away from me, have a width ranging approximately between 2.4 to 2.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.663108138288806, 924.765747, 106.652283, 962.298889, 158.675461, 3.63782, 2.603754, 10.003258, -2.23728536321, -32.4381742666, 180.506793389, 4.65071430665, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_91_obstacle.json",
+            "public_properties": [
+                "height : 3.4 to 3.8 m",
+                "facing_direction : facing away from me",
+                "place : top"
+            ],
+            "public_description": "Vehicles facing away from me, which are located at the top, have a height ranging from approximately 3.4 to 3.8 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.663108138288806, 924.765747, 106.652283, 962.298889, 158.675461, 3.63782, 2.603754, 10.003258, -2.23728536321, -32.4381742666, 180.506793389, 4.65071430665, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_91_obstacle.json",
+            "public_properties": [
+                "length : 5.0 to 5.4 m",
+                "distance : 51.4 m",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately 51.4 meters away, are not occluded and have a white appearance, with lengths ranging from 5.0 to 5.4 meters.",
+            "label_3": [
+                "['van', 1, 0, -0.3002210278721725, 1821.253418, 315.652191, 1919.0, 424.14859, 1.785379, 2.041733, 5.158613, 21.2019753359, -3.21821428952, 46.6694041716, 0.126204176655, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

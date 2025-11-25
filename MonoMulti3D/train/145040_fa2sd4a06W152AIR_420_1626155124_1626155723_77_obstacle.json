@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_77_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 55.3 m",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars partially occluded and located within approximately 55 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.6760671629956865, 757.3479, 403.092468, 1022.405334, 531.842285, 1.454281, 1.953819, 4.036674, -1.33080801751, -0.790086269564, 36.9136528074, 2.6400308513, 'yellow-orange']",
+                "['car', 0, 1, 2.814710652711157, 1476.845337, 399.22406, 1755.569946, 519.314331, 1.657578, 1.864462, 4.158599, 11.172957193, -0.830326638975, 37.7151173656, 3.10271997257, 'white']",
+                "['car', 0, 1, 2.434143723005289, 11.248573, 480.793579, 362.175575, 636.210632, 1.028531, 1.712944, 4.399312, -10.5269696199, 0.42564907577, 29.5763740688, 2.09220032909, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_77_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "place : bottom right",
+                "distance : 21.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles located at the bottom right of the scene, which are approximately within 21.7 meters and not occluded, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.582076857957209, 1139.089111, 921.424255, 1491.825073, 1079.0, 0.903824, 1.845743, 4.348523, 2.27302566181, 4.07765277448, 15.4158244084, 4.72846959979, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_77_obstacle.json",
+            "public_properties": [
+                "width : 2.5 to 2.9 m",
+                "distance : 17.3 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 17.3 meters, have a width ranging from 2.5 to 2.9 meters.",
+            "label_3": [
+                "['bus', 2, 0, 4.281374594489729, 1548.101563, 776.695496, 1919.0, 1079.0, 2.34051, 2.727974, 11.505296, 5.42213483713, 4.99375916792, 10.46092644, 4.75957262709, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

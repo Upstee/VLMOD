@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_220_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.5 to 1.9 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.7875847655523702, 436.814331, 206.863998, 509.286621, 260.585083, 1.426848, 1.570787, 4.245121, -16.430680834, -10.3486493894, 77.0644951773, 1.57752312762, 'blue']",
+                "['van', 2, 0, 1.933924874062249, 0.0, 290.414917, 94.33905, 412.9375, 1.84995, 1.675643, 5.162037, -20.3378537955, -3.59014659414, 48.0101979379, 1.53322767508, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_220_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "objectName : car",
+                "appearance : black",
+                "distance : 79.5 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are black cars located approximately within 79.5 meters at the top left of the scene, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.830525988524597, 255.952728, 227.694855, 343.538025, 292.973847, 1.503505, 1.487835, 4.289686, -19.8732087967, -8.24554102756, 68.0331193282, 1.5463226165, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053873_1616054177_220_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "appearance : blue"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a blue appearance, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7875847655523702, 436.814331, 206.863998, 509.286621, 260.585083, 1.426848, 1.570787, 4.245121, -16.430680834, -10.3486493894, 77.0644951773, 1.57752312762, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

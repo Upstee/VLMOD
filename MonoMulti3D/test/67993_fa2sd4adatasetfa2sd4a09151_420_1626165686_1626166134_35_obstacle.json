@@ -1,0 +1,13 @@
+{
+    "public_description": [
+        "Vehicles, which are side facing me and identified as cars, have a width ranging approximately from 1.8 to 2.2 meters.",
+        "Vehicles, which are blue in appearance and located in the top right of the scene at a distance of approximately 85 meters, have a width ranging from 1.8 to 2.2 meters.",
+        "Vehicles, which are located within approximately 85.9 meters, have lengths ranging from 4.0 to 4.4 meters."
+    ],
+    "test_data": [
+        "car 0 0 -1.437345943475776 544.066223 581.383118 747.414123 778.579041 0.965951 1.652561 4.210958 -3.48829628124 1.50134979358 24.1735646345 -1.5806587744 red",
+        "car 0 1 0.11754729157762639 1298.52832 154.418961 1365.747192 191.156418 1.872711 2.077296 3.670207 21.7792431756 -21.6448177452 131.00380286 0.282289503344 white",
+        "car 0 0 1.6859965700041084 691.809631 213.696457 744.402343 258.25061 1.278984 1.537668 4.242355 -9.74143072247 -11.6420201605 84.5148742083 1.57124006812 black",
+        "car 0 0 2.77252109282758 1630.127563 268.134399 1800.227172 337.220459 1.575736 1.963057 3.917187 20.6522833339 -6.27466728679 60.5907908441 3.10102002684 blue"
+    ]
+}

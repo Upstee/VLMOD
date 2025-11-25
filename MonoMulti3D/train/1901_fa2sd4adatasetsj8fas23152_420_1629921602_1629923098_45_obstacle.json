@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_45_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "distance : 101.9 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are approximately within 100 meters and have a black appearance, are characterized by a height ranging from 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.603901523164959, 1043.681274, 882.965881, 1337.528442, 1079.0, 1.097361, 1.62585, 4.23625, 1.32676553248, 4.1518702252, 15.8831326486, 4.68724102973, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_45_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 101.9 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 100 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.650346273429366, 774.651184, 154.37117, 823.509582, 195.543045, 1.431801, 1.838549, 4.276494, -8.73582528475, -15.091781017, 100.356532966, 1.56351724457, 'black']",
+                "['car', 2, 0, 4.603901523164959, 1043.681274, 882.965881, 1337.528442, 1079.0, 1.097361, 1.62585, 4.23625, 1.32676553248, 4.1518702252, 15.8831326486, 4.68724102973, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_45_obstacle.json",
+            "public_properties": [
+                "height : 2.1 to 2.5 m",
+                "objectName : van",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are vans facing me, have a height ranging from approximately 2.1 to 2.5 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.6545129708885593, 744.046265, 157.25473, 796.815674, 230.058121, 2.26047, 1.548712, 4.76998, -8.52484734654, -11.663867333, 85.4851516715, 1.55511844937, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

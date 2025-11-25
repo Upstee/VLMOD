@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245571_1621245723_195_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "objectName : car",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are cars located in the top right of the scene, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.311899996916972, 1409.979492, 301.552734, 1555.8302, 383.10736, 1.425291, 1.977054, 4.249351, 11.9080460075, -4.76182711371, 67.3691151934, 4.48685114325, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245571_1621245723_195_obstacle.json",
+            "public_properties": [
+                "height : 0.6 to 1.0 m",
+                "place : bottom right",
+                "distance : 76.9 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located at the bottom right of the scene, which are approximately within 76.9 meters and not occluded, are identified as cars with heights ranging from 0.6 to 1.0 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.444759161603889, 1438.179565, 970.55658, 1877.508544, 1079.0, 0.790781, 1.907291, 4.256814, 4.52286426525, 4.09394984853, 19.5159071312, 4.67249155609, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245571_1621245723_195_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : white",
+                "distance : 35.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located within approximately 35 meters, are cars with lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.679789521151689, 732.607483, 670.451538, 933.38794, 899.212585, 1.085048, 1.831829, 4.258805, -1.65271630342, 2.42450038954, 27.5571600551, 4.6198871576, 'white']",
+                "['car', 0, 0, 4.59376036175316, 1062.931763, 1026.946655, 1396.838379, 1079.0, 0.603483, 1.688632, 4.268347, 1.44994499553, 4.1567987146, 18.3783301165, 4.67249155609, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

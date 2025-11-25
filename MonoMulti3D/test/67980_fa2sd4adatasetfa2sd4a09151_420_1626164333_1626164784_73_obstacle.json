@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles, which are identified as cars, have a height ranging from approximately 0.9 to 1.3 meters.",
+        "Vehicles, which are approximately within 122.8 meters and not occluded, have a height ranging from 1.4 to 1.8 meters.",
+        "Vehicles, which are side facing me, appear white, and are located within approximately 120 meters, have a width ranging from 1.6 to 2.0 meters."
+    ],
+    "test_data": [
+        "car 0 0 -1.5624858239663548 899.524719 289.496063 972.311218 354.657623 1.094401 1.79096 4.103859 -0.857844348102 -5.51183333291 55.8330307619 -1.57784907477 black",
+        "car 0 1 0.15504906653044054 1293.374634 156.994293 1366.778443 188.330673 1.568753 1.840329 4.036276 21.6415503543 -21.786519892 130.898652105 0.31889748883 white",
+        "car 0 0 -0.2596732018649575 1610.409668 135.749115 1715.380615 174.642975 1.778264 1.816551 4.884051 36.6862619396 -19.8847782595 115.465857107 0.0479636996106 white"
+    ]
+}

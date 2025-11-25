@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_270_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car",
+                "distance : 51.3 m"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 51.3 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5190230877751436, 867.037415, 448.75119, 992.624573, 581.500122, 1.175239, 1.662174, 4.231996, -0.040753448789, 0.255656036598, 41.5362379117, -1.52000424153, 'yellow-orange']",
+                "['car', 0, 0, 1.6602725207141344, 625.901306, 338.091034, 742.430176, 446.934357, 1.358284, 1.745027, 4.233257, -4.59594971717, -1.83282318679, 51.0402069975, 1.57046904209, 'dark-brown']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_270_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are cars facing me, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6602725207141344, 625.901306, 338.091034, 742.430176, 446.934357, 1.358284, 1.745027, 4.233257, -4.59594971717, -1.83282318679, 51.0402069975, 1.57046904209, 'dark-brown']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_270_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : dark-brown",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are dark-brown in appearance and facing me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6602725207141344, 625.901306, 338.091034, 742.430176, 446.934357, 1.358284, 1.745027, 4.233257, -4.59594971717, -1.83282318679, 51.0402069975, 1.57046904209, 'dark-brown']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

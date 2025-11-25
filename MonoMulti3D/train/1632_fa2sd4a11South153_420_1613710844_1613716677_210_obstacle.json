@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_210_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 113.0 m",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 113.0 meters and are not occluded, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.1083902178060352, 1869.794189, 170.485535, 1919.0, 217.995163, 1.695959, 1.143705, 4.341268, 42.0171747481, -15.4317343461, 97.9103109653, 1.51376176616, 'red']",
+                "['car', 0, 0, 4.697446374223671, 979.56543, 209.731018, 1021.22345, 249.903336, 1.269897, 1.725544, 4.420837, 1.48651961737, -13.7960338767, 95.5365461863, 4.71300481474, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_210_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.697446374223671, 979.56543, 209.731018, 1021.22345, 249.903336, 1.269897, 1.725544, 4.420837, 1.48651961737, -13.7960338767, 95.5365461863, 4.71300481474, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_210_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.5322800908020655, 38.710445, 197.944641, 130.695034, 235.140518, 1.548268, 1.852294, 3.81075, -45.0644490387, -16.7709045029, 112.038308813, 3.1498583102, 'black']",
+                "['van', 0, 1, 1.128947853104115, 1812.922974, 165.844437, 1894.82544, 213.040223, 1.663038, 1.607057, 4.330165, 39.3414471471, -15.5193520753, 97.1380812123, 1.51376176616, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

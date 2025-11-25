@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_53_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "objectName : car",
+                "appearance : black",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are black cars located on the left side, have a length of approximately 4.5 to 4.9 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.06264958885664956, 243.956879, 410.82489, 478.786164, 491.277527, 1.171342, 1.937076, 4.834228, -13.3698400281, -1.77406634724, 48.400302273, -0.332163271147, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_53_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.0021278887089267173, 776.8172, 481.841949, 1053.831421, 584.630249, 1.302915, 1.852693, 4.674, -0.822787929003, 0.144617697807, 37.8999944627, -0.0195781489091, 'white']",
+                "['car', 1, 0, 2.6560744920076678, 1871.114868, 344.506012, 1919.0, 397.587158, 1.164408, 1.889353, 4.602402, 28.9274119005, -4.62509389013, 62.8918177791, 3.08717616795, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149116_sj8fas6n151d20211125air_420_1637222649_1637225138_53_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "occlusion : partially occluded",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located on the left side of the scene, have lengths ranging from approximately 4.4 to 4.8 meters.",
+            "label_3": [
+                "['van', 0, 1, 0.28893204253019683, 6.251956, 425.668488, 279.518008, 525.456604, 1.52146, 1.942617, 4.722712, -16.5392541428, -0.925750936344, 44.1903764372, -0.0692008948414, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.683438,0.000000,963.750465,0,0.000000,2317.801632,562.516810,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01268889,-0.9832742,-0.1816893,7.08384561539"
+        }
+    ]
+]

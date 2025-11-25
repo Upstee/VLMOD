@@ -1,0 +1,47 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616057234_1616057538_261_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "objectName : car",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are cars located on the left side of the scene, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.2626343619372156, 349.249207, 331.717773, 487.70987, 424.242492, 1.177138, 1.521195, 4.19277, -10.7460323808, -3.11002617286, 44.9045585523, 1.02774353682, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616057234_1616057538_261_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "place : left"
+            ],
+            "public_description": "Vehicles on the left side of the road, which have a height ranging from approximately 1.5 to 1.9 meters, are positioned in the scene.",
+            "label_3": [
+                "['van', 0, 0, 4.217781336671468, 255.030106, 368.240204, 478.285096, 521.14801, 1.664412, 1.436534, 4.782386, -9.63071867267, -1.17606072037, 36.6173345628, 3.96059610859, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616057234_1616057538_261_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a length of approximately 4.6 to 5.0 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.217781336671468, 255.030106, 368.240204, 478.285096, 521.14801, 1.664412, 1.436534, 4.782386, -9.63071867267, -1.17606072037, 36.6173345628, 3.96059610859, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

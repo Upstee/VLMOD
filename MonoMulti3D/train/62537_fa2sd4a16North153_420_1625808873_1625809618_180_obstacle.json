@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_180_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.642581377589281, 1053.399536, 281.814301, 1136.299927, 354.026947, 1.316511, 1.762659, 4.367767, 2.56562857488, -5.06863061924, 69.2895136382, 4.67959212959, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_180_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.642581377589281, 1053.399536, 281.814301, 1136.299927, 354.026947, 1.316511, 1.762659, 4.367767, 2.56562857488, -5.06863061924, 69.2895136382, 4.67959212959, 'white']",
+                "['car', 0, 1, 4.688027338698703, 936.771484, 232.631714, 999.780273, 293.245087, 1.469684, 1.849466, 4.297973, -0.725698111328, -7.9671061204, 86.0299833791, 4.67959212959, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62537_fa2sd4a16North153_420_1625808873_1625809618_180_obstacle.json",
+            "public_properties": [
+                "length : 11.7 to 12.1 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles which are facing away from me have a length of approximately 11.7 to 12.1 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.582514699377448, 1382.612305, 219.376801, 1565.048218, 394.842865, 2.697822, 2.401634, 11.927378, 10.6207189993, -4.17012268607, 62.2452508004, 4.75151416, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2767.086857,0.000000,990.854246,0,0.000000,2948.181539,560.504816,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.002893861,-0.9856085,-0.1690191,6.65987062454"
+        }
+    ]
+]

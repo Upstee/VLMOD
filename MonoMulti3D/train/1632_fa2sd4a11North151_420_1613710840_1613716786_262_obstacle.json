@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_262_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : white",
+                "occlusion : no occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are white in appearance, not occluded, and located at the top, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.688239499921511, 1021.967407, 170.711929, 1063.529175, 207.750259, 1.390986, 1.877888, 4.26544, 4.87782502333, -16.3394474921, 104.833820576, 4.73473508184, 'white']",
+                "['car', 0, 0, -1.5463338649651546, 927.062317, 145.059341, 962.757568, 176.330459, 1.493935, 1.990056, 4.19901, 0.272290635882, -21.6457396334, 128.184042432, -1.54420965183, 'white']",
+                "['car', 0, 0, 4.680191833206891, 938.361633, 177.889389, 981.595642, 217.292282, 1.402978, 1.847581, 4.270562, 0.870917829144, -15.2527199109, 100.387142475, 4.68886720695, 'white']",
+                "['car', 0, 0, 4.5815958141483515, 988.273254, 135.44371, 1021.967163, 163.02565, 1.477476, 1.675079, 4.186423, 4.20357386333, -24.9249558473, 142.894386382, 4.61100468062, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_262_obstacle.json",
+            "public_properties": [
+                "length : 2.8 to 3.2 m",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a length of approximately 2.8 to 3.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.215387659416712, 301.096283, 416.772644, 498.601776, 526.864563, 1.070324, 1.870939, 2.978739, -8.7784017598, -0.969480335159, 35.4998765664, 3.972970835, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_262_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.5815958141483515, 988.273254, 135.44371, 1021.967163, 163.02565, 1.477476, 1.675079, 4.186423, 4.20357386333, -24.9249558473, 142.894386382, 4.61100468062, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

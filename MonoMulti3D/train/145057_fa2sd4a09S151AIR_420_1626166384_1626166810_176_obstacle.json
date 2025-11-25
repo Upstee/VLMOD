@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_176_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car",
+                "distance : 97.5 m"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 97.5 meters, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.3558330818130233, 698.905762, 270.284271, 792.390442, 335.910217, 1.211606, 1.675496, 4.204151, -6.14622110013, -6.32642510648, 59.3997685813, 1.25272786306, 'black']",
+                "['car', 0, 0, -0.9476389054521721, 898.036011, 257.672302, 1025.340454, 321.598694, 1.347893, 1.635381, 4.183994, -0.214375673116, -7.19990000668, 64.315579921, -0.950972077282, 'white']",
+                "['car', 0, 1, 1.5443239916361537, 673.881348, 239.528183, 741.206421, 299.336456, 1.336587, 1.921548, 4.155387, -8.08416853582, -8.10469722647, 66.931239273, 1.42412306593, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_176_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "facing_direction : facing away from me",
+                "place : top"
+            ],
+            "public_description": "Vehicles facing away from me, which are located at the top, have a height of approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.9476389054521721, 898.036011, 257.672302, 1025.340454, 321.598694, 1.347893, 1.635381, 4.183994, -0.214375673116, -7.19990000668, 64.315579921, -0.950972077282, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145057_fa2sd4a09S151AIR_420_1626166384_1626166810_176_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "distance : 60.1 m",
+                "place : top",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 60 meters at the top of the scene and appear black, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.3558330818130233, 698.905762, 270.284271, 792.390442, 335.910217, 1.211606, 1.675496, 4.204151, -6.14622110013, -6.32642510648, 59.3997685813, 1.25272786306, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

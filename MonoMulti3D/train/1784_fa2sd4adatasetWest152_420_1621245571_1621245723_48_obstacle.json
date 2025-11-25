@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245571_1621245723_48_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "place : top left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are cars, have a height ranging approximately between 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 2, 1, 2.105350628294735, 0.0, 290.872284, 119.777992, 374.916443, 1.624486, 1.504258, 4.300424, -24.3845966877, -5.22403790731, 71.4457138855, 1.77644510325, 'yellow-orange']",
+                "['car', 0, 1, 1.8327172511605339, 350.955322, 262.251007, 445.574707, 335.681946, 1.580167, 1.491817, 4.244151, -16.5907317532, -6.6391523467, 77.3308436316, 1.62137867539, 'white']",
+                "['car', 0, 0, 1.8345051475231247, 249.259918, 297.893799, 362.717468, 387.313873, 1.605757, 1.524537, 4.227003, -16.3713864338, -4.56359920596, 66.10752434, 1.59174149259, 'white']",
+                "['car', 0, 1, 1.792148860629768, 408.827698, 236.887695, 484.051056, 302.069976, 1.552409, 1.274536, 4.426099, -16.6874027949, -8.20549760308, 84.5954306753, 1.59738806859, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245571_1621245723_48_obstacle.json",
+            "public_properties": [
+                "height : 3.4 to 3.8 m",
+                "objectName : bus",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are buses facing me, have a height ranging approximately from 3.4 to 3.8 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.7040014131391086, 524.756714, 137.388626, 617.598206, 240.132599, 3.454772, 2.177476, 11.934433, -17.4865489369, -13.8081063896, 115.49773035, 1.5537409245, 'white']",
+                "['bus', 0, 1, 1.6959174422092955, 602.216553, 119.376175, 677.309937, 206.544479, 3.644936, 2.128887, 12.746664, -17.8003409417, -18.2601779348, 140.257360053, 1.56968031616, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621245571_1621245723_48_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : bottom right",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located at the bottom right of the scene and are partially occluded, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.473874337211157, 1361.353027, 785.227722, 1634.417114, 1037.926391, 0.808523, 1.30474, 4.276219, 4.23304819225, 3.04262146627, 23.7415360455, 4.65031737708, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

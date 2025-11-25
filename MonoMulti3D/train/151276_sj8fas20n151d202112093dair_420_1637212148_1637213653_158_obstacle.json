@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_158_obstacle.json",
+            "public_properties": [
+                "height : 0.4 to 0.8 m",
+                "distance : 154.8 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 150 meters, have a height ranging from 0.4 to 0.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.556469274137594, 830.448364, 606.212524, 1012.57605, 797.203979, 0.646925, 1.752554, 4.253502, -0.421663010932, 1.49837615318, 23.2213412478, -1.57462570493, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_158_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : white",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and partially occluded, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, -1.0882021256078924, 1327.231812, 483.191284, 1560.769532, 625.827759, 1.000411, 1.371344, 4.246661, 6.86497589408, 0.159463342457, 30.9708356764, -0.870069609613, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_158_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded",
+                "place : right"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located on the right side of the scene, have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.9048526927816494, 1306.395386, 360.108398, 1556.848877, 455.864227, 1.292795, 1.820464, 4.172714, 8.65324828, -2.29345005864, 40.6667722321, 3.1145100307, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

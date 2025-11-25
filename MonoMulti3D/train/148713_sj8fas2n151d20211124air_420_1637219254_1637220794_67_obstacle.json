@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148713_sj8fas2n151d20211124air_420_1637219254_1637220794_67_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.640969745545579, 984.447998, 691.764038, 1242.807739, 957.516418, 0.789291, 1.740537, 3.769895, 1.04056193342, 2.31696717837, 21.7257759319, 4.68882844398, 'blue']",
+                "['car', 0, 0, 4.1198039113170095, 75.126755, 270.019653, 282.216461, 380.656982, 1.288744, 1.865047, 3.151735, -13.4589650172, -2.99272469749, 47.1080067784, 3.84151338793, 'white']",
+                "['car', 2, 0, -1.5029738773305448, 542.203247, 760.324402, 852.81189, 1079.0, 1.081976, 1.8411, 4.178701, -1.79434826527, 3.04981904305, 19.5807861562, -1.5943568632, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148713_sj8fas2n151d20211124air_420_1637219254_1637220794_67_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "place : bottom"
+            ],
+            "public_description": "Vehicles facing away from me at the bottom, which have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.640969745545579, 984.447998, 691.764038, 1242.807739, 957.516418, 0.789291, 1.740537, 3.769895, 1.04056193342, 2.31696717837, 21.7257759319, 4.68882844398, 'blue']",
+                "['car', 2, 0, -1.5029738773305448, 542.203247, 760.324402, 852.81189, 1079.0, 1.081976, 1.8411, 4.178701, -1.79434826527, 3.04981904305, 19.5807861562, -1.5943568632, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148713_sj8fas2n151d20211124air_420_1637219254_1637220794_67_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "place : bottom",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me, not occluded, located at the bottom, and identified as cars, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.5029738773305448, 542.203247, 760.324402, 852.81189, 1079.0, 1.081976, 1.8411, 4.178701, -1.79434826527, 3.04981904305, 19.5807861562, -1.5943568632, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

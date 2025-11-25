@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_225_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.4 to 1.8 meters, are present in the scene.",
+            "label_3": [
+                "['van', 0, 0, 2.7749754775685824, 1677.849976, 260.980011, 1848.258667, 335.030334, 1.709338, 1.912444, 3.909192, 22.0390979021, -6.35115947721, 60.7674312155, 3.12290105508, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_225_obstacle.json",
+            "public_properties": [
+                "height : 2.3 to 2.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 2.3 to 2.7 meters, are present in the scene.",
+            "label_3": [
+                "['van', 0, 0, 0.014364078316169055, 895.039612, 270.000671, 1157.192627, 417.571807, 2.573886, 2.199104, 5.337273, 1.16653985418, -3.2799623468, 45.9549440402, 0.0397430536286, 'white']",
+                "['truck', 2, 0, -1.4789852014998486, 185.709625, 643.230957, 1062.740753, 1079.0, 2.454008, 2.581983, 9.711802, -1.01519066367, 3.94242500827, 11.6737243354, -1.5657306988, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_225_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top right",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene and are white cars, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.1795736643492667, 1298.373047, 156.536179, 1377.681885, 188.711792, 1.602801, 1.843085, 4.35679, 22.1045547754, -21.760210778, 130.828323802, 0.346951382423, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

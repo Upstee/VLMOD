@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_210_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "objectName : car",
+                "place : top",
+                "occlusion : no occluded",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars located on top and not occluded, have a height ranging approximately from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5379913163086496, 735.554688, 169.469437, 792.406067, 226.51561, 1.504141, 1.762364, 4.216068, -6.62869905491, -10.7276789073, 93.6638842451, -1.60864464781, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_210_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing me and identified as cars, have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7656891495310043, 145.411423, 250.227432, 274.361969, 354.76242, 1.659569, 1.809742, 4.414764, -16.2307715336, -4.4432278036, 60.2078859021, 1.50236990808, 'black']",
+                "['car', 2, 0, 1.850261072603806, 0.0, 294.539764, 34.469898, 412.334625, 1.596027, 1.848621, 4.214316, -19.2335973874, -2.94025800738, 53.0376429449, 1.50236990808, 'red']",
+                "['car', 0, 1, 1.7612953153837767, 166.298477, 173.152649, 249.530533, 236.457535, 1.633728, 1.792981, 4.366671, -24.83047382, -10.2024041488, 91.6042664465, 1.49659351715, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_210_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance and not occluded, have a width ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.605898402999799, 1026.117798, 311.668549, 1129.505249, 400.109375, 1.125641, 1.597095, 4.131348, 2.2622756351, -3.23157844277, 54.6542733303, 4.64726726238, 'white']",
+                "['car', 0, 0, 1.7890326518503858, 86.774712, 180.463531, 163.277375, 233.93634, 1.354826, 1.485776, 4.427984, -28.1011126455, -10.4718606995, 93.3371410989, 1.49659351715, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

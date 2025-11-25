@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148711_sj8fas2n151d20211124air_420_1637216135_1637217683_267_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "distance : 54.7 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me at a distance of approximately 50 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 2, 0, 4.396604722995869, 1528.010742, 748.938049, 1919.0, 1079.0, 1.641946, 1.820916, 4.317517, 5.21377640903, 3.47646889382, 18.7959824307, 4.6671895041, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148711_sj8fas2n151d20211124air_420_1637216135_1637217683_267_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 19.1 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 19.1 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.4527976403364629, 477.871552, 854.269226, 805.693604, 1079.0, 1.336629, 1.561088, 4.201372, -1.99941841865, 3.81754958422, 18.1101851688, -1.56275531231, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148711_sj8fas2n151d20211124air_420_1637216135_1637217683_267_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are white cars facing away from me and are not occluded, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.580359593282561, 1040.949707, 834.923157, 1391.435059, 1079.0, 1.096551, 1.77136, 4.269164, 1.52610288539, 3.54093008112, 18.7093417649, 4.66174843674, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

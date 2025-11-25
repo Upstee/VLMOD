@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_10_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded, appear white, and are facing away from me, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.450203773705615, 332.308105, 391.271301, 508.632995, 540.410705, 1.415751, 1.539431, 4.755712, -8.47027316563, -0.922865324515, 35.4551233203, 4.21569796362, 'white']",
+                "['car', 0, 0, 4.693476244301722, 934.650452, 265.057495, 1012.707764, 344.841217, 1.563043, 2.036475, 4.299049, 0.863525572926, -5.97065117735, 59.5984596332, 4.7079642891, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_10_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging approximately from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.693476244301722, 934.650452, 265.057495, 1012.707764, 344.841217, 1.563043, 2.036475, 4.299049, 0.863525572926, -5.97065117735, 59.5984596332, 4.7079642891, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613710840_1613716786_10_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "appearance : white",
+                "distance : 59.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, are located approximately within 59.9 meters and are not occluded, have heights ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.450203773705615, 332.308105, 391.271301, 508.632995, 540.410705, 1.415751, 1.539431, 4.755712, -8.47027316563, -0.922865324515, 35.4551233203, 4.21569796362, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

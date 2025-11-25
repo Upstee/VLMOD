@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145048_fa2sd4a08E154AIR_420_1626240189_1626240424_131_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : right",
+                "occlusion : no occluded",
+                "distance : 43.4 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles on the right, which are not occluded, are located approximately within 43.4 meters and are side-facing me, with heights ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.1327809178938787, 1295.891235, 339.19162, 1535.895141, 435.747711, 1.326462, 2.009835, 4.301761, 8.62192525221, -2.17687376492, 42.4564196412, 0.0675716035624, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145048_fa2sd4a08E154AIR_420_1626240189_1626240424_131_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "distance : 50.5 m",
+                "appearance : yellow-orange",
+                "objectName : car",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are approximately 50.5 meters away, have a yellow-orange appearance, are identified as cars, and are side-facing me, with a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.1327809178938787, 1295.891235, 339.19162, 1535.895141, 435.747711, 1.326462, 2.009835, 4.301761, 8.62192525221, -2.17687376492, 42.4564196412, 0.0675716035624, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145048_fa2sd4a08E154AIR_420_1626240189_1626240424_131_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : yellow-orange",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance and side facing me, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.1327809178938787, 1295.891235, 339.19162, 1535.895141, 435.747711, 1.326462, 2.009835, 4.301761, 8.62192525221, -2.17687376492, 42.4564196412, 0.0675716035624, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.359688,0.000000,968.712906,0,0.000000,2332.160319,542.356703,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04369905,-0.9752986,-0.2165251,7.15786361694"
+        }
+    ]
+]

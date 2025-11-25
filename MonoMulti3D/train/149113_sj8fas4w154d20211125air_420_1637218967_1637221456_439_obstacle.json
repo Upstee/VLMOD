@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_439_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles facing me, which have a width of approximately 1.1 to 1.5 meters, are positioned in the scene.",
+            "label_3": [
+                "['car', 0, 1, 1.795399403864865, 557.418335, 169.35939, 614.272583, 210.38504, 1.297055, 1.370214, 4.40689, -17.3304669139, -12.9448715961, 92.0037049154, 1.60921397806, 'white']",
+                "['car', 0, 1, 1.8932274083721785, 311.386719, 231.651535, 412.458069, 296.617676, 1.268687, 1.344252, 4.524676, -18.0447102037, -6.59278641583, 62.2195046141, 1.61095436257, 'black']",
+                "['car', 0, 0, 1.7668016433578424, 559.763672, 195.749084, 623.550354, 243.297699, 1.203677, 1.360229, 4.269217, -14.2257699181, -9.7534710592, 76.6570093491, 1.58331212878, 'white']",
+                "['car', 0, 0, 1.8779346794509346, 321.510101, 253.998001, 449.611969, 348.549347, 1.487618, 1.377557, 4.967158, -14.2243573547, -4.40125699758, 51.1040970021, 1.60646517557, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_439_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "distance : 76.8 m",
+                "facing_direction : facing me",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located approximately 76.8 meters away in the top left area and are facing me, have a height ranging from 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.969113944618792, 91.69709, 296.845184, 226.662025, 376.492218, 0.973712, 0.871001, 4.787246, -17.9219416728, -3.52089690824, 46.9271171525, 1.6042988789, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149113_sj8fas4w154d20211125air_420_1637218967_1637221456_439_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "facing_direction : facing me",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded, facing me, white in appearance, and identified as cars, have a width of approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7668016433578424, 559.763672, 195.749084, 623.550354, 243.297699, 1.203677, 1.360229, 4.269217, -14.2257699181, -9.7534710592, 76.6570093491, 1.58331212878, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

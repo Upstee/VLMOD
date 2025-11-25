@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_288_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : side facing me",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are side facing me and located at the top right of the scene, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.773794257178319, 1696.653442, 234.553879, 1862.316894, 308.742249, 1.997465, 1.873317, 4.401774, 25.6593638413, -8.00127484595, 69.2990809396, 3.1284115563, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_288_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "place : right"
+            ],
+            "public_description": "Vehicles, which are not occluded, are side-facing me and located on the right, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.04943191369713473, 1399.40332, 318.127747, 1619.937133, 403.917908, 1.365452, 1.826357, 4.58021, 12.0009247501, -3.77355536337, 48.5255164681, 0.291878753529, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_288_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "objectName : car",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are side facing me, not occluded, and located at the top right of the scene, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.773794257178319, 1696.653442, 234.553879, 1862.316894, 308.742249, 1.997465, 1.873317, 4.401774, 25.6593638413, -8.00127484595, 69.2990809396, 3.1284115563, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

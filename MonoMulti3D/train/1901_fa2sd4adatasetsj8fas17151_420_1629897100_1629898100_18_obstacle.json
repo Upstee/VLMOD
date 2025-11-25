@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_18_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 97.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 97.2 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.2281366910312415, 0.0, 748.398376, 85.520363, 1073.788818, 1.198923, 1.864494, 4.180243, -8.92420646247, 3.08810138767, 21.9271254052, -1.61465772108, 'black']",
+                "['car', 0, 0, 3.047637609333734, 1690.465454, 316.50824, 1893.151977, 398.154511, 1.41146, 1.842139, 4.300745, 17.8932564211, -3.70482412473, 64.3897761317, 3.31868837378, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_18_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "place : bottom left",
+                "facing_direction : facing away from me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located at the bottom left of the scene and are facing away from me with a black appearance, have a height ranging from approximately 0.5 to 0.9 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.3820672874650737, 204.427658, 728.776184, 490.56456, 954.941101, 0.666182, 1.574882, 4.149281, -5.54635780615, 2.49207235618, 23.4144583883, -1.61465772108, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_18_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.2281366910312415, 0.0, 748.398376, 85.520363, 1073.788818, 1.198923, 1.864494, 4.180243, -8.92420646247, 3.08810138767, 21.9271254052, -1.61465772108, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

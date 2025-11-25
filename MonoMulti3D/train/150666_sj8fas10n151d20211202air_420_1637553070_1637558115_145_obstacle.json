@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_145_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "occlusion : no occluded",
+                "place : center",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are not occluded, located in the center, and have a white appearance, are approximately 1.5 to 1.9 meters in height.",
+            "label_3": [
+                "['car', 0, 0, 0.047793121995287416, 644.278992, 375.871063, 941.154358, 502.491485, 1.579661, 1.992536, 4.629008, -2.87204928166, -1.02172712532, 44.2180632145, -0.0170677163432, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_145_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.047793121995287416, 644.278992, 375.871063, 941.154358, 502.491485, 1.579661, 1.992536, 4.629008, -2.87204928166, -1.02172712532, 44.2180632145, -0.0170677163432, 'white']",
+                "['car', 0, 1, 2.905510721483317, 1427.242065, 318.71524, 1669.715576, 421.816406, 1.670256, 1.898352, 4.342058, 11.4155239119, -2.70658392952, 55.1543429141, 3.10960312449, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637553070_1637558115_145_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 88.1 m",
+                "appearance : white",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are approximately 88.1 meters away, are white and located in the center, with a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.047793121995287416, 644.278992, 375.871063, 941.154358, 502.491485, 1.579661, 1.992536, 4.629008, -2.87204928166, -1.02172712532, 44.2180632145, -0.0170677163432, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

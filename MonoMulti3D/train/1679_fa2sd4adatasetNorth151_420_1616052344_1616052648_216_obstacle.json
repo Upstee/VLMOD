@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_216_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a width of approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.704405160664416, 863.806152, 161.895645, 903.229126, 195.901962, 1.342269, 1.931395, 4.201907, -2.87883687448, -17.6487594959, 109.756286155, 4.6781818157, 'black']",
+                "['van', 0, 0, -1.5669016715308801, 791.289856, 247.341034, 881.256104, 374.768463, 2.330891, 2.069631, 5.270405, -2.53847291962, -4.82395728415, 53.8009747585, -1.61404936215, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_216_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a height ranging from approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.704405160664416, 863.806152, 161.895645, 903.229126, 195.901962, 1.342269, 1.931395, 4.201907, -2.87883687448, -17.6487594959, 109.756286155, 4.6781818157, 'black']",
+                "['car', 0, 0, 4.637920419655697, 935.551514, 134.991165, 965.351258, 162.808914, 1.442471, 1.584486, 4.242063, 0.61397249174, -24.2088968447, 138.696779472, 4.64234711567, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_216_obstacle.json",
+            "public_properties": [
+                "width : 2.3 to 2.7 m",
+                "objectName : bus"
+            ],
+            "public_description": "Vehicles, which are buses, have a width ranging from approximately 2.3 to 2.7 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.610865847881437, 1259.777832, 363.478546, 1570.688477, 799.731689, 2.46473, 2.368773, 12.787707, 5.69419179285, 0.806782263487, 28.6104272952, 4.80732378264, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

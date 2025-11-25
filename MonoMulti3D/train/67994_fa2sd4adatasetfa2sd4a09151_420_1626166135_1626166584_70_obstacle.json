@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_70_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "place : top",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are located on the top and identified as vans, have a length ranging approximately from 4.5 to 4.9 meters.",
+            "label_3": [
+                "['van', 0, 1, 3.0262521330592103, 1134.728271, 239.100418, 1301.595336, 300.325653, 1.520211, 1.921578, 4.793188, 7.47905279015, -7.88162376514, 66.1110558264, 3.13890181967, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_70_obstacle.json",
+            "public_properties": [
+                "height : 0.9 to 1.3 m",
+                "occlusion : no occluded",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the top, have a height ranging approximately from 0.9 to 1.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6876675761600655, 618.241211, 213.276947, 670.462036, 257.980804, 1.299254, 1.512043, 4.262513, -12.7043376192, -11.744179076, 85.2026047673, 1.53965071545, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_70_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "distance : 86.9 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 86.9 meters, have a height ranging from 2.9 to 3.3 meters.",
+            "label_3": [
+                "['truck', 2, 0, 4.524844042925391, 1090.401001, 545.983154, 1919.0, 1079.0, 2.943102, 2.800091, 11.939121, 2.51808668369, 3.95875493518, 13.7212257294, 4.70634210511, 'white']",
+                "['bus', 0, 0, 2.843074110333867, 1335.07019, 197.231613, 1641.976196, 324.58371, 3.145809, 2.990844, 7.909897, 14.8354789378, -6.91986911235, 63.0749613154, 3.0740793216, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

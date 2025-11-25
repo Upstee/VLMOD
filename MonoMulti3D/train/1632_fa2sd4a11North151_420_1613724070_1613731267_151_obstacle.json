@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_151_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 0.28819774189765246, 603.329651, 224.307571, 782.920654, 300.945861, 1.931074, 1.879854, 5.041846, -7.48425475569, -7.7552429289, 66.5042363563, 0.17613123964, 'black']",
+                "['van', 0, 1, 0.36971349328563047, 72.903679, 127.279991, 165.15416, 174.902313, 2.446837, 1.87927, 4.418985, -47.3218298141, -21.3114802171, 126.100943044, 0.0107066258094, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_151_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : yellow-orange",
+                "objectName : van",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are yellow-orange vans facing sideways towards me, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 0.36971349328563047, 72.903679, 127.279991, 165.15416, 174.902313, 2.446837, 1.87927, 4.418985, -47.3218298141, -21.3114802171, 126.100943044, 0.0107066258094, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_151_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : black",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located at the top, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 0.28819774189765246, 603.329651, 224.307571, 782.920654, 300.945861, 1.931074, 1.879854, 5.041846, -7.48425475569, -7.7552429289, 66.5042363563, 0.17613123964, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

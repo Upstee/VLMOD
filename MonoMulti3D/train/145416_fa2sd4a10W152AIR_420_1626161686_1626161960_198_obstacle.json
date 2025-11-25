@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_198_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : facing away from me",
+                "appearance : white",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are facing away from me, appear white, and are located at the top, have a width of approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['truck', 0, 0, -1.4962280511034647, 735.663818, 238.565765, 854.193542, 405.724792, 2.706712, 1.960911, 7.453764, -3.83230121215, -3.82095103324, 59.4889049576, -1.56055959386, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_198_obstacle.json",
+            "public_properties": [
+                "height : 3.1 to 3.5 m",
+                "place : top",
+                "distance : 142.5 m",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located at the top, are approximately within 142.5 meters, facing away from me, and have a white appearance, with a height ranging from 3.1 to 3.5 meters.",
+            "label_3": [
+                "['bus', 0, 1, -1.5167104637127877, 781.063232, 144.978348, 868.225097, 258.400116, 3.264398, 2.525314, 9.973678, -5.32894612503, -10.8597871595, 98.1487773881, -1.5709517809, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145416_fa2sd4a10W152AIR_420_1626161686_1626161960_198_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "appearance : black",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are black and facing away from me, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6420655249583564, 920.451477, 505.528809, 1098.216919, 679.856507, 1.27976, 1.930506, 4.299325, 0.34442716149, 0.81447789794, 34.735805167, 4.65198082338, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

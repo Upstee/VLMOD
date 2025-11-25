@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_198_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "distance : 44.3 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 44.3 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5110039882455104, 1367.026611, 387.833221, 1501.155273, 537.172546, 1.395983, 1.875122, 5.787761, 8.66512087617, -1.12386610661, 38.1692311405, -1.28776915908, 'white']",
+                "['car', 0, 0, 4.684594887743378, 948.082764, 358.326996, 1038.779419, 451.382874, 1.201561, 1.719055, 3.750324, 1.02704085626, -2.5243793001, 44.1745806874, 4.70784028921, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_198_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a width ranging approximately from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.684594887743378, 948.082764, 358.326996, 1038.779419, 451.382874, 1.201561, 1.719055, 3.750324, 1.02704085626, -2.5243793001, 44.1745806874, 4.70784028921, 'silver-grey']",
+                "['car', 0, 0, 0.24464732998961292, 679.921265, 240.530884, 836.896973, 299.53421, 1.454144, 1.684931, 4.437601, -5.50024545965, -7.75923681651, 66.3575396232, 0.161948350768, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_198_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : center",
+                "appearance : silver-grey",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the center, have a silver-grey appearance, and are facing away from me, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.684594887743378, 948.082764, 358.326996, 1038.779419, 451.382874, 1.201561, 1.719055, 3.750324, 1.02704085626, -2.5243793001, 44.1745806874, 4.70784028921, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

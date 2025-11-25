@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145045_fa2sd4a06W152AIR_420_1626155908_1626156703_124_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : no occluded",
+                "facing_direction : facing me",
+                "objectName : car",
+                "distance : 97.0 m"
+            ],
+            "public_description": "Vehicles, which are not occluded, are facing me and are identified as cars, are located within approximately 97.0 meters, and have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8585561789882195, 178.480057, 311.634949, 301.195801, 390.424469, 1.184458, 1.478311, 4.305034, -16.8059089375, -3.96218662379, 50.187428973, 1.53542963023, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145045_fa2sd4a06W152AIR_420_1626155908_1626156703_124_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles, which are not occluded and located at the bottom left of the scene, have heights ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.1026168688883675, 0.0, 896.612061, 202.887207, 1079.0, 1.235616, 1.729441, 4.272143, -6.85742436088, 4.08780138728, 14.683160152, -1.53953944168, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145045_fa2sd4a06W152AIR_420_1626155908_1626156703_124_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "distance : 131.4 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are cars facing me at a distance of approximately 130 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.822756741821623, 465.25119, 227.123093, 539.10144, 270.98169, 1.160125, 1.637849, 4.171818, -17.0967057221, -10.1162391595, 79.5688819017, 1.61110796397, 'black']",
+                "['car', 0, 1, 1.6705940871280711, 820.76947, 173.009689, 857.559997, 204.186615, 1.378392, 1.636024, 4.232386, -7.20908680266, -18.7187791907, 120.935116108, 1.6110533512, 'silver-grey']",
+                "['car', 0, 1, 1.7484093151031197, 637.068359, 204.916275, 699.625671, 254.157532, 1.573017, 1.810879, 4.181506, -12.2988787406, -11.9249557512, 88.9798584917, 1.6110586693, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

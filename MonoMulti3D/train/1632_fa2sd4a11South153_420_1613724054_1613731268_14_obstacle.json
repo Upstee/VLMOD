@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_14_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which have a yellow-orange appearance, are approximately 1.2 to 1.6 meters in width.",
+            "label_3": [
+                "['car', 0, 0, 1.1078067732357773, 475.863159, 361.083099, 626.865234, 448.740234, 1.212008, 1.435158, 4.205337, -9.02218708641, -3.04498417631, 47.5571793415, 0.920322411478, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_14_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "distance : 148.5 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars partially occluded and located within approximately 150 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 2, 1, 1.1192430022138622, 1874.065918, 169.82933, 1919.0, 209.10289, 1.372954, 0.788331, 4.270032, 41.906957158, -15.7529405923, 97.6806715274, 1.5245136532, 'red']",
+                "['car', 0, 1, 2.0614813495688686, 1739.859497, 206.089645, 1833.141601, 258.228515, 1.459355, 1.355192, 4.208139, 30.3710726698, -11.430564879, 81.0228415694, 2.42011683264, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_14_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "distance : 48.5 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 48.5 meters, have lengths ranging from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.446512293070567, 1357.013306, 612.565979, 1591.438721, 792.527466, 0.662168, 1.43148, 4.545954, 5.63735236835, 1.51692359473, 24.8222605152, 4.66983295805, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

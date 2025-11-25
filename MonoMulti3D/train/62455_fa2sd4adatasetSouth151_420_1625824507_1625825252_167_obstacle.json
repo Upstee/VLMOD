@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_167_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, are facing me and are black cars, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7378036409926734, 383.002533, 224.529709, 464.462677, 306.49942, 1.762761, 1.473982, 4.267397, -15.0689015097, -6.67679432422, 75.6094812678, 1.54108211494, 'black']",
+                "['car', 0, 1, 1.693692802141085, 447.583649, 223.350174, 519.356079, 280.830933, 1.329885, 1.646778, 4.207059, -15.0212318039, -8.15542347823, 84.4808151202, 1.51772540627, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_167_obstacle.json",
+            "public_properties": [
+                "length : 5.7 to 6.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 5.7 to 6.1 meters.",
+            "label_3": [
+                "['truck', 0, 0, 1.5424458300954011, 631.1745, 102.962952, 658.855896, 146.250122, 2.509483, 1.668161, 5.89422, -22.1577227283, -26.1029386913, 185.227208455, 1.42338703401, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62455_fa2sd4adatasetSouth151_420_1625824507_1625825252_167_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "appearance : white",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white cars that are not occluded, have a height ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.616236095260092, 716.908813, 140.596863, 754.06903, 176.799774, 1.609533, 1.58322, 4.127868, -12.720710053, -19.1335488015, 146.527960228, 4.52963899566, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

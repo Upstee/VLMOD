@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_123_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "distance : 22.2 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 22.2 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 2, 0, -1.2608997297356985, 0.0, 942.124268, 543.789917, 1079.0, 1.470805, 2.20795, 4.578162, -4.43815641806, 4.58098176509, 14.6310336453, -1.5554165857, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_123_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.138044962592925, 923.244934, 257.120026, 1073.588135, 312.486969, 1.318997, 1.995425, 4.42677, 0.844935382772, -7.46513804847, 65.3977566509, 3.15096418822, 'white']",
+                "['car', 0, 1, 1.6322244264043202, 738.352539, 191.043579, 776.768005, 225.583816, 1.216373, 1.512904, 4.20721, -9.8579847245, -15.3140631128, 101.31516696, 1.53522956412, 'red']",
+                "['car', 0, 1, 3.611970346854611, 1208.132446, 243.021606, 1329.581787, 295.852111, 1.318087, 1.916659, 3.489529, 9.99540319971, -8.89693284827, 72.9782865232, 3.74808748652, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145058_fa2sd4a09S151AIR_420_1626167049_1626167205_123_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "appearance : white",
+                "objectName : van",
+                "distance : 63.0 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are white vans facing sideways towards me and located approximately within 63 meters, have a length ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['van', 1, 1, -1.1371250123891337, 1701.177856, 421.126495, 1919.0, 593.470398, 1.680892, 1.830682, 4.478184, 13.1984470228, -0.192736051049, 33.4815807048, -0.761628408952, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

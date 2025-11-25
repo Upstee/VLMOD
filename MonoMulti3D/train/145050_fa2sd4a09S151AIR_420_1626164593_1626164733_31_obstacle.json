@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_31_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : top right",
+                "occlusion : no occluded",
+                "appearance : silver-grey",
+                "distance : 99.7 m"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene, are not occluded, have a silver-grey appearance, and are within approximately 100 meters, range in height from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.767918358261415, 1627.049194, 277.205475, 1790.11499, 333.157105, 1.221046, 2.136672, 3.693203, 20.5102723391, -6.39531343124, 60.6681216754, 3.09392880288, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_31_obstacle.json",
+            "public_properties": [
+                "length : 3.5 to 3.9 m",
+                "distance : 99.7 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 100 meters, have lengths ranging from 3.5 to 3.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.767918358261415, 1627.049194, 277.205475, 1790.11499, 333.157105, 1.221046, 2.136672, 3.693203, 20.5102723391, -6.39531343124, 60.6681216754, 3.09392880288, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145050_fa2sd4a09S151AIR_420_1626164593_1626164733_31_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5245616884599063, 879.549255, 166.484329, 911.431701, 202.457336, 1.602206, 1.568201, 4.556138, -4.13316273346, -19.5184098484, 121.380335811, -1.55859987395, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

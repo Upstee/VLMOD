@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_277_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "distance : 68.2 m"
+            ],
+            "public_description": "Vehicles, which are located approximately within 68.2 meters, have lengths ranging from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.494050131878456, 1369.216675, 804.092346, 1697.507446, 1063.380615, 0.702037, 1.716279, 4.491397, 4.36676295808, 3.0745906656, 23.0049662436, 4.68163667712, 'silver-grey']",
+                "['car', 2, 0, 4.628311145925187, 1044.831543, 1015.857361, 1399.334229, 1079.0, 0.928826, 1.825076, 4.474723, 1.30866822444, 4.29038214376, 17.5457112613, 4.70275951229, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_277_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7645187548561494, 269.186737, 295.666992, 375.191864, 383.426666, 1.59281, 1.65744, 4.2121, -16.2147845522, -4.71624416245, 67.0472030704, 1.5272334603, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244663_1621244813_277_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "objectName : car",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are cars and are side facing me, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.3130931654663928, 153.180435, 401.634216, 421.81868, 505.74591, 1.222222, 2.055986, 4.167835, -12.5964829266, -1.5240470138, 49.4650183815, -0.562447588905, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

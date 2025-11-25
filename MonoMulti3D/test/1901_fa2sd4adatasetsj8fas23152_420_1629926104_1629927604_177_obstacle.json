@@ -1,0 +1,10 @@
+{
+    "public_description": [
+        "Vehicles, which are not occluded and have a length of approximately 4.0 to 4.4 meters, are present in the scene.",
+        "Vehicles, which are located at the top, are black cars facing me, with a length of approximately 4.0 to 4.4 meters.",
+        "Vehicles, which are black in appearance, have a length of approximately 4.0 to 4.4 meters."
+    ],
+    "test_data": [
+        "car 0 0 1.6460416832793772 748.426636 173.454346 801.585144 222.303345 1.458654 1.734369 4.2451 -8.56513457182 -12.1925422241 87.4607817071 1.54842181801 black"
+    ]
+}

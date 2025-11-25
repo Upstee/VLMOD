@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_109_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left area of the scene, have a width ranging approximately between 2.4 to 2.8 meters.",
+            "label_3": [
+                "['truck', 0, 1, 0.32233221818404006, 50.791256, 121.367416, 163.020382, 170.09436, 2.48952, 2.555328, 5.388273, -48.4095362805, -21.7779415864, 127.17000627, -0.0413982666397, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_109_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : white",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are white in appearance and facing me, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.835397572042848, 263.292908, 232.386292, 346.222473, 288.765046, 1.29833, 1.42532, 4.277347, -20.3402547631, -8.61544941398, 70.138319162, 1.55313827984, 'white']",
+                "['car', 0, 0, 1.8401977855148832, 330.280823, 232.345062, 417.584259, 304.46579, 1.637365, 1.407068, 4.203682, -17.0255213835, -7.67801222192, 65.9564426223, 1.58757948807, 'white']",
+                "['car', 0, 0, 1.8512363426268703, 165.259171, 251.886185, 265.946717, 323.910981, 1.474874, 1.522129, 4.207092, -20.4896097396, -6.7380821211, 62.0275873893, 1.53219068435, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052649_1616052953_109_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a width ranging from approximately 2.4 to 2.8 meters.",
+            "label_3": [
+                "['truck', 0, 1, 0.32233221818404006, 50.791256, 121.367416, 163.020382, 170.09436, 2.48952, 2.555328, 5.388273, -48.4095362805, -21.7779415864, 127.17000627, -0.0413982666397, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

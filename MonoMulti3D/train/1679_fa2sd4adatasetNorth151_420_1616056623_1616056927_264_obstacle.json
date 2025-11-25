@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_264_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "distance : 74.7 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 75 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8367079924665348, 133.685364, 239.1138, 220.7995, 295.206085, 1.236774, 1.44222, 4.244429, -23.8503935702, -8.23543631379, 68.4852453643, 1.50158774459, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_264_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : partially occluded",
+                "place : top left",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located in the top left of the scene, are black cars with a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8367079924665348, 133.685364, 239.1138, 220.7995, 295.206085, 1.236774, 1.44222, 4.244429, -23.8503935702, -8.23543631379, 68.4852453643, 1.50158774459, 'black']",
+                "['car', 0, 1, 1.789664192572107, 249.696411, 229.967987, 332.269531, 285.084717, 1.2858, 1.62888, 4.240208, -21.0792999345, -8.84604083572, 71.1371525245, 1.50158774459, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_264_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8367079924665348, 133.685364, 239.1138, 220.7995, 295.206085, 1.236774, 1.44222, 4.244429, -23.8503935702, -8.23543631379, 68.4852453643, 1.50158774459, 'black']",
+                "['car', 0, 1, 1.789664192572107, 249.696411, 229.967987, 332.269531, 285.084717, 1.2858, 1.62888, 4.240208, -21.0792999345, -8.84604083572, 71.1371525245, 1.50158774459, 'black']",
+                "['car', 0, 0, 1.953852627313027, 162.776962, 258.050232, 263.327728, 323.479187, 1.310265, 1.172749, 4.208516, -20.7050321668, -6.7901806496, 62.4327940758, 1.63362943885, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

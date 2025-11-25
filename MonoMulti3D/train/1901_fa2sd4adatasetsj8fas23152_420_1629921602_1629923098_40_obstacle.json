@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_40_obstacle.json",
+            "public_properties": [
+                "length : 5.4 to 5.8 m",
+                "place : top left",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top left of the scene, appear black and are not occluded, have lengths ranging from approximately 5.4 to 5.8 meters.",
+            "label_3": [
+                "['truck', 0, 0, 3.3175031815552143, 100.126381, 198.274261, 342.241798, 349.011596, 3.361694, 2.740815, 5.614239, -21.0214350312, -5.32641561886, 60.5166701203, 2.9831768139, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_40_obstacle.json",
+            "public_properties": [
+                "width : 2.5 to 2.9 m",
+                "facing_direction : side facing me",
+                "place : top left",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are side facing me and located at the top left with a black appearance, have a width of approximately 2.5 to 2.9 meters.",
+            "label_3": [
+                "['truck', 0, 0, 3.3175031815552143, 100.126381, 198.274261, 342.241798, 349.011596, 3.361694, 2.740815, 5.614239, -21.0214350312, -5.32641561886, 60.5166701203, 2.9831768139, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_40_obstacle.json",
+            "public_properties": [
+                "length : 5.4 to 5.8 m",
+                "distance : 64.3 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located approximately within 64.3 meters, have lengths ranging from 5.4 to 5.8 meters.",
+            "label_3": [
+                "['truck', 0, 0, 3.3175031815552143, 100.126381, 198.274261, 342.241798, 349.011596, 3.361694, 2.740815, 5.614239, -21.0214350312, -5.32641561886, 60.5166701203, 2.9831768139, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

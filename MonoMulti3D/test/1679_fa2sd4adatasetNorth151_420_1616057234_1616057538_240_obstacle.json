@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles, which are partially occluded, have a length of approximately 4.0 to 4.4 meters.",
+        "Vehicles, which are identified as cars, have a length ranging approximately from 4.0 to 4.4 meters.",
+        "Vehicles, which are side facing me and partially occluded, have a width ranging from approximately 1.9 to 2.3 meters."
+    ],
+    "test_data": [
+        "van 0 0 4.2020673089467095 252.371811 366.389893 482.106873 521.475953 1.824707 2.014567 4.174992 -10.0366127181 -1.19740916085 38.3037232462 3.94580146435 white",
+        "car 0 1 1.204791894909318 346.644012 333.663574 488.289032 429.548889 1.24334 1.312393 4.363381 -10.7822106765 -3.01367218904 44.9698665501 0.969468903859 white",
+        "truck 0 1 0.3853706050040202 50.186565 117.163605 148.444713 168.621094 2.657088 2.10761 4.657267 -48.6298432645 -21.7364899249 126.581387323 0.0185774411594 black"
+    ]
+}

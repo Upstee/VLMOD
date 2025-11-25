@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_77_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "distance : 96.4 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded and located within approximately 96.4 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.2509589041121183, 634.514343, 372.912781, 838.4375, 478.867707, 1.218378, 1.924658, 3.554181, -4.2475362188, -1.98121101604, 40.1630480464, 2.14559324653, 'white']",
+                "['car', 2, 0, -1.3873658643312352, 271.865601, 831.074646, 642.14795, 1079.0, 0.898698, 1.872675, 4.679878, -3.73165226079, 3.48843551002, 16.783007447, -1.60615376427, 'white']",
+                "['car', 0, 0, 3.2039003124135284, 722.927429, 271.342377, 891.477966, 330.745697, 1.321139, 1.814729, 4.544123, -4.47434109017, -6.42829080138, 60.4621608673, 3.13003262261, 'black']",
+                "['car', 0, 0, -1.5206830832184912, 777.90564, 685.848389, 991.073304, 910.767578, 0.644641, 1.758037, 4.284176, -0.69932391926, 2.19465832931, 20.4218005598, -1.55491369649, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_77_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "objectName : car",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are cars and are side facing me, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 3.2039003124135284, 722.927429, 271.342377, 891.477966, 330.745697, 1.321139, 1.814729, 4.544123, -4.47434109017, -6.42829080138, 60.4621608673, 3.13003262261, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67993_fa2sd4adatasetfa2sd4a09151_420_1626165686_1626166134_77_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me",
+                "objectName : van",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are facing me and are black vans, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.7060584753673333, 685.847717, 169.116821, 730.717834, 213.028137, 1.80405, 1.676021, 4.20445, -13.1763702179, -17.1887548286, 109.925755945, 1.58676156354, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

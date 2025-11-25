@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_140_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "place : top right",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles located in the top right of the scene, which are side facing me, have a height ranging approximately from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.9369429264609015, 1473.700317, 141.896896, 1615.547363, 205.884277, 1.891738, 2.028659, 4.501391, 20.5796722311, -11.6779349225, 78.1330397374, 3.19448622563, 'white']",
+                "['car', 1, 1, 2.715217537865401, 1825.042847, 151.611069, 1919.0, 209.153488, 1.513966, 1.852417, 3.679597, 30.1206032999, -10.538080911, 71.1178599765, 3.11584309193, 'white']",
+                "['car', 1, 1, -0.39035259908412034, 1868.060547, 206.720551, 1919.0, 291.481446, 1.561573, 2.063975, 4.341496, 23.6854027037, -5.84881228619, 51.1984699375, 0.0429458809433, 'black']",
+                "['car', 0, 0, -0.16106707416791238, 1326.190674, 243.67392, 1542.921021, 332.111939, 1.539338, 1.925016, 4.406292, 10.3372666659, -4.72299274821, 48.6598169413, 0.0482604218615, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_140_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : side facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars facing me from the side and are not occluded, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.0926631361303975, 712.325195, 267.842407, 919.780151, 346.125641, 1.343353, 1.841712, 4.478001, -3.32337075981, -4.51237586465, 49.523226085, 0.0256562861059, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150637_sj8fas14e152d20211202air_420_1637213451_1637218441_140_obstacle.json",
+            "public_properties": [
+                "length : 3.5 to 3.9 m",
+                "facing_direction : side facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are side facing me and identified as cars, have a length of approximately 3.5 to 3.9 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.715217537865401, 1825.042847, 151.611069, 1919.0, 209.153488, 1.513966, 1.852417, 3.679597, 30.1206032999, -10.538080911, 71.1178599765, 3.11584309193, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2188.106926,0.000000,966.094742,0,0.000000,2328.097764,550.060838,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02378345,-0.9741321,-0.2247244,6.63694858551"
+        }
+    ]
+]

@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_194_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are cars located on the top, have lengths ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5475937156607498, 971.665161, 163.986359, 1014.216369, 204.071839, 1.211413, 1.673496, 4.234438, 1.26637923277, -14.9126155263, 92.217173966, -1.53386200408, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_194_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : partially occluded",
+                "distance : 168.9 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 170 meters, have widths ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.624318412226158, 83.797043, 314.626526, 350.196945, 423.691864, 1.449795, 1.805003, 4.302517, -13.950982031, -2.92565114126, 40.9242107181, 3.29577516809, 'black']",
+                "['car', 1, 1, 2.7488193074643625, 1694.680298, 376.611633, 1919.0, 471.712341, 1.263303, 1.917128, 3.96097, 16.0524935143, -2.04322947528, 40.9139177486, 3.12271177138, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_194_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "distance : 93.4 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top and within approximately 93.4 meters, have a height ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6182393483654975, 810.200623, 236.894745, 896.808594, 341.611664, 1.708115, 1.812364, 4.805101, -2.58140357016, -5.56754465051, 51.8739783832, 1.5685173878, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

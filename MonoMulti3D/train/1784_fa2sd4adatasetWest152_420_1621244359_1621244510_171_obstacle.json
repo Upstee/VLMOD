@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244359_1621244510_171_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "appearance : silver-grey",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are silver-grey in appearance and identified as cars, have a height ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.081732308978611, 964.432678, 384.396912, 1244.88269, 497.167023, 1.651958, 1.806785, 4.86414, 1.94910389487, -1.49878451779, 49.1649137331, 3.12135576395, 'silver-grey']",
+                "['car', 0, 1, 1.7349472562918364, 406.63205, 292.346375, 504.75055, 377.15506, 1.535168, 1.623136, 4.222947, -12.9975093573, -4.86190387993, 67.1338196334, 1.543707278, 'silver-grey']",
+                "['car', 0, 1, 1.7048509647865315, 583.41571, 241.801346, 657.11029, 314.384216, 1.696343, 1.572283, 4.206575, -10.9658598306, -7.57972859414, 81.6445095082, 1.57133771367, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244359_1621244510_171_obstacle.json",
+            "public_properties": [
+                "length : 4.7 to 5.1 m",
+                "appearance : white",
+                "place : center"
+            ],
+            "public_description": "Vehicles, which are white in appearance and located at the center of the scene, have lengths ranging from approximately 4.7 to 5.1 meters.",
+            "label_3": [
+                "['van', 0, 0, -0.10296709482483571, 1061.359985, 423.37561, 1391.546264, 570.335815, 1.813153, 2.152164, 4.837422, 3.52980282276, -0.298281015207, 42.568716673, -0.0202362468795, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621244359_1621244510_171_obstacle.json",
+            "public_properties": [
+                "length : 4.7 to 5.1 m",
+                "place : center",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located in the center of the scene and identified as cars, have lengths ranging approximately from 4.7 to 5.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 3.081732308978611, 964.432678, 384.396912, 1244.88269, 497.167023, 1.651958, 1.806785, 4.86414, 1.94910389487, -1.49878451779, 49.1649137331, 3.12135576395, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

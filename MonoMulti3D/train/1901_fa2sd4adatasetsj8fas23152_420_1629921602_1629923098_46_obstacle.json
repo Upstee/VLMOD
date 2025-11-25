@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_46_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "appearance : black",
+                "place : bottom",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me, appear black, are located at the bottom, and are not occluded, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.6037735681236, 1037.676147, 848.840027, 1319.931518, 1079.0, 0.993755, 1.649347, 4.180721, 1.31111383123, 3.88136490443, 16.6073641501, 4.68255789625, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_46_obstacle.json",
+            "public_properties": [
+                "height : 2.0 to 2.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a height ranging from approximately 2.0 to 2.4 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.6598223743059404, 744.943848, 157.055984, 799.566956, 228.759735, 2.219793, 1.598401, 4.797331, -8.45783351335, -11.717948504, 85.5284196994, 1.56125368471, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629921602_1629923098_46_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : bottom",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene and have a black appearance, are approximately 1.4 to 1.8 meters in width.",
+            "label_3": [
+                "['car', 2, 0, 4.6037735681236, 1037.676147, 848.840027, 1319.931518, 1079.0, 0.993755, 1.649347, 4.180721, 1.31111383123, 3.88136490443, 16.6073641501, 4.68255789625, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

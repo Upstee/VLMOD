@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_191_obstacle.json",
+            "public_properties": [
+                "length : 10.0 to 10.4 m",
+                "distance : 167.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately within 167.7 meters and have a white appearance, are those with lengths ranging from 10.0 to 10.4 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.686306318507223, 958.467712, 111.078094, 1020.650756, 200.392745, 2.891722, 2.365188, 10.157185, 1.04293039904, -15.7828129612, 95.1530000032, 4.69726644208, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_191_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "distance : 167.7 m",
+                "place : right"
+            ],
+            "public_description": "Vehicles, which are located approximately 167.7 meters to the right, have a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.330810438067675, 1553.648682, 409.197723, 1842.568726, 514.065063, 1.219732, 1.899483, 4.136199, 12.328351285, -1.21290939836, 36.8833857113, -0.00823316913413, 'black']",
+                "['car', 0, 0, 2.7372497090345895, 1696.197632, 375.692169, 1919.0, 469.070679, 1.210355, 1.928946, 4.854982, 16.4978612543, -2.09448181886, 40.8249359942, 3.12129618969, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_191_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5381865216244814, 835.562317, 247.367798, 907.184998, 322.775147, 1.278264, 1.684595, 4.254126, -2.40827298736, -6.37917270563, 56.0570531537, 1.49525181715, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

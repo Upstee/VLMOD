@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145411_fa2sd4a10W152AIR_420_1626160257_1626160533_13_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing me",
+                "distance : 101.4 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded, facing me, and located within approximately 100 meters, are cars with lengths ranging from 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.763480750113168, 218.461365, 230.824142, 297.493897, 287.628448, 1.315711, 1.493014, 4.234138, -21.8263663534, -8.30366108909, 83.7315623739, 1.50848454729, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145411_fa2sd4a10W152AIR_420_1626160257_1626160533_13_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "occlusion : no occluded",
+                "distance : 68.3 m",
+                "appearance : silver-grey"
+            ],
+            "public_description": "Vehicles, which are not occluded, are located approximately within 68.3 meters, and have a silver-grey appearance, range in width from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.611918762775943, 904.061157, 728.937744, 1145.333984, 959.290832, 0.659024, 1.581831, 4.266533, 0.311857957623, 2.37849655159, 23.0370429926, 4.62545517497, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145411_fa2sd4a10W152AIR_420_1626160257_1626160533_13_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 88.0 m",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black cars located approximately within 88.0 meters, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.763480750113168, 218.461365, 230.824142, 297.493897, 287.628448, 1.315711, 1.493014, 4.234138, -21.8263663534, -8.30366108909, 83.7315623739, 1.50848454729, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles facing me, which have a height ranging from approximately 1.1 to 1.5 meters, are present in the scene.",
+        "Vehicles, which are cars, have a length ranging from approximately 4.4 to 4.8 meters.",
+        "Vehicles, which are black cars located approximately within 67.6 meters, have a height ranging from 1.1 to 1.5 meters."
+    ],
+    "test_data": [
+        "car 0 0 4.6978031911817455 730.417297 239.046356 795.7854 323.600311 1.928666 1.81128 4.215525 -6.26497940953 -6.56858856111 66.9918492327 4.6045558661 black",
+        "car 0 0 1.756220662869416 258.979675 275.420624 349.948303 343.425385 1.301052 1.631636 4.371579 -19.1851503219 -5.72675524064 63.5345254838 1.46296285216 black",
+        "car 1 1 2.6873481384000844 1737.780518 297.391998 1919.0 385.463043 1.301194 1.736948 4.61369 18.8990341273 -3.35888619935 46.310759849 3.0748105494 white"
+    ]
+}

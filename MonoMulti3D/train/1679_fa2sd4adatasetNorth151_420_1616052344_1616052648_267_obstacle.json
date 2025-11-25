@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_267_obstacle.json",
+            "public_properties": [
+                "width : 2.6 to 3.0 m",
+                "objectName : truck",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are trucks that are not occluded and have a black appearance, have a width ranging from approximately 2.6 to 3.0 meters.",
+            "label_3": [
+                "['truck', 0, 0, 0.36282023347992837, 49.952965, 115.991997, 152.125717, 166.50119, 2.588024, 2.762388, 4.678502, -48.7094288076, -21.9532689089, 127.064986499, -0.00324440647851, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_267_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "occlusion : partially occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and identified as cars, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8582485309808512, 163.75177, 246.713043, 265.750336, 321.402008, 1.570136, 1.550343, 4.211538, -20.7008951895, -6.86339462801, 62.6038487582, 1.53890148892, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616052344_1616052648_267_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "appearance : white",
+                "distance : 66.3 m"
+            ],
+            "public_description": "Vehicles, which are facing away from me, not occluded, white in appearance, and located within approximately 66 meters, have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.608556321174042, 958.163208, 714.477295, 1186.686035, 977.237244, 0.855148, 1.651817, 4.291625, 1.1080273671, 2.71538871246, 20.2905976078, 4.66311005914, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

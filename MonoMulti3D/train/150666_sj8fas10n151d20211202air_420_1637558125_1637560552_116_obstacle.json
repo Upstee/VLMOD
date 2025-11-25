@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_116_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : top left",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles located in the top left of the scene, which are facing me, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.625506099664052, 529.069641, 220.908524, 603.674744, 293.031403, 1.638254, 1.916368, 4.373571, -11.9490165729, -7.49953763365, 80.9132675418, 1.47888895086, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_116_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are located in the top right area of the scene, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.209898896891271, 1524.085205, 169.710236, 1593.867432, 208.798493, 1.395952, 1.600816, 4.259774, 26.1306476501, -14.8030647827, 123.326924472, 1.41869208022, 'black']",
+                "['car', 0, 1, 1.2400893461054179, 1365.276855, 163.488388, 1429.347778, 209.863968, 1.701278, 1.454284, 4.317677, 18.8816537175, -14.7525288676, 123.269181594, 1.39208215483, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637558125_1637560552_116_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles facing the side direction towards me, which have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.256641927281991, 1586.44812, 382.191925, 1881.674194, 507.788727, 1.601276, 1.942177, 4.215981, 12.3638769413, -0.962160922608, 45.2022019051, 0.0103513324555, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_178_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "appearance : white",
+                "place : top left",
+                "distance : 73.7 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are white in appearance, located in the top left area, approximately within 73.7 meters, and not occluded, have a height ranging from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 2, 0, 1.9549040537119922, 0.0, 301.277405, 134.500885, 396.301666, 1.453946, 1.517966, 4.70466, -20.2091011532, -4.05051286188, 50.373407599, 1.57337576231, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_178_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : top left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located in the top left corner of the scene, which are cars, have a width ranging approximately from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7032399766646147, 462.341614, 195.067337, 528.084046, 243.721039, 1.426668, 1.886522, 4.282591, -17.1712153399, -11.9337169704, 84.5109420097, 1.5027853966, 'white']",
+                "['car', 0, 1, 1.7109094612304925, 447.595642, 172.407242, 508.421112, 214.240235, 1.479434, 2.057681, 4.20392, -20.8115536874, -15.1032136895, 98.5479209801, 1.5027853966, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056623_1616056927_178_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.665854047217884, 927.131958, 185.430206, 974.264709, 226.761734, 1.318319, 1.780468, 4.227531, 0.403410157838, -13.5689686133, 91.6148389586, 4.67025734646, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

@@ -1,0 +1,11 @@
+{
+    "public_description": [
+        "Vehicles, which are side facing me and located at the top right with a silver-grey appearance, have a length of approximately 3.5 to 3.9 meters.",
+        "Vehicles, which are cars facing away from me and are not occluded, are located at a distance of approximately 64 meters, with heights ranging from 1.5 to 1.9 meters.",
+        "Vehicles, which are located in the top left area of the scene, have a width ranging approximately from 1.2 to 1.6 meters."
+    ],
+    "test_data": [
+        "car 0 0 2.7528223097820845 1627.217285 277.523621 1787.325073 336.477204 1.329916 1.858532 3.691926 20.434131011 -6.27759347108 60.5454743125 3.07831866071 silver-grey",
+        "car 0 0 4.2067333875739505 478.711212 287.46936 623.944397 387.121063 1.669896 1.401325 4.259634 -9.77407945602 -4.36005125227 50.7807006023 4.01658254638 black"
+    ]
+}

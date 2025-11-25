@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_61_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "distance : 138.1 m",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are cars and are not occluded, are located in the top right area at a distance of approximately 138 meters, with lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.58575389915598, 1252.281372, 198.696426, 1312.923218, 240.137527, 1.22769, 1.838291, 4.168735, 13.5489124491, -12.3740275908, 86.8163148933, 4.74056919333, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_61_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "occlusion : no occluded",
+                "place : top",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded, located at the top, and facing away from me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.538078919318551, 970.242188, 133.477219, 1001.372254, 160.062134, 1.40291, 1.866331, 4.259686, 2.92821185609, -24.7419882705, 140.837675257, -1.51729051861, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_61_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 138.1 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately within 138.1 meters and have a white appearance, are those with lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.58575389915598, 1252.281372, 198.696426, 1312.923218, 240.137527, 1.22769, 1.838291, 4.168735, 13.5489124491, -12.3740275908, 86.8163148933, 4.74056919333, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

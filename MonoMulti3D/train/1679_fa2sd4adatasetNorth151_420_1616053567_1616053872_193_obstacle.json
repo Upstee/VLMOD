@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_193_obstacle.json",
+            "public_properties": [
+                "height : 1.7 to 2.1 m",
+                "facing_direction : facing away from me",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are facing away from me and located at the top, have a height ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.672307968199576, 931.197266, 146.969955, 970.570435, 191.729309, 1.922999, 1.876333, 4.710199, 0.521691382612, -18.6460472779, 114.645659543, 4.6768584046, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_193_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "appearance : black",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located at the top, have a height ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.707275894669815, 843.191101, 229.994095, 905.281799, 286.787659, 1.34298, 1.962743, 4.331868, -2.18184658177, -8.86769053605, 71.7078771525, 4.6768584046, 'black']",
+                "['car', 0, 0, 4.627106679399111, 1008.770752, 160.261292, 1046.798584, 193.16037, 1.346605, 1.619354, 4.150698, 4.50049675087, -18.3393435589, 113.274978108, 4.66681651655, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616053567_1616053872_193_obstacle.json",
+            "public_properties": [
+                "length : 4.5 to 4.9 m",
+                "appearance : black",
+                "distance : 116.2 m"
+            ],
+            "public_description": "Vehicles, which are black in appearance and located within approximately 116 meters, have lengths ranging from 4.5 to 4.9 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.672307968199576, 931.197266, 146.969955, 970.570435, 191.729309, 1.922999, 1.876333, 4.710199, 0.521691382612, -18.6460472779, 114.645659543, 4.6768584046, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

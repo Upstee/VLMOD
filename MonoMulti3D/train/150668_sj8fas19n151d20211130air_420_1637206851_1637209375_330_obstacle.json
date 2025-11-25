@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_330_obstacle.json",
+            "public_properties": [
+                "height : 2.7 to 3.1 m",
+                "distance : 191.9 m",
+                "place : top",
+                "objectName : truck",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded trucks located at the top and approximately within 191.9 meters, have a height ranging from 2.7 to 3.1 meters.",
+            "label_3": [
+                "['truck', 0, 1, 1.6300296176825002, 930.993469, 86.545708, 969.772522, 134.626679, 2.879656, 2.29815, 6.267433, 1.02291829268, -26.0084187867, 190.116924578, 1.63541003515, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_330_obstacle.json",
+            "public_properties": [
+                "length : 6.1 to 6.5 m",
+                "distance : 191.9 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing me",
+                "objectName : truck"
+            ],
+            "public_description": "Vehicles, which are partially occluded trucks facing me at a distance of approximately 190 meters, have a length ranging from 6.1 to 6.5 meters.",
+            "label_3": [
+                "['truck', 0, 1, 1.6300296176825002, 930.993469, 86.545708, 969.772522, 134.626679, 2.879656, 2.29815, 6.267433, 1.02291829268, -26.0084187867, 190.116924578, 1.63541003515, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_330_obstacle.json",
+            "public_properties": [
+                "width : 2.1 to 2.5 m",
+                "facing_direction : facing me",
+                "place : top",
+                "appearance : white",
+                "distance : 191.9 m"
+            ],
+            "public_description": "Vehicles, which are facing me and located at the top, appear white and are within approximately 190 meters, have a width ranging from 2.1 to 2.5 meters.",
+            "label_3": [
+                "['truck', 0, 1, 1.6300296176825002, 930.993469, 86.545708, 969.772522, 134.626679, 2.879656, 2.29815, 6.267433, 1.02291829268, -26.0084187867, 190.116924578, 1.63541003515, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

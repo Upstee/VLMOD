@@ -1,0 +1,13 @@
+{
+    "public_description": [
+        "Vehicles, which are located in the top left of the scene, have a width ranging approximately from 1.4 to 1.8 meters.",
+        "Vehicles located in the bottom right of the scene, which are approximately within 72.1 meters, have a width ranging from 1.4 to 1.8 meters.",
+        "Vehicles which are facing me have a width of approximately 1.3 to 1.7 meters."
+    ],
+    "test_data": [
+        "van 2 1 1.77153589865663 0.0 214.823807 75.811577 320.609375 1.940748 2.066708 5.048051 -23.2499223441 -5.78243864362 67.9528179484 1.44187321166 black",
+        "car 0 1 1.7695798190686929 110.990303 232.446335 210.907043 305.332886 1.305279 1.538341 4.261614 -19.9863504723 -6.2028645545 69.4539781242 1.4893862233 black",
+        "car 0 0 1.753289253260357 44.302441 267.700714 151.106717 338.563843 1.048925 1.519604 4.208178 -19.4613702157 -4.93678713806 62.6737787363 1.45221057613 silver-grey",
+        "car 0 0 4.50053227997595 1238.170044 727.093689 1538.125488 956.309387 0.610401 1.637367 4.296191 3.52649804129 2.48419565474 23.6641876419 4.64846616828 black"
+    ]
+}

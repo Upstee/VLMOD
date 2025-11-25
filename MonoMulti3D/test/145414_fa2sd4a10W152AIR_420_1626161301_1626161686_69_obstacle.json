@@ -1,0 +1,13 @@
+{
+    "public_description": [
+        "Vehicles at the bottom, which are facing away from me, have a length of approximately 4.3 to 4.7 meters.",
+        "Vehicles, which are red in appearance, have a width ranging from approximately 1.7 to 2.1 meters.",
+        "Vehicles, which are located at the bottom and approximately within 52.5 meters, have a height ranging from 1.0 to 1.4 meters."
+    ],
+    "test_data": [
+        "car 0 0 4.650079126585432 932.096313 805.790039 1225.624389 1079.0 1.19492 1.871249 4.463454 0.640166948506 3.37293916566 20.517660334 4.68126978515 white",
+        "car 0 0 -1.47138605038831 654.043579 597.806335 847.387146 798.576416 0.963501 1.500027 4.451901 -2.21373858549 1.6052220268 27.9879881464 -1.55031774457 white",
+        "car 0 0 2.814699131530985 1341.047607 323.121979 1604.146728 442.831421 1.822886 1.903335 4.416175 9.24597547289 -2.44638703391 51.6179080964 2.99194285581 black",
+        "car 0 0 -1.527441930453861 806.726196 228.84407 874.479858 294.336608 1.540856 1.837092 4.256167 -4.0627496238 -8.02361577439 82.7687689433 -1.57648810413 red"
+    ]
+}

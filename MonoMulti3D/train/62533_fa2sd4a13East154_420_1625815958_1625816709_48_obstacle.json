@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62533_fa2sd4a13East154_420_1625815958_1625816709_48_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 71.6 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 70 meters, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.09487710422000978, 628.003235, 315.991272, 870.723023, 404.226044, 1.312241, 1.96931, 4.481645, -4.58182634262, -2.52879789001, 42.2822813332, -0.0130645081191, 'blue']",
+                "['car', 0, 0, 0.40897666635569824, 0.0, 283.62204, 76.269493, 360.025208, 1.339153, 1.859762, 4.282488, -22.947049221, -3.7895923861, 48.6404970696, -0.0318316698986, 'black']",
+                "['car', 0, 1, 3.174702572173823, 686.984741, 207.09108, 840.436279, 259.174408, 1.269352, 1.889201, 4.546809, -6.80738238427, -7.95106465478, 66.1897942721, 3.07221649844, 'blue']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62533_fa2sd4a13East154_420_1625815958_1625816709_48_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.40897666635569824, 0.0, 283.62204, 76.269493, 360.025208, 1.339153, 1.859762, 4.282488, -22.947049221, -3.7895923861, 48.6404970696, -0.0318316698986, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62533_fa2sd4a13East154_420_1625815958_1625816709_48_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "appearance : blue",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are blue in appearance and located in the top left of the scene, have a height ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 0, 1, 3.3339114172895083, 375.777344, 183.497955, 535.294739, 251.308059, 1.822738, 1.834245, 4.55834, -16.8626261235, -8.51652482194, 69.0816004496, 3.09449598803, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.237993,0.000000,988.987324,0,0.000000,2318.340597,533.580284,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01348769,-0.9796463,-0.2002777,6.88772010803"
+        }
+    ]
+]

@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629887423_1629887719_151_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 2, 1, 1.8445622178596455, 0.0, 242.488724, 49.798904, 328.752381, 1.557046, 1.517007, 4.261457, -23.7056014884, -5.55417700984, 68.0146354796, 1.50919153675, 'white']",
+                "['car', 0, 1, 1.7391437187616055, 333.755463, 201.073334, 411.55896, 272.134125, 1.585833, 1.480747, 4.212384, -17.0836837192, -8.05159704158, 80.7204612781, 1.53058125022, 'white']",
+                "['car', 0, 0, 4.677510328685347, 895.69458, 151.624924, 944.316284, 189.313019, 1.159929, 1.816724, 4.266994, -1.67185079579, -14.1855104007, 112.009822041, 4.66258550666, 'white']",
+                "['car', 0, 1, 1.8636546451958458, 19.07057, 276.107361, 142.554075, 354.610809, 1.133785, 1.332572, 4.276151, -19.0584759297, -4.43514563942, 60.2322996016, 1.55720597305, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629887423_1629887719_151_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "occlusion : partially occluded",
+                "distance : 69.0 m"
+            ],
+            "public_description": "Vehicles, which are cars that are partially occluded and located within approximately 69 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8636546451958458, 19.07057, 276.107361, 142.554075, 354.610809, 1.133785, 1.332572, 4.276151, -19.0584759297, -4.43514563942, 60.2322996016, 1.55720597305, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629887423_1629887719_151_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "appearance : dark-brown"
+            ],
+            "public_description": "Vehicles, which are dark-brown cars, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.06634172158676882, 162.424438, 391.298889, 475.328735, 512.156799, 1.24809, 1.879394, 4.398062, -9.64057338222, -0.92489457096, 41.6671859218, -0.293711720965, 'dark-brown']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148715_sj8fas2n151d20211124air_420_1637220799_1637222311_173_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance and not occluded, have a height ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.2916895875732461, 305.223755, 178.901825, 436.475708, 275.662354, 1.463348, 1.581519, 4.331211, -13.0061633159, -5.88592320809, 59.9782599027, 1.0781477875, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148715_sj8fas2n151d20211124air_420_1637220799_1637222311_173_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned on the top of the scene, have a height ranging approximately from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.556551486690413, 720.461365, 218.197876, 820.036499, 320.39386, 1.327409, 1.85515, 4.339057, -3.9249543472, -4.6160160955, 54.8925003204, -1.62793256498, 'black']",
+                "['car', 0, 1, 4.659373698013322, 937.918274, 53.87685, 980.732971, 94.450851, 1.338675, 1.604138, 4.347159, -0.491265090317, -18.6167617413, 119.210768456, 4.6552527422, 'dark-brown']",
+                "['car', 0, 0, 4.660094380336139, 907.651062, 210.947159, 1009.393127, 298.950348, 1.146577, 1.849093, 4.247352, -0.274195711147, -5.14219952942, 56.6323960754, 4.6552527422, 'black']",
+                "['car', 0, 0, 4.649475895945714, 958.188538, 87.439339, 1015.596314, 138.485977, 1.324252, 1.735612, 4.327031, 0.560623062206, -13.7669325236, 97.0454814332, 4.6552527422, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148715_sj8fas2n151d20211124air_420_1637220799_1637222311_173_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : top left",
+                "objectName : van",
+                "distance : 57.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are vans located at the top left of the scene and are approximately within 57.1 meters without any occlusion, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 2, 0, 1.8282997449712284, 0.0, 182.641388, 142.087753, 321.582245, 1.879905, 1.530401, 5.352728, -17.6251039231, -4.60074979626, 54.0884907573, 1.51329307134, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

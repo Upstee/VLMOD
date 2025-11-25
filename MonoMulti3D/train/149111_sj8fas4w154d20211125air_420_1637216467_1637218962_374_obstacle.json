@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_374_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "objectName : car",
+                "occlusion : partially occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are partially occluded black cars, have a height ranging from approximately 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.747752641472171, 529.553955, 191.898315, 604.617737, 248.82254, 1.392057, 1.635894, 4.560138, -14.3541691147, -9.14682432851, 73.0138300201, 1.55363305317, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_374_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.8 to 2.2 meters, are present in the scene.",
+            "label_3": [
+                "['bus', 0, 0, -0.34276665375188253, 1711.95459, 115.981056, 1838.912842, 167.920135, 2.232756, 2.041851, 5.295645, 37.7476122842, -16.7798032308, 106.429423615, -0.00193514234985, 'black']",
+                "['van', 0, 0, 1.8141701678757698, 436.473145, 137.181824, 509.725617, 194.90651, 2.145183, 2.006577, 5.062221, -23.9521322164, -14.7240012766, 99.9687396984, 1.57900701045, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "149111_sj8fas4w154d20211125air_420_1637216467_1637218962_374_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : side facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are side facing me and identified as cars, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.778880652050962, 1884.402466, 140.900009, 1919.0, 166.083832, 1.081985, 1.866391, 4.230703, 47.6066648585, -17.615830293, 111.233683059, 3.18327931089, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.617599,0.000000,998.506193,0,0.000000,2327.107624,533.382428,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008451335,-0.9776183,-0.2102165,6.90073633194"
+        }
+    ]
+]

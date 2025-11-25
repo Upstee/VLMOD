@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_273_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a width ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6274284481949695, 751.359009, 168.560104, 797.676819, 224.95903, 1.725442, 1.502335, 4.211335, -8.47890255423, -11.9495239767, 86.4259874298, 1.52963545428, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_273_obstacle.json",
+            "public_properties": [
+                "height : 1.5 to 1.9 m",
+                "place : top",
+                "facing_direction : facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are positioned at the top, facing me, and have a black appearance, are approximately 1.5 to 1.9 meters in height.",
+            "label_3": [
+                "['car', 0, 1, 1.6274284481949695, 751.359009, 168.560104, 797.676819, 224.95903, 1.725442, 1.502335, 4.211335, -8.47890255423, -11.9495239767, 86.4259874298, 1.52963545428, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629924603_1629926099_273_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top",
+                "occlusion : partially occluded",
+                "appearance : black",
+                "distance : 87.7 m"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, partially occluded, and appear black, are positioned approximately within 87.7 meters. These vehicles, which have a length ranging from 4.0 to 4.4 meters, are observed in the area.",
+            "label_3": [
+                "['car', 0, 1, 1.6274284481949695, 751.359009, 168.560104, 797.676819, 224.95903, 1.725442, 1.502335, 4.211335, -8.47890255423, -11.9495239767, 86.4259874298, 1.52963545428, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

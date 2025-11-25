@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62539_fa2sd4a16East154_420_1625807364_1625808113_96_obstacle.json",
+            "public_properties": [
+                "height : 2.1 to 2.5 m",
+                "place : top right",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene and have a white appearance, are approximately 2.1 to 2.5 meters in height.",
+            "label_3": [
+                "['van', 1, 1, 2.6407002271034368, 1860.280396, 148.831024, 1919.0, 232.111526, 2.31293, 2.291676, 5.185687, 32.8286874929, -11.0850933744, 71.577657678, 3.07071949065, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62539_fa2sd4a16East154_420_1625807364_1625808113_96_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "appearance : white",
+                "distance : 76.9 m"
+            ],
+            "public_description": "Vehicles, which are white cars located approximately within 76.9 meters, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.736523601429378, 1680.701782, 197.172012, 1853.483032, 253.939514, 1.364862, 1.902792, 4.309184, 24.0841853435, -9.42258638774, 64.8076745363, 3.09233254083, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62539_fa2sd4a16East154_420_1625807364_1625808113_96_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "objectName : car",
+                "place : top right",
+                "occlusion : no occluded",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are cars located in the top right of the scene, are not occluded and are side-facing me, with widths ranging approximately from 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.6510039434969035, 1821.192993, 175.132446, 1919.0, 223.910568, 1.349234, 2.089112, 4.185954, 32.3346419401, -11.8483298327, 74.9398285169, 3.05834593459, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

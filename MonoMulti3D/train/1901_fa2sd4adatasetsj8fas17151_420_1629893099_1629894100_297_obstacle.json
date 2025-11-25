@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_297_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 32.7 m",
+                "place : bottom left",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located approximately 32.7 meters away in the bottom left of the scene and are not occluded, have a length ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.3532520662016763, 65.277313, 807.743042, 458.54071, 1079.0, 1.163973, 1.874861, 4.259959, -5.42122778329, 3.4228803728, 20.5128013581, -1.61162968929, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_297_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : left",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are located on the left side of the scene and have a black appearance, are approximately 1.4 to 1.8 meters in width.",
+            "label_3": [
+                "['car', 0, 0, 4.342534801573861, 82.092628, 435.207886, 305.051368, 564.892029, 1.0499, 1.645862, 4.202177, -11.8929702998, -0.319655547174, 39.8952639512, 4.05281761411, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_297_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "distance : 91.9 m",
+                "appearance : black",
+                "occlusion : no occluded",
+                "place : left"
+            ],
+            "public_description": "Vehicles, which are approximately within 91.9 meters, are black in appearance, not occluded, and located on the left side, with heights ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.342534801573861, 82.092628, 435.207886, 305.051368, 564.892029, 1.0499, 1.645862, 4.202177, -11.8929702998, -0.319655547174, 39.8952639512, 4.05281761411, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

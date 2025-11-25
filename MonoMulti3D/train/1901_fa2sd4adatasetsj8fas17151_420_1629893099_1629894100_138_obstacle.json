@@ -1,0 +1,58 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_138_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and have a black appearance, are cars with a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.8386681502152538, 1645.542603, 311.371857, 1857.399292, 397.323761, 1.576267, 1.888991, 4.239153, 16.7926563883, -3.63669269575, 63.7364923431, 3.09628377431, 'black']",
+                "['car', 0, 1, 1.784184593180492, 192.146011, 214.199188, 276.425995, 275.4086, 1.403349, 1.576844, 4.270435, -23.855181276, -8.30601433798, 84.560638405, 1.50922277609, 'black']",
+                "['car', 0, 1, 1.7478132117111282, 312.011261, 187.314316, 373.426117, 231.773621, 1.199686, 1.378816, 4.463057, -24.3863679171, -11.2687379622, 100.26331374, 1.50922277609, 'black']",
+                "['car', 0, 1, 1.7992262878627348, 157.555435, 198.965515, 221.322967, 254.958542, 1.409633, 1.050229, 4.175164, -27.0651943134, -9.50030607571, 90.6960045427, 1.50922277609, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_138_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "occlusion : partially occluded",
+                "appearance : silver-grey",
+                "facing_direction : side facing me",
+                "distance : 123.2 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded, silver-grey in appearance, side facing me, and located at a distance of approximately 120 meters, have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.8586321896474556, 1506.156372, 327.638275, 1755.782715, 434.235229, 1.772394, 1.760323, 4.56065, 12.4391692581, -2.5370271948, 56.6038604022, 3.07495196008, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_138_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "facing_direction : facing me",
+                "appearance : black",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are facing me, appear black, and are located at the top left, have lengths ranging from approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.784184593180492, 192.146011, 214.199188, 276.425995, 275.4086, 1.403349, 1.576844, 4.270435, -23.855181276, -8.30601433798, 84.560638405, 1.50922277609, 'black']",
+                "['car', 0, 0, 1.742629739247671, 308.149597, 206.966873, 395.403534, 271.892029, 1.486105, 1.822627, 4.309311, -20.0198571938, -8.30614865205, 83.5132679595, 1.50734888483, 'black']",
+                "['car', 0, 1, 1.7478132117111282, 312.011261, 187.314316, 373.426117, 231.773621, 1.199686, 1.378816, 4.463057, -24.3863679171, -11.2687379622, 100.26331374, 1.50922277609, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

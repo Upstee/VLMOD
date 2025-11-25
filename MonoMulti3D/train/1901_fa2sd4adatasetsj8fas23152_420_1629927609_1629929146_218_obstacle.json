@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_218_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 84.5 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately within 84.5 meters and have a white appearance, are those with a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.10461528694966155, 1066.525879, 297.183929, 1274.417481, 392.141815, 1.478472, 1.809611, 4.104844, 3.71946753617, -3.12344382981, 45.4294518647, -0.022924009846, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_218_obstacle.json",
+            "public_properties": [
+                "length : 5.5 to 5.9 m",
+                "facing_direction : side facing me",
+                "occlusion : partially occluded",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are side facing me, partially occluded, and located at the top left of the scene, have a length of approximately 5.5 to 5.9 meters.",
+            "label_3": [
+                "['truck', 0, 1, 0.2621034859184737, 175.375458, 231.839767, 479.730866, 405.21466, 3.063185, 2.425777, 5.655618, -14.2669933907, -3.09200953381, 47.8462493546, -0.0276865634372, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_218_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from 2.0 to 2.4 meters, are positioned approximately at a certain distance from the reference point.",
+            "label_3": [
+                "['bus', 0, 0, 1.7136184098799085, 691.394226, 96.306786, 768.915588, 185.713974, 3.493697, 2.215966, 9.799193, -12.5659603943, -16.7137387271, 106.98436467, 1.59669807521, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

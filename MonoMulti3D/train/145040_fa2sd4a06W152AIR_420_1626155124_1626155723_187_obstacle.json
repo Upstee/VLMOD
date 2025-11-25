@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_187_obstacle.json",
+            "public_properties": [
+                "width : 2.0 to 2.4 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a width ranging from approximately 2.0 to 2.4 meters.",
+            "label_3": [
+                "['van', 1, 0, 0.4088777075388328, 0.0, 334.625183, 99.915962, 439.153931, 1.70696, 2.164946, 4.117029, -20.3244582911, -2.48183237716, 44.4365171487, -0.0200980183106, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_187_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are facing away from me and have a white appearance, are approximately 3.9 to 4.3 meters in length.",
+            "label_3": [
+                "['car', 0, 0, -1.403039059033987, 556.058899, 644.961548, 787.951294, 843.999268, 0.724121, 1.673872, 4.153221, -2.94340721475, 2.0604230376, 22.3439544825, -1.53401660984, 'white']",
+                "['car', 2, 0, -1.2969022152374892, 184.474976, 885.506653, 636.80896, 1079.0, 1.148082, 1.956069, 4.183261, -3.72475190658, 4.01657197146, 15.4131637083, -1.53401660984, 'white']",
+                "['car', 0, 0, 4.590049853327711, 1163.840332, 1032.526001, 1527.775269, 1079.0, 0.519637, 1.670242, 4.143349, 2.16237923133, 4.1193511974, 13.4748259751, 4.74916869734, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145040_fa2sd4a06W152AIR_420_1626155124_1626155723_187_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 24.1 m",
+                "facing_direction : facing away from me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately 24.1 meters away, facing away from me, and have a white appearance, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.60629574239718, 1171.446045, 534.513489, 1441.581055, 958.591736, 1.856663, 1.701241, 6.875585, 3.00308171862, 2.29695238814, 20.8760307963, 4.74916869734, 'white']",
+                "['car', 2, 0, -1.2969022152374892, 184.474976, 885.506653, 636.80896, 1079.0, 1.148082, 1.956069, 4.183261, -3.72475190658, 4.01657197146, 15.4131637083, -1.53401660984, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2162.827939,0.000000,968.512893,0,0.000000,2307.430671,558.797546,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006394616,-0.9779993,-0.2085107,6.93929624557"
+        }
+    ]
+]

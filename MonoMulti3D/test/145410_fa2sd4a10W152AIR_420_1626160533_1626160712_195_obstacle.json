@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles, which are not occluded, facing me, and have a red appearance, are approximately 3.9 to 4.3 meters in length.",
+        "Vehicles located in the top left of the scene, which are facing me, have a width ranging approximately from 1.1 to 1.5 meters.",
+        "Vehicles, which are cars located in the top left of the scene, have a height ranging from approximately 1.1 to 1.5 meters."
+    ],
+    "test_data": [
+        "car 0 0 1.8171160813998086 265.04715 285.529419 367.584961 359.714386 1.26261 1.33844 4.112477 -15.4725793446 -4.90259556161 64.6927988094 1.58235600533 red",
+        "truck 0 0 1.8582768286353855 12.52123 204.911575 161.500631 356.0177 2.952222 1.545076 6.43043 -21.5754930364 -5.28944001979 67.2233514488 1.54771022959 red",
+        "car 1 0 2.6945704266275823 1733.187744 332.690521 1919.0 434.032196 1.537585 1.840308 4.835361 17.1171435343 -2.63328619582 52.4764738276 3.00987555115 black"
+    ]
+}

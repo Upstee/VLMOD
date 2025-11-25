@@ -1,0 +1,13 @@
+{
+    "public_description": [
+        "Vehicles, which are approximately within 110 meters and not occluded, have lengths ranging from 4.1 to 4.5 meters.",
+        "Vehicles, which are facing away from me and have a black appearance, have a width ranging approximately from 1.7 to 2.1 meters.",
+        "Vehicles, which are located at the top of the scene, have a width ranging from approximately 2.5 to 2.9 meters."
+    ],
+    "test_data": [
+        "car 0 0 1.5421989344523719 751.456055 171.136185 802.52356 221.131501 1.517944 1.858948 4.240314 -8.60588710727 -12.3405846967 88.2112744321 1.44494675681 black",
+        "bus 0 1 1.6160677950910676 797.363953 84.344025 856.686768 154.514603 3.130997 2.691004 10.690128 -9.0262794896 -20.6972526895 122.55441188 1.54254933704 white",
+        "car 0 0 1.6463105676045535 701.612366 138.075775 746.616028 182.922211 1.747037 1.783903 4.439617 -13.078941701 -16.779912946 107.834413355 1.52561283818 yellow-orange",
+        "car 2 0 4.443780113117544 1359.459595 826.622009 1770.545166 1079.0 1.00135 1.901694 4.343878 4.19017608197 3.76380981832 16.7753466942 4.68855338916 black"
+    ]
+}

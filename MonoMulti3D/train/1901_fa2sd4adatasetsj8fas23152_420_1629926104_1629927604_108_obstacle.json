@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629926104_1629927604_108_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 2, 0, -1.5034951232357237, 605.092346, 806.05957, 906.021667, 1079.0, 1.238741, 1.665874, 4.644934, -1.45320993756, 3.70953398272, 15.3574245767, -1.59784009032, 'black']",
+                "['car', 0, 0, 1.6802975615737337, 661.44281, 181.512894, 715.887085, 229.491257, 1.406374, 1.618441, 4.155973, -11.8980949895, -11.8075049141, 86.5944276504, 1.54375231104, 'black']",
+                "['car', 0, 0, 1.641393544957633, 747.428406, 181.830246, 802.390625, 230.99057, 1.394799, 1.758283, 4.387824, -8.33287679833, -11.5620028731, 85.0703976384, 1.54375231104, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629926104_1629927604_108_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : bottom",
+                "objectName : van",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the bottom of the scene and identified as vans without any occlusion, have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['van', 2, 0, -1.5034951232357237, 605.092346, 806.05957, 906.021667, 1079.0, 1.238741, 1.665874, 4.644934, -1.45320993756, 3.70953398272, 15.3574245767, -1.59784009032, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629926104_1629927604_108_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "distance : 86.3 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 86.3 meters, have lengths ranging from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['van', 2, 0, -1.5034951232357237, 605.092346, 806.05957, 906.021667, 1079.0, 1.238741, 1.665874, 4.644934, -1.45320993756, 3.70953398272, 15.3574245767, -1.59784009032, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145048_fa2sd4a08E154AIR_420_1626240189_1626240424_53_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : top",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are located at the top and facing away from me, have a width ranging approximately from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.523914443581102, 760.455933, 138.005692, 791.087586, 168.011948, 1.605482, 1.759273, 4.227561, -12.8957321436, -23.718955704, 146.865813742, -1.61149604305, 'white']",
+                "['car', 0, 0, 4.6570155242817695, 833.56958, 220.551498, 891.88208, 268.991394, 1.226039, 1.833986, 4.130445, -3.84966400842, -9.56018502779, 79.584622214, 4.60868124099, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145048_fa2sd4a08E154AIR_420_1626240189_1626240424_53_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : left",
+                "distance : 47.3 m"
+            ],
+            "public_description": "Vehicles on the left side, which are approximately within 47.3 meters, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.1900550545194192, 309.204834, 405.640106, 588.97937, 507.776886, 1.179281, 1.880445, 4.511359, -9.18113833321, -0.877042148323, 39.1640208443, -0.0402146575357, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145048_fa2sd4a08E154AIR_420_1626240189_1626240424_53_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.523914443581102, 760.455933, 138.005692, 791.087586, 168.011948, 1.605482, 1.759273, 4.227561, -12.8957321436, -23.718955704, 146.865813742, -1.61149604305, 'white']",
+                "['car', 0, 0, 4.6570155242817695, 833.56958, 220.551498, 891.88208, 268.991394, 1.226039, 1.833986, 4.130445, -3.84966400842, -9.56018502779, 79.584622214, 4.60868124099, 'white']",
+                "['car', 0, 0, -1.4751979464117624, 1380.462402, 496.675964, 1553.494018, 645.310363, 0.869966, 1.851472, 4.359368, 6.77620555872, 0.714858381264, 29.4511709881, -1.24905099489, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.359688,0.000000,968.712906,0,0.000000,2332.160319,542.356703,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.04369905,-0.9752986,-0.2165251,7.15786361694"
+        }
+    ]
+]

@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145056_fa2sd4a09S151AIR_420_1626166810_1626167049_4_obstacle.json",
+            "public_properties": [
+                "length : 4.4 to 4.8 m",
+                "occlusion : no occluded",
+                "facing_direction : facing away from me",
+                "distance : 79.5 m"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing away from me at a distance of approximately 80 meters, have a length ranging from 4.4 to 4.8 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.4202708529001442, 545.283325, 534.665283, 747.675293, 750.322204, 1.24893, 1.633903, 4.63058, -3.67868838909, 1.27601207826, 25.5980918635, -1.56300309493, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145056_fa2sd4a09S151AIR_420_1626166810_1626167049_4_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 1.1 to 1.5 meters, are present in the scene.",
+            "label_3": [
+                "['van', 0, 0, -1.4202708529001442, 545.283325, 534.665283, 747.675293, 750.322204, 1.24893, 1.633903, 4.63058, -3.67868838909, 1.27601207826, 25.5980918635, -1.56300309493, 'silver-grey']",
+                "['car', 0, 0, 1.032771713077436, 759.866882, 262.626495, 885.244262, 333.478119, 1.335648, 1.28859, 4.50124, -4.03563883651, -6.36054985186, 59.1106013328, 0.964604819605, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145056_fa2sd4a09S151AIR_420_1626166810_1626167049_4_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.4202708529001442, 545.283325, 534.665283, 747.675293, 750.322204, 1.24893, 1.633903, 4.63058, -3.67868838909, 1.27601207826, 25.5980918635, -1.56300309493, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

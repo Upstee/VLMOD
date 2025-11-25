@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_6_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are positioned at the top of the scene, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.59286131472647, 696.094849, 211.940521, 749.841492, 258.334808, 1.372213, 1.975775, 4.184674, -9.63227441975, -11.7293733418, 85.2329214138, 1.4803275736, 'black']",
+                "['car', 0, 0, 1.6257299148631559, 618.305481, 212.178162, 675.770264, 257.105805, 1.324207, 1.976244, 4.201491, -12.6433972879, -11.8135020249, 85.5225944941, 1.47895611351, 'white']",
+                "['car', 0, 1, 1.6362638111893562, 638.282288, 202.791748, 686.250367, 246.364532, 1.422879, 1.724152, 4.218643, -13.0756126786, -13.222854681, 92.7797167207, 1.49625409698, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_6_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "facing_direction : facing me",
+                "place : top",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles facing me, which are located at the top and have a white appearance, are approximately 4.0 to 4.4 meters in length.",
+            "label_3": [
+                "['car', 0, 0, 1.6257299148631559, 618.305481, 212.178162, 675.770264, 257.105805, 1.324207, 1.976244, 4.201491, -12.6433972879, -11.8135020249, 85.5225944941, 1.47895611351, 'white']",
+                "['car', 0, 1, 1.6362638111893562, 638.282288, 202.791748, 686.250367, 246.364532, 1.422879, 1.724152, 4.218643, -13.0756126786, -13.222854681, 92.7797167207, 1.49625409698, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67994_fa2sd4adatasetfa2sd4a09151_420_1626166135_1626166584_6_obstacle.json",
+            "public_properties": [
+                "height : 3.1 to 3.5 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a height ranging from approximately 3.1 to 3.5 meters.",
+            "label_3": [
+                "['bus', 2, 0, 4.5350031791238825, 1057.692871, 603.477112, 1866.997192, 1079.0, 3.277805, 2.445781, 9.555138, 2.08795940797, 4.47297453722, 13.7363207716, 4.68585129096, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_1_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : facing away from me",
+                "appearance : white",
+                "distance : 86.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me, appear white, are approximately within 86.8 meters, and are not occluded, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.2947567339293837, 0.0, 690.337646, 184.228027, 952.93164, 1.051156, 1.972179, 4.292647, -8.83944658022, 2.59692777969, 24.4355943149, -1.6418559784, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_1_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "place : bottom left",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles located at the bottom left of the scene, which have a width ranging from approximately 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 2, 0, -1.2947567339293837, 0.0, 690.337646, 184.228027, 952.93164, 1.051156, 1.972179, 4.292647, -8.83944658022, 2.59692777969, 24.4355943149, -1.6418559784, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629893099_1629894100_1_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 91.3 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "place : bottom left"
+            ],
+            "public_description": "Vehicles, which are located approximately 90 meters away in the bottom left area and are not occluded, have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4347966469357885, 306.009888, 633.956299, 544.405823, 839.406616, 0.883781, 1.673741, 4.135594, -5.6028375774, 1.97106783631, 26.6712759429, -1.6418559784, 'white']",
+                "['car', 2, 0, -1.2947567339293837, 0.0, 690.337646, 184.228027, 952.93164, 1.051156, 1.972179, 4.292647, -8.83944658022, 2.59692777969, 24.4355943149, -1.6418559784, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

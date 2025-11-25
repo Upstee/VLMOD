@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_284_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : top right",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene and have a white appearance, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.14696765663062145, 1298.145508, 156.383163, 1369.794312, 186.424713, 1.505083, 1.725015, 3.958567, 21.8681545015, -21.8801956877, 130.848371572, 0.312563141985, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_284_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "objectName : car",
+                "distance : 134.5 m"
+            ],
+            "public_description": "Vehicles, which are cars located approximately within 134.5 meters, have a height ranging from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6982114741619183, 686.931946, 206.478195, 741.915589, 258.805237, 1.557842, 1.559122, 4.480515, -9.94139518563, -11.7049151903, 85.0467807965, 1.58184630573, 'white']",
+                "['car', 0, 1, 0.14696765663062145, 1298.145508, 156.383163, 1369.794312, 186.424713, 1.505083, 1.725015, 3.958567, 21.8681545015, -21.8801956877, 130.848371572, 0.312563141985, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_284_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 2.4 to 2.8 meters, are present in the scene.",
+            "label_3": [
+                "['truck', 2, 0, -1.4873910136278383, 195.85907, 635.041626, 1071.844849, 1079.0, 2.355287, 2.64981, 10.378641, -1.05032534686, 3.88282747027, 12.1615218558, -1.57354187353, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

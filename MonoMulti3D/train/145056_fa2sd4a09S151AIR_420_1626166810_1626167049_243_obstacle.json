@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145056_fa2sd4a09S151AIR_420_1626166810_1626167049_243_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "place : top",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located on the top and identified as cars, have a width ranging approximately from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5980178261188587, 631.916565, 199.463242, 685.09314, 246.439133, 1.499265, 2.019932, 4.264304, -12.7941152944, -12.789614234, 89.7244275687, 1.45637920422, 'white']",
+                "['car', 0, 1, 0.9536325564638392, 752.19574, 197.489914, 843.687622, 247.176254, 1.612168, 1.852978, 3.924791, -7.13286506189, -12.8260623323, 90.1722261603, 0.874694244362, 'white']",
+                "['car', 0, 0, 0.6464581924039434, 896.869568, 313.921112, 1089.053467, 395.870514, 1.238096, 1.841847, 4.090447, 0.492084040562, -4.07870888154, 49.6669436716, 0.656365545339, 'black']",
+                "['car', 0, 0, 4.7118331899615455, 934.384827, 204.094162, 985.109803, 265.928162, 1.872586, 1.881882, 4.298809, -0.39834431059, -11.256590836, 83.6359090901, 4.70707038768, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145056_fa2sd4a09S151AIR_420_1626166810_1626167049_243_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are located in the top right area of the scene, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.8053451914709244, 1602.723999, 270.398834, 1769.008545, 326.329162, 1.300232, 1.928546, 4.109038, 20.7975186387, -6.86393596949, 63.4682437457, 3.12200262527, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145056_fa2sd4a09S151AIR_420_1626166810_1626167049_243_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "occlusion : no occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded and are facing me, have a height ranging approximately between 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5980178261188587, 631.916565, 199.463242, 685.09314, 246.439133, 1.499265, 2.019932, 4.264304, -12.7941152944, -12.789614234, 89.7244275687, 1.45637920422, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

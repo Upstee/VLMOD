@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_48_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top left",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, have a black appearance and are identified as cars, with lengths ranging approximately from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7415939946750136, 504.716705, 153.859634, 556.47229, 195.486694, 1.698565, 1.791506, 4.29344, -20.5327347049, -17.657904489, 109.68312388, 1.55653539684, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_48_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 137.6 m",
+                "objectName : car",
+                "place : right"
+            ],
+            "public_description": "Vehicles, which are cars located on the right side at a distance of approximately 137.6 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.391346658085832, 1549.026489, 453.176422, 1720.597656, 572.645752, 0.964248, 1.287805, 4.272748, 11.0021906206, -0.398742774649, 34.9746430302, 4.69612189985, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616054178_1616054482_48_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a black appearance, are approximately 4.1 to 4.5 meters in length.",
+            "label_3": [
+                "['car', 0, 0, 4.391346658085832, 1549.026489, 453.176422, 1720.597656, 572.645752, 0.964248, 1.287805, 4.272748, 11.0021906206, -0.398742774649, 34.9746430302, 4.69612189985, 'black']",
+                "['car', 0, 0, 1.7415939946750136, 504.716705, 153.859634, 556.47229, 195.486694, 1.698565, 1.791506, 4.29344, -20.5327347049, -17.657904489, 109.68312388, 1.55653539684, 'black']",
+                "['car', 0, 0, 4.679901011814308, 947.504028, 315.873108, 1032.656006, 396.518219, 1.214216, 1.845119, 4.222169, 1.11419829684, -4.06481217869, 51.0856322098, 4.70170795883, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

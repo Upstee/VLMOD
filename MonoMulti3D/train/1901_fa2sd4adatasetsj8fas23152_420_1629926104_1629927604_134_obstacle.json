@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629926104_1629927604_134_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : top",
+                "appearance : white",
+                "objectName : car",
+                "distance : 91.7 m"
+            ],
+            "public_description": "Vehicles, which are located on the top, appear white, and are identified as cars, are positioned at a distance of approximately 90 meters. These vehicles have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6634941714382308, 625.206238, 204.859573, 692.809143, 253.802292, 1.183959, 1.900657, 4.241394, -11.5950737473, -9.73239208506, 76.8671156789, 1.51377723773, 'white']",
+                "['car', 0, 0, 4.544520825688901, 984.111145, 161.534363, 1043.32251, 206.417938, 1.402389, 1.754384, 4.20983, 0.959399750012, -13.24006243, 90.7113923841, 4.55509682893, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629926104_1629927604_134_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "facing_direction : facing away from me",
+                "place : top",
+                "occlusion : no occluded",
+                "distance : 91.7 m"
+            ],
+            "public_description": "Vehicles, which are facing away from me, located at the top, not occluded, and within approximately 90 meters, have a height ranging from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.544520825688901, 984.111145, 161.534363, 1043.32251, 206.417938, 1.402389, 1.754384, 4.20983, 0.959399750012, -13.24006243, 90.7113923841, 4.55509682893, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629926104_1629927604_134_obstacle.json",
+            "public_properties": [
+                "length : 3.8 to 4.2 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 3.8 to 4.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.434558015409857, 1335.502075, 763.509949, 1643.901977, 1038.601929, 0.672065, 1.469377, 4.000489, 4.06423354993, 3.04471186512, 18.4251598149, 4.65166208757, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

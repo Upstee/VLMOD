@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_237_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6985784702188977, 548.855042, 459.154083, 715.702332, 619.022094, 0.982933, 1.597332, 4.187664, -4.19478951076, -0.0178390387625, 28.1693938969, 1.55075175308, 'white']",
+                "['car', 0, 0, 4.241540569435232, 789.40918, 386.600586, 952.932679, 500.554016, 1.030373, 0.972945, 4.300148, -1.6500357487, -1.64775221191, 37.3425450725, 4.19738280961, 'white']",
+                "['car', 0, 1, 2.9053358578604818, 1350.230469, 350.112579, 1609.844239, 452.552887, 1.383591, 2.012449, 4.318021, 9.64679767095, -2.40181569683, 41.1148752676, 3.13579748723, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_237_obstacle.json",
+            "public_properties": [
+                "width : 2.5 to 2.9 m",
+                "objectName : bus",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are buses and are not occluded, have a width ranging from approximately 2.5 to 2.9 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.5980506553797111, 862.225464, 63.289387, 905.670899, 118.108544, 3.058017, 2.704722, 10.846482, -5.5278433791, -30.2925486339, 152.605640414, 1.56184342508, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637210638_1637212143_237_obstacle.json",
+            "public_properties": [
+                "width : 2.5 to 2.9 m",
+                "distance : 155.7 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 155 meters, have a width ranging from 2.5 to 2.9 meters.",
+            "label_3": [
+                "['bus', 0, 0, 1.5980506553797111, 862.225464, 63.289387, 905.670899, 118.108544, 3.058017, 2.704722, 10.846482, -5.5278433791, -30.2925486339, 152.605640414, 1.56184342508, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

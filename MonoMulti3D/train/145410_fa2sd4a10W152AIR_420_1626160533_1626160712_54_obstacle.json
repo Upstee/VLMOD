@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_54_obstacle.json",
+            "public_properties": [
+                "width : 1.3 to 1.7 m",
+                "objectName : car",
+                "facing_direction : facing away from me",
+                "appearance : black",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, are black in appearance and not occluded, with a width of approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4641279851153066, 529.420044, 776.817261, 785.397522, 1037.786499, 0.678254, 1.48159, 4.26381, -2.35378328126, 2.66445228683, 21.1954929626, -1.57472594866, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_54_obstacle.json",
+            "public_properties": [
+                "length : 5.8 to 6.2 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length of approximately 5.8 to 6.2 meters.",
+            "label_3": [
+                "['van', 0, 0, 1.8400167148667836, 129.382126, 230.970383, 260.623871, 366.504822, 2.522858, 1.350554, 5.962252, -18.4833481467, -4.91275878397, 65.4980728397, 1.56497206145, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145410_fa2sd4a10W152AIR_420_1626160533_1626160712_54_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : top",
+                "objectName : van",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene and identified as vans without any occlusion, have a height ranging approximately between 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5481555268792613, 919.168091, 199.628082, 971.771179, 253.22641, 1.568602, 1.820529, 4.547013, -1.12176167809, -11.1381261058, 100.889594613, -1.5592737741, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

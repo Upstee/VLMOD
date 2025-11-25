@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_133_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "distance : 67.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 67.2 meters and not occluded, have a width ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.524526462204244, 776.253967, 691.267456, 984.494568, 926.584473, 0.555684, 1.641439, 4.246958, -0.635982553093, 2.00996561526, 19.4532724826, -1.55720765325, 'white']",
+                "['car', 1, 0, 0.41684035693648186, 0.0, 259.655853, 99.716805, 335.829956, 1.320191, 1.892074, 4.787127, -22.4866480879, -5.57448317963, 49.724289727, -0.0078636947559, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_133_obstacle.json",
+            "public_properties": [
+                "height : 2.7 to 3.1 m",
+                "facing_direction : facing away from me",
+                "distance : 122.7 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me, are located at a distance of approximately 120 meters and are partially occluded, with heights ranging from 2.7 to 3.1 meters.",
+            "label_3": [
+                "['truck', 0, 1, 4.537181494812128, 940.687866, 103.460312, 1022.065368, 178.511856, 2.882905, 2.499451, 8.341203, 0.841286408473, -18.9320647281, 105.587450915, 4.54514900041, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145419_fa2sd4a13W152AIR_420_1626245482_1626246966_133_obstacle.json",
+            "public_properties": [
+                "length : 4.9 to 5.3 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have lengths ranging from approximately 4.9 to 5.3 meters.",
+            "label_3": [
+                "['truck', 0, 1, 2.528009275432876, 798.122925, 104.19915, 894.76532, 153.434647, 2.378697, 2.283445, 5.064808, -6.53563404536, -23.1754693793, 123.113323459, 2.47497273366, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2173.379859,0.000000,961.870479,0,0.000000,2322.043831,588.344382,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01657521,-0.9713147,-0.2372203,6.73112392426"
+        }
+    ]
+]

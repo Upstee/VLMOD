@@ -1,0 +1,13 @@
+{
+    "public_description": [
+        "Vehicles, which are facing away from me and located approximately within 137.8 meters, have a height ranging from 0.8 to 1.2 meters.",
+        "Vehicles on the left side of the scene, which have a height ranging from approximately 0.8 to 1.2 meters, are positioned at a distance of about 10 to 15 meters from the observer.",
+        "Vehicles, which are cars, have a height ranging from approximately 0.8 to 1.2 meters."
+    ],
+    "test_data": [
+        "car 0 1 -1.501741927621415 403.020142 502.06134 564.29596 659.020019 0.981733 1.762952 4.286401 -6.01017517184 0.571207826333 29.2349472258 -1.70449886534 white",
+        "truck 0 1 0.43411201120561693 50.004566 117.435722 155.667393 171.307068 2.755353 3.13019 4.645387 -48.6071532802 -21.7078801017 127.094176141 0.0688259836556 black",
+        "car 0 1 3.944981702769774 164.202179 401.035919 414.207825 525.250183 1.366124 2.260389 3.436424 -11.0974475943 -1.0473929038 37.4014268574 3.65654425749 black",
+        "van 0 0 -1.3626526276461632 244.84964 640.62085 520.417053 897.036499 1.04605 1.691629 4.522355 -5.39976676227 2.26992200718 21.8279121308 -1.60516293651 black"
+    ]
+}

@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_71_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 120.4 m",
+                "objectName : car",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top and are approximately within 120 meters, are cars that have a length ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.613268077308267, 753.109497, 171.187149, 805.912903, 219.049972, 1.433482, 1.872116, 4.341863, -8.46925351961, -12.4387832532, 88.333022228, 1.51768158332, 'black']",
+                "['car', 0, 0, -1.5167136233842429, 891.960022, 228.252945, 961.242554, 294.628388, 1.367322, 1.782367, 4.29912, -1.84297524097, -7.16495138968, 65.024796497, -1.54504869073, 'black']",
+                "['car', 0, 0, 1.5277245599695803, 735.572205, 215.175751, 793.100647, 269.045838, 1.181496, 1.600559, 4.242421, -7.26043532985, -8.45525053098, 70.1786510216, 1.42463484653, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_71_obstacle.json",
+            "public_properties": [
+                "length : 11.4 to 11.8 m",
+                "distance : 120.4 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 120 meters, have lengths ranging from 11.4 to 11.8 meters.",
+            "label_3": [
+                "['bus', 1, 1, 2.6478260207062005, 1826.425537, 107.069603, 1919.0, 237.173759, 3.121885, 2.907052, 11.570233, 31.8102601163, -9.03838889052, 66.6776973551, 3.09296598018, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150696_sj8fas23e152d20211201air_420_1637292959_1637295465_71_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "appearance : yellow-orange"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a yellow-orange appearance, are approximately 4.1 to 4.5 meters in length.",
+            "label_3": [
+                "['car', 0, 0, 4.654992822578084, 1023.51947, 117.880402, 1058.028442, 148.58342, 1.361132, 1.677828, 4.258658, 2.83984780857, -20.9404965639, 123.301782434, 4.67802043639, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

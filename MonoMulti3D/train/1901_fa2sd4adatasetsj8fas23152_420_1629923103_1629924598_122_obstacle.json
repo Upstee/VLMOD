@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629923103_1629924598_122_obstacle.json",
+            "public_properties": [
+                "length : 6.7 to 7.1 m",
+                "occlusion : partially occluded",
+                "distance : 106.3 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 100 meters, have lengths ranging from 6.7 to 7.1 meters.",
+            "label_3": [
+                "['truck', 0, 1, 1.58175373138252, 767.931885, 96.018356, 833.039246, 188.277954, 3.662289, 2.826551, 6.852651, -8.96707446398, -16.149193752, 104.632509092, 1.49626196996, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629923103_1629924598_122_obstacle.json",
+            "public_properties": [
+                "height : 3.5 to 3.9 m",
+                "place : top",
+                "distance : 106.3 m",
+                "objectName : truck",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are trucks partially occluded and located at the top of the scene within approximately 106.3 meters, have a height ranging from 3.5 to 3.9 meters.",
+            "label_3": [
+                "['truck', 0, 1, 1.58175373138252, 767.931885, 96.018356, 833.039246, 188.277954, 3.662289, 2.826551, 6.852651, -8.96707446398, -16.149193752, 104.632509092, 1.49626196996, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629923103_1629924598_122_obstacle.json",
+            "public_properties": [
+                "width : 2.6 to 3.0 m",
+                "distance : 106.3 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top and approximately within 106.3 meters, have a width ranging from 2.6 to 3.0 meters.",
+            "label_3": [
+                "['truck', 0, 1, 1.58175373138252, 767.931885, 96.018356, 833.039246, 188.277954, 3.662289, 2.826551, 6.852651, -8.96707446398, -16.149193752, 104.632509092, 1.49626196996, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

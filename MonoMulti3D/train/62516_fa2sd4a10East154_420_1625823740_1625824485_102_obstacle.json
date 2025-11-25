@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "62516_fa2sd4a10East154_420_1625823740_1625824485_102_obstacle.json",
+            "public_properties": [
+                "width : 1.8 to 2.2 m",
+                "facing_direction : facing away from me",
+                "appearance : black",
+                "distance : 77.0 m"
+            ],
+            "public_description": "Vehicles, which are facing away from me, appear black and are located at a distance of approximately 77.0 meters, have a width ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.427905197998227, 1459.97522, 963.919067, 1919.0, 1079.0, 0.906943, 2.049059, 4.146638, 4.6209468473, 4.05509659657, 14.0160648294, 4.74637256071, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "62516_fa2sd4a10East154_420_1625823740_1625824485_102_obstacle.json",
+            "public_properties": [
+                "length : 3.8 to 4.2 m",
+                "objectName : car",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a length of approximately 3.8 to 4.2 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.427905197998227, 1459.97522, 963.919067, 1919.0, 1079.0, 0.906943, 2.049059, 4.146638, 4.6209468473, 4.05509659657, 14.0160648294, 4.74637256071, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "62516_fa2sd4a10East154_420_1625823740_1625824485_102_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "objectName : car",
+                "place : top left",
+                "occlusion : no occluded",
+                "distance : 77.0 m"
+            ],
+            "public_description": "Vehicles, which are cars located in the top left of the scene, are not occluded and are within approximately 77.0 meters, have a width ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.827071874883694, 463.800262, 206.82901, 535.73175, 260.134644, 1.312997, 1.333503, 4.239863, -15.8450295035, -10.2606166236, 74.5998101805, 1.61778178086, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2174.712031,0.000000,963.763539,0,0.000000,2315.806501,571.831867,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0001480018,-0.9738427,-0.2272234,7.07289743423"
+        }
+    ]
+]

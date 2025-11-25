@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637221433_1637223926_80_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "distance : 119.6 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 120 meters, appear white and are not occluded, have a width ranging from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.5704025893716296, 612.559387, 156.264053, 667.713562, 204.215774, 1.34918, 1.941042, 4.118893, -11.7318588917, -13.6049003373, 81.3608539372, 1.4271943131, 'white']",
+                "['car', 0, 0, 0.4103382727348367, 1028.563721, 226.251389, 1204.218994, 293.730378, 1.229092, 1.952814, 3.99839, 4.11393554252, -7.25861787996, 55.6879283261, 0.484079138269, 'white']",
+                "['car', 0, 0, 4.698358257675744, 900.892273, 111.487968, 935.490845, 147.643692, 1.592894, 1.802357, 4.023541, -1.98397760454, -22.3677425199, 117.469271525, 4.68147053063, 'white']",
+                "['car', 0, 0, 1.6568053611665936, 711.181274, 126.978661, 762.670532, 168.512665, 1.499443, 1.946408, 4.071082, -9.8220004489, -17.9241715786, 98.5915265365, 1.55750982119, 'white']",
+                "['car', 0, 0, 1.6710387273545804, 457.650909, 246.08934, 556.423278, 328.347381, 1.234442, 1.718604, 4.160451, -10.0318742601, -5.77319102642, 49.1726014156, 1.46978703334, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637221433_1637223926_80_obstacle.json",
+            "public_properties": [
+                "width : 2.4 to 2.8 m",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are located in the top right area of the scene, have a width ranging approximately from 2.4 to 2.8 meters.",
+            "label_3": [
+                "['truck', 0, 1, 2.722600412417326, 1599.982178, 149.461197, 1837.383423, 233.277756, 2.29641, 2.55689, 6.670607, 24.8154611029, -11.0029903244, 71.1850522389, 3.05803187944, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150667_sj8fas16w154d20211202air_420_1637221433_1637223926_80_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "place : top right",
+                "appearance : silver-grey",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are silver-grey cars located in the top right of the scene and are not occluded, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7036167226814296, 1823.192505, 184.640457, 1919.0, 238.176575, 1.382571, 1.876107, 4.27434, 29.6228489778, -10.3205075517, 67.983245051, 3.11454685978, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2176.908342,0.000000,954.761006,0,0.000000,2321.214445,587.302748,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.00424327,-0.9706879,-0.2403062,6.58229064941"
+        }
+    ]
+]

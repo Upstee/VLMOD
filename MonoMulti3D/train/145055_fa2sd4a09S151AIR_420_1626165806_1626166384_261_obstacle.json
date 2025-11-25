@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145055_fa2sd4a09S151AIR_420_1626165806_1626166384_261_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "distance : 70.1 m",
+                "facing_direction : side facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are approximately within 70 meters and are side-facing me, are cars that have a length ranging from 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.20888061036033262, 1249.174438, 349.797211, 1490.150878, 431.481385, 1.297343, 1.810946, 4.509156, 8.1067905808, -2.86611728789, 44.5700078622, -0.0289586371569, 'black']",
+                "['car', 0, 0, 2.7779634320062887, 1681.728027, 259.62973, 1875.33313, 334.40036, 1.70189, 1.933419, 4.493124, 22.272367972, -6.320159072, 60.2531724136, 3.13203228978, 'white']",
+                "['car', 0, 0, 0.1716627278996835, 491.61908, 331.738586, 750.772583, 456.908172, 1.928299, 1.917909, 4.567226, -6.58582533686, -2.2676794176, 41.6668658465, 0.0149005361744, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145055_fa2sd4a09S151AIR_420_1626165806_1626166384_261_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "objectName : car",
+                "place : center",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are cars located in the center and facing sideways towards me, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.05785802274073344, 847.808044, 326.609283, 1072.41333, 411.105835, 1.380054, 2.023933, 4.726355, -0.177159529984, -3.47883838878, 47.2000123764, 0.0541046614779, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145055_fa2sd4a09S151AIR_420_1626165806_1626166384_261_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.20888061036033262, 1249.174438, 349.797211, 1490.150878, 431.481385, 1.297343, 1.810946, 4.509156, 8.1067905808, -2.86611728789, 44.5700078622, -0.0289586371569, 'black']",
+                "['car', 0, 0, 0.05785802274073344, 847.808044, 326.609283, 1072.41333, 411.105835, 1.380054, 2.023933, 4.726355, -0.177159529984, -3.47883838878, 47.2000123764, 0.0541046614779, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

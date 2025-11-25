@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_228_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.9 to 2.3 meters, are present in the scene.",
+            "label_3": [
+                "['truck', 0, 0, -1.3919264862903322, 320.809418, 501.265656, 684.004334, 961.072937, 2.062231, 1.906387, 6.976787, -4.00569377519, 2.05980347334, 20.2417004659, -1.58729540614, 'white']",
+                "['bus', 0, 0, 4.183475061539528, 1645.320313, 850.985779, 1919.0, 1079.0, 2.509368, 2.06857, 8.550303, 5.17162614688, 4.9009134324, 9.03895912702, 4.70316365958, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_228_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing away from me",
+                "appearance : white",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me, appear white, and are identified as cars, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.612402675852326, 1097.398804, 670.527161, 1315.78125, 884.629212, 0.645341, 1.655483, 4.374241, 2.19498183624, 2.09229926614, 21.2819123002, 4.71517765439, 'white']",
+                "['car', 0, 0, -1.343433558581577, 1559.173828, 517.688965, 1762.702881, 665.767456, 0.859061, 1.602449, 4.257116, 9.20831345013, 0.587945787536, 28.8980443989, -1.03495721477, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_228_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : facing me",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me and not occluded, have a width of approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6676998125074078, 693.24646, 213.953125, 750.527283, 259.03775, 1.290514, 1.784687, 4.323999, -9.59133136541, -11.6173477491, 84.5125532999, 1.55469331123, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

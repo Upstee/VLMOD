@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145411_fa2sd4a10W152AIR_420_1626160257_1626160533_11_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "objectName : car",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are cars located in the top left of the scene, have a height ranging approximately from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.774666511225836, 225.146454, 227.94632, 305.762665, 284.66742, 1.293682, 1.464665, 4.2175, -21.2500586349, -8.25245597927, 82.3823137913, 1.52222483063, 'black']",
+                "['car', 0, 0, 1.6845472305269256, 488.2565, 196.477921, 546.750122, 241.906586, 1.32126, 1.623347, 4.23469, -16.9057228904, -11.5787618985, 101.477289352, 1.51946719182, 'red']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145411_fa2sd4a10W152AIR_420_1626160257_1626160533_11_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6845472305269256, 488.2565, 196.477921, 546.750122, 241.906586, 1.32126, 1.623347, 4.23469, -16.9057228904, -11.5787618985, 101.477289352, 1.51946719182, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145411_fa2sd4a10W152AIR_420_1626160257_1626160533_11_obstacle.json",
+            "public_properties": [
+                "height : 0.4 to 0.8 m",
+                "facing_direction : facing away from me",
+                "objectName : car",
+                "distance : 22.7 m"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and located within approximately 22.7 meters, have a height ranging from 0.4 to 0.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.628183896454751, 901.156921, 731.471497, 1146.512451, 963.664856, 0.64881, 1.64285, 4.208859, 0.295512728426, 2.35539880852, 22.5486412908, 4.64128871318, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]

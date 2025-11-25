@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_129_obstacle.json",
+            "public_properties": [
+                "height : 1.8 to 2.2 m",
+                "distance : 86.6 m"
+            ],
+            "public_description": "Vehicles, which are located approximately within 86.6 meters, have a height ranging from 1.8 to 2.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.6671759178418271, 716.715759, 266.617096, 900.18927, 365.937286, 1.993785, 1.986737, 4.244799, -4.61247423275, -5.2515499042, 69.2448615791, 0.600663106214, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_129_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : partially occluded",
+                "facing_direction : facing away from me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are partially occluded and facing away from me, have a width of approximately 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.222562440620669, 1408.734619, 304.42276, 1541.536133, 378.653168, 1.28936, 1.386517, 4.208059, 11.8332472791, -4.8937277807, 67.9754494259, 4.39491646279, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621247839_1621247990_129_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "objectName : car",
+                "distance : 129.6 m",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me and partially occluded, are located at a distance of approximately 130 meters, with heights ranging from 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.663320087538468, 1013.347534, 757.908752, 1248.49768, 1011.535461, 0.909626, 1.8177, 4.260039, 1.11393709175, 2.91078812393, 24.0879034536, 4.7095318317, 'silver-grey']",
+                "['car', 2, 1, -1.4112593613341595, 197.584824, 858.913818, 511.16948, 1079.0, 1.05891, 1.683742, 4.235539, -4.87202157152, 3.73796507306, 21.7053269973, -1.63206168889, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

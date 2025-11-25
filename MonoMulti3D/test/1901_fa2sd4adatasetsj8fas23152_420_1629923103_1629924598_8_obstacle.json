@@ -1,0 +1,10 @@
+{
+    "public_description": [
+        "Vehicles, which are side facing me and not occluded, have a width of approximately 2.4 to 2.8 meters.",
+        "Vehicles, which are black in appearance, have a height ranging approximately from 3.1 to 3.5 meters.",
+        "Vehicles, which are not occluded and identified as trucks facing sideways towards me, have a width ranging approximately from 2.4 to 2.8 meters."
+    ],
+    "test_data": [
+        "truck 0 0 2.8254034512636816 1364.680786 147.47673 1596.003296 286.977844 3.283677 2.585175 5.843734 13.9182422997 -7.0908383182 62.5172259782 3.04446144376 black"
+    ]
+}

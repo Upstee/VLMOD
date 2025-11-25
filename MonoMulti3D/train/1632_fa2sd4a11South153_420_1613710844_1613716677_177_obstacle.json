@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_177_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "facing_direction : facing away from me",
+                "objectName : car",
+                "place : top right",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and partially occluded, are located in the top right area of the scene, with heights ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 1, 1, 4.301954173471213, 1867.645142, 171.177094, 1919.0, 209.387894, 1.309524, 1.543411, 4.180408, 41.8699044279, -15.7397600149, 97.6192607613, 4.70713219533, 'red']",
+                "['car', 0, 1, 4.347150544931241, 1757.229004, 174.641205, 1824.310913, 213.656387, 1.340651, 1.342084, 4.219422, 36.7698156072, -15.5752225051, 97.6928363708, 4.70713219533, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_177_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "place : center",
+                "distance : 132.1 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are located at the center and within approximately 132.1 meters, are cars that have a height ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.5750743932145003, 638.234497, 352.124695, 841.830872, 450.780762, 1.524614, 1.908941, 3.756616, -4.72937368036, -2.84482739591, 46.1237169103, 0.472894793419, 'yellow-orange']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613710844_1613716677_177_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 107.4 m",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are approximately within 107.4 meters and have a red appearance, are those with lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 1, 1, 4.301954173471213, 1867.645142, 171.177094, 1919.0, 209.387894, 1.309524, 1.543411, 4.180408, 41.8699044279, -15.7397600149, 97.6192607613, 4.70713219533, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

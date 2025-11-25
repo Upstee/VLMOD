@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_439_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are facing away from me, have a height ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6955127699359505, 971.340393, 232.224167, 1032.073852, 288.708649, 1.288527, 1.812387, 4.372684, 2.02426335031, -7.39796540317, 85.9598726232, 4.71905735215, 'white']",
+                "['car', 0, 0, -1.5602843522262266, 968.969421, 319.43045, 1056.37854, 400.117706, 1.156225, 1.83237, 4.351079, 1.6957852964, -3.0393259465, 60.2201357683, -1.53213201994, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_439_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length ranging approximately from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6955127699359505, 971.340393, 232.224167, 1032.073852, 288.708649, 1.288527, 1.812387, 4.372684, 2.02426335031, -7.39796540317, 85.9598726232, 4.71905735215, 'white']",
+                "['car', 0, 0, -1.5602843522262266, 968.969421, 319.43045, 1056.37854, 400.117706, 1.156225, 1.83237, 4.351079, 1.6957852964, -3.0393259465, 60.2201357683, -1.53213201994, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150668_sj8fas19n151d20211130air_420_1637206851_1637209375_439_obstacle.json",
+            "public_properties": [
+                "width : 2.1 to 2.5 m",
+                "occlusion : partially occluded",
+                "distance : 66.5 m"
+            ],
+            "public_description": "Vehicles, which are partially occluded and located within approximately 66.5 meters, have widths ranging from 2.1 to 2.5 meters.",
+            "label_3": [
+                "['bus', 0, 1, 1.7169696779416224, 473.392883, 293.869751, 755.812561, 580.896668, 2.272339, 2.252231, 12.583501, -4.46679888752, -0.541169926537, 41.3881821981, 1.60946129724, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2760.078622,0.000000,935.916752,0,0.000000,2939.204920,534.808631,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.003320096,-0.985351,-0.1705054,7.33443021774"
+        }
+    ]
+]

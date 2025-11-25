@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_107_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 2, 1, 4.675316085158451, 1013.705872, 837.190735, 1284.157959, 1079.0, 1.134217, 1.919659, 4.180598, 1.14459034035, 3.62725461214, 21.8507381567, 4.72765048103, 'white']",
+                "['car', 2, 1, -1.4701330080158939, 608.835083, 821.445984, 876.160339, 1079.0, 1.052913, 1.709338, 4.128777, -1.91246543421, 3.45395313227, 22.3392629134, -1.55553482615, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_107_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.560331872007944, 1091.92395, 137.457306, 1124.052612, 169.08345, 1.519472, 1.758327, 4.283217, 6.53146778, -21.9800653819, 155.719089006, -1.51841253118, 'white']",
+                "['car', 0, 0, -0.11230081220453708, 212.672623, 410.39859, 485.15535, 510.088165, 1.199558, 1.858105, 4.39205, -11.2326482137, -1.36724601752, 48.2482111842, -0.341036025544, 'red']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1784_fa2sd4adatasetWest152_420_1621243901_1621244052_107_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 157.4 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 157.4 meters and partially occluded, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.2909414991786512, 667.496582, 290.961823, 764.33252, 362.878754, 1.30873, 1.307924, 4.263262, -7.04694969007, -5.4112945921, 70.1335349665, 1.19079858031, 'silver-grey']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2757.839717,0.000000,992.437197,0,0.000000,2899.073935,576.566446,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0002473687,-0.983721,-0.179703,7.52674293518"
+        }
+    ]
+]

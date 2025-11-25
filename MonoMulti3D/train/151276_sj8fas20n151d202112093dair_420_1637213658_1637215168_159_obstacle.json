@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_159_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "objectName : car",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are cars and not occluded, have lengths ranging from approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.688596404994116, 831.682861, 1021.576111, 1179.664184, 1079.0, 0.880002, 1.764055, 4.333517, 0.17891101074, 4.32906531651, 13.3864359576, 4.70196070597, 'white']",
+                "['car', 0, 0, 0.07982068230258096, 663.2547, 372.772919, 932.520447, 474.651215, 1.211498, 1.913397, 4.468335, -2.81190504402, -1.86857649709, 37.6771515841, 0.00532721201672, 'black']",
+                "['car', 0, 0, 4.707657665292206, 849.396912, 669.600342, 1042.737061, 879.353699, 0.460341, 1.663962, 4.408525, -0.183657963396, 1.93389830632, 21.0262473997, 4.69892318741, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_159_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : side facing me",
+                "appearance : black",
+                "occlusion : no occluded",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are side facing me, black in appearance, and not occluded, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.07982068230258096, 663.2547, 372.772919, 932.520447, 474.651215, 1.211498, 1.913397, 4.468335, -2.81190504402, -1.86857649709, 37.6771515841, 0.00532721201672, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637213658_1637215168_159_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 21.1 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 21 meters, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.688596404994116, 831.682861, 1021.576111, 1179.664184, 1079.0, 0.880002, 1.764055, 4.333517, 0.17891101074, 4.32906531651, 13.3864359576, 4.70196070597, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

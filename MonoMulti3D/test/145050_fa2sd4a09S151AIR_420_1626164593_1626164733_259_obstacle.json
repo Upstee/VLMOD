@@ -1,0 +1,10 @@
+{
+    "public_description": [
+        "Vehicles, which are located at the top of the scene, have a length ranging approximately from 4.3 to 4.7 meters.",
+        "Vehicles, which are approximately 60 meters away and facing me, have a height ranging from 1.0 to 1.4 meters.",
+        "Vehicles, which are located at the top, facing me, and have a white appearance, are cars that stand approximately 1.0 to 1.4 meters in height."
+    ],
+    "test_data": [
+        "car 0 0 1.0948238824769332 781.983459 266.496735 898.081726 331.958313 1.206963 1.26565 4.525477 -3.60079292877 -6.46621576507 59.7259702522 1.03460820428 white"
+    ]
+}

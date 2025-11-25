@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056315_1616056622_80_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 66.4 m",
+                "facing_direction : facing me",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars facing me and located approximately within 66.4 meters, have a length ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.8606202771349956, 176.301239, 255.508987, 281.293579, 319.413391, 1.26515, 1.616072, 4.383799, -20.3639474233, -6.94283734488, 62.7761981695, 1.5469405398, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056315_1616056622_80_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles which are facing me, which have a height of approximately 1.1 to 1.5 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, 1.8606202771349956, 176.301239, 255.508987, 281.293579, 319.413391, 1.26515, 1.616072, 4.383799, -20.3639474233, -6.94283734488, 62.7761981695, 1.5469405398, 'black']",
+                "['car', 0, 0, 1.6846264840281857, 633.155273, 143.091721, 667.595275, 171.260407, 1.315652, 1.485589, 4.230417, -16.8647148835, -21.7489240475, 127.163329464, 1.55277346289, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056315_1616056622_80_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length ranging approximately from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6846264840281857, 633.155273, 143.091721, 667.595275, 171.260407, 1.315652, 1.485589, 4.230417, -16.8647148835, -21.7489240475, 127.163329464, 1.55277346289, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

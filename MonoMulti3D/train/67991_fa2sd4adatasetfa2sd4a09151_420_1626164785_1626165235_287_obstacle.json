@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_287_obstacle.json",
+            "public_properties": [
+                "length : 3.7 to 4.1 m",
+                "appearance : white",
+                "facing_direction : side facing me",
+                "occlusion : no occluded",
+                "place : top right"
+            ],
+            "public_description": "Vehicles, which are white in appearance, side facing me, not occluded, and located in the top right, have a length of approximately 3.7 to 4.1 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.779310682905336, 1678.356079, 262.258606, 1847.114014, 336.292023, 1.707891, 1.852841, 3.87554, 21.9756578401, -6.3003362694, 60.6142598912, 3.12712124922, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_287_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : top right",
+                "objectName : car",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are located in the top right area of the scene and are cars facing sideways towards me, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.1895885249818848, 1299.748169, 154.817688, 1375.986328, 187.286438, 1.622276, 1.84818, 4.153494, 22.0677089532, -21.8111411263, 130.668447602, 0.356893076362, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67991_fa2sd4adatasetfa2sd4a09151_420_1626164785_1626165235_287_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a height ranging approximately from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.1895885249818848, 1299.748169, 154.817688, 1375.986328, 187.286438, 1.622276, 1.84818, 4.153494, 22.0677089532, -21.8111411263, 130.668447602, 0.356893076362, 'white']",
+                "['van', 0, 0, 2.779310682905336, 1678.356079, 262.258606, 1847.114014, 336.292023, 1.707891, 1.852841, 3.87554, 21.9756578401, -6.3003362694, 60.6142598912, 3.12712124922, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

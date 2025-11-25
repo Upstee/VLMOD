@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_170_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "facing_direction : facing away from me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars facing away from me, have a width of approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.316532964319812, 1756.585205, 173.404068, 1824.649048, 211.51297, 1.308924, 1.265194, 4.257737, 36.8049160046, -15.6802218833, 97.8027442538, 4.67645848722, 'white']",
+                "['car', 0, 0, 4.249231594819815, 417.615448, 425.764648, 590.432068, 530.514099, 1.093341, 1.193581, 4.250765, -8.28958532481, -1.24812369097, 39.1766631106, 4.0407122775, 'yellow-orange']",
+                "['car', 0, 0, 4.532041581980476, 947.788818, 311.332825, 1029.293823, 379.319184, 1.130889, 1.392666, 4.302253, 0.568684541204, -5.33547027098, 57.8654507887, 4.54186896993, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_170_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.532041581980476, 947.788818, 311.332825, 1029.293823, 379.319184, 1.130889, 1.392666, 4.302253, 0.568684541204, -5.33547027098, 57.8654507887, 4.54186896993, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11South153_420_1613724054_1613731268_170_obstacle.json",
+            "public_properties": [
+                "height : 3.3 to 3.7 m",
+                "facing_direction : facing away from me",
+                "place : top"
+            ],
+            "public_description": "Vehicles facing away from me, which are located at the top, have a height ranging from approximately 3.3 to 3.7 meters.",
+            "label_3": [
+                "['bus', 0, 0, 4.609750738122303, 1097.81958, 132.922409, 1161.575928, 216.035904, 3.454088, 2.193189, 11.320305, 8.58196723647, -18.5276279949, 115.589525965, 4.68385996368, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2186.345828,0.000000,966.251649,0,0.000000,2333.918483,582.067320,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02233827,-0.9760236,-0.2165156,7.24685287476"
+        }
+    ]
+]

@@ -1,0 +1,54 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_269_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "occlusion : no occluded",
+                "objectName : car",
+                "facing_direction : facing me",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars facing me without any occlusion, have a height ranging from approximately 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6988811031002466, 631.037354, 154.82901, 679.608887, 192.394104, 1.34165, 1.68084, 4.218402, -15.8393151465, -15.7135408606, 103.647274782, 1.54723493547, 'white']",
+                "['car', 0, 0, 1.6043260449697223, 819.778809, 109.043076, 858.6391, 142.546708, 1.553068, 2.03532, 4.22692, -8.69869316736, -21.7841524368, 126.365948103, 1.53559714749, 'white']",
+                "['car', 0, 0, 1.654388373751002, 729.786072, 139.354675, 778.799744, 177.176605, 1.459324, 2.023984, 4.281126, -11.7871706173, -17.3125835008, 109.581394286, 1.54723493547, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_269_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.6043260449697223, 819.778809, 109.043076, 858.6391, 142.546708, 1.553068, 2.03532, 4.22692, -8.69869316736, -21.7841524368, 126.365948103, 1.53559714749, 'white']",
+                "['car', 0, 0, 1.654388373751002, 729.786072, 139.354675, 778.799744, 177.176605, 1.459324, 2.023984, 4.281126, -11.7871706173, -17.3125835008, 109.581394286, 1.54723493547, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_269_obstacle.json",
+            "public_properties": [
+                "height : 1.1 to 1.5 m",
+                "distance : 88.2 m",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 88.2 meters, are white in appearance and not occluded, have a height ranging from 1.1 to 1.5 meters.",
+            "label_3": [
+                "['car', 1, 0, 2.677135717884404, 1870.087646, 202.675156, 1919.0, 260.252228, 1.258567, 1.859448, 3.976265, 27.7960185747, -7.78825722598, 63.1525100547, 3.09176084432, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

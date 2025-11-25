@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_86_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are partially occluded, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7472990240140414, 78.082581, 171.015335, 157.442917, 233.179428, 1.656448, 1.771084, 4.340186, -28.6345643784, -10.6032689163, 94.3190922635, 1.45254967053, 'black']",
+                "['car', 0, 1, 1.6945690266176026, 382.347198, 176.915146, 453.626007, 227.565888, 1.271776, 1.786514, 4.303741, -18.1308170012, -10.5980342241, 92.7502806782, 1.50152345596, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_86_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "objectName : car",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are cars facing me, have a length of approximately 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7472990240140414, 78.082581, 171.015335, 157.442917, 233.179428, 1.656448, 1.771084, 4.340186, -28.6345643784, -10.6032689163, 94.3190922635, 1.45254967053, 'black']",
+                "['car', 0, 1, 1.6945690266176026, 382.347198, 176.915146, 453.626007, 227.565888, 1.271776, 1.786514, 4.303741, -18.1308170012, -10.5980342241, 92.7502806782, 1.50152345596, 'black']",
+                "['car', 2, 0, 1.8496327224946734, 0.0, 225.19429, 94.158463, 313.231079, 1.676202, 1.523866, 4.354014, -23.2935365962, -6.07976158121, 70.1161381229, 1.52889024158, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886829_1629887126_86_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top left",
+                "facing_direction : facing me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, facing me, and partially occluded, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7472990240140414, 78.082581, 171.015335, 157.442917, 233.179428, 1.656448, 1.771084, 4.340186, -28.6345643784, -10.6032689163, 94.3190922635, 1.45254967053, 'black']",
+                "['car', 0, 1, 1.6945690266176026, 382.347198, 176.915146, 453.626007, 227.565888, 1.271776, 1.786514, 4.303741, -18.1308170012, -10.5980342241, 92.7502806782, 1.50152345596, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

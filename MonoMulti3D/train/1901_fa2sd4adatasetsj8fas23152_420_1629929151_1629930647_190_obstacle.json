@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_190_obstacle.json",
+            "public_properties": [
+                "width : 2.3 to 2.7 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 2.3 to 2.7 meters.",
+            "label_3": [
+                "['van', 0, 0, 2.8919118637006354, 1210.082886, 201.77684, 1392.049683, 285.052826, 1.794265, 2.499184, 4.580906, 8.74176097934, -7.03312918216, 61.7855186566, 3.03246454581, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_190_obstacle.json",
+            "public_properties": [
+                "height : 2.9 to 3.3 m",
+                "facing_direction : facing me",
+                "appearance : white",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are facing me, appear white, and are not occluded, have a height ranging from approximately 2.9 to 3.3 meters.",
+            "label_3": [
+                "['truck', 0, 0, 2.136357958526519, 344.542938, 150.940704, 475.128601, 256.186218, 3.117827, 1.29622, 6.324695, -21.3993083676, -10.2916535354, 81.3454504916, 1.87911919869, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_190_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : white",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are white in appearance and facing me, have a width of approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['van', 0, 1, 1.659038301076656, 794.946655, 115.974007, 837.800598, 170.578141, 2.237444, 1.587915, 5.529584, -8.75200736401, -17.8418139677, 110.789232923, 1.58020510286, 'white']",
+                "['van', 0, 0, 1.6431598953149984, 747.833801, 155.298279, 800.114013, 223.462952, 2.06574, 1.551661, 5.546703, -8.44890682795, -12.0162207694, 86.1058343728, 1.54535064564, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_137_obstacle.json",
+            "public_properties": [
+                "height : 1.4 to 1.8 m",
+                "objectName : car",
+                "occlusion : partially occluded",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are cars partially occluded and facing me, have a height ranging approximately from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8260743544930995, 0.0, 229.150085, 93.732742, 304.111206, 1.405144, 1.429141, 3.87344, -23.0635629174, -6.24085737951, 69.8254443569, 1.50705345655, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_137_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are side facing me, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, -0.029015701307533504, 90.301262, 358.743408, 407.117912, 473.67923, 1.310189, 1.890957, 4.795842, -11.4716074924, -1.54362128407, 44.7615694156, -0.27989852132, 'white']",
+                "['car', 1, 1, -0.31048727995457853, 1625.636597, 433.138214, 1919.0, 552.397034, 1.350711, 1.800263, 4.155241, 12.0602119537, -0.261034792783, 40.6725408076, -0.022226418533, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetf328h9k14camera151_420_1629886529_1629886828_137_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing me",
+                "place : top left",
+                "occlusion : partially occluded",
+                "distance : 95.4 m"
+            ],
+            "public_description": "Vehicles, which are facing me, located in the top left, partially occluded, and within approximately 95 meters, have a width ranging from 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8041855794403379, 110.530243, 194.896515, 198.995224, 255.492188, 1.344901, 1.509214, 4.403436, -24.0619659067, -8.7304109821, 82.9140336094, 1.52174019681, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2769.479990,0.000000,960.905566,0,0.000000,2947.348651,558.761143,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008133899,-0.9826922,-0.1850674,7.07717752457"
+        }
+    ]
+]

@@ -1,0 +1,10 @@
+{
+    "public_description": [
+        "Vehicles, which are white cars located approximately within 92.1 meters, have a length ranging from 4.0 to 4.4 meters.",
+        "Vehicles, which are facing me, appear white, and are located within approximately 90 meters, have a width ranging from 1.6 to 2.0 meters.",
+        "Vehicles, which are white in appearance and facing me, have a width of approximately 1.6 to 2.0 meters."
+    ],
+    "test_data": [
+        "car 0 0 1.6236554325062154 661.53772 171.464233 713.578125 218.301025 1.444365 1.828194 4.242042 -12.4616387728 -12.7415914248 90.3488324466 1.4865921816 white"
+    ]
+}

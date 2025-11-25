@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145055_fa2sd4a09S151AIR_420_1626165806_1626166384_103_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "objectName : car",
+                "occlusion : no occluded",
+                "facing_direction : facing me",
+                "distance : 96.4 m"
+            ],
+            "public_description": "Vehicles, which are cars that are not occluded, are facing me and are located within approximately 96.4 meters, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7140922472242694, 690.623596, 214.242386, 743.287964, 259.988342, 1.312217, 1.416324, 4.306101, -9.77120568592, -11.5668462998, 84.3914759215, 1.59882125315, 'black']",
+                "['car', 0, 0, 1.7781363312744263, 545.524231, 213.528229, 603.001465, 256.461457, 1.255063, 1.375091, 4.255305, -15.6554228613, -11.9591617733, 86.3690212197, 1.59882125315, 'black']",
+                "['car', 0, 0, 1.7463012044912682, 616.72467, 211.033615, 674.15863, 260.084228, 1.464336, 1.491968, 4.290423, -12.75240636, -11.7585393789, 85.8409263633, 1.59882125315, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145055_fa2sd4a09S151AIR_420_1626165806_1626166384_103_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are facing me, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7360642380762223, 638.604858, 194.425079, 694.527221, 240.513702, 1.556196, 1.703902, 4.274795, -13.134269957, -13.7125266058, 94.5504351118, 1.59803471155, 'silver-grey']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145055_fa2sd4a09S151AIR_420_1626165806_1626166384_103_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "objectName : car",
+                "appearance : red"
+            ],
+            "public_description": "Vehicles, which are red cars, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4307055026018736, 545.607849, 582.755249, 748.067383, 774.892151, 0.857238, 1.593601, 4.42763, -3.48006242532, 1.43576286268, 24.2160164947, -1.57343739524, 'red']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

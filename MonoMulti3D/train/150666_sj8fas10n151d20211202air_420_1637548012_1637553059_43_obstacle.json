@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637548012_1637553059_43_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "objectName : car",
+                "place : top left",
+                "appearance : black",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are black cars located in the top left of the scene and facing me, have a width of approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.6458057312022927, 574.820007, 194.800674, 636.808532, 247.916595, 1.501794, 1.895314, 4.203977, -13.2455391862, -10.6385339962, 99.1930783849, 1.51305812553, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637548012_1637553059_43_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "facing_direction : facing away from me",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are facing away from me and partially occluded, have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['van', 0, 1, -1.5442408669585916, 802.362732, 110.567322, 837.891357, 152.215378, 2.481005, 2.300046, 4.446911, -10.5812535187, -26.2423394701, 189.065141005, -1.60014872283, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "150666_sj8fas10n151d20211202air_420_1637548012_1637553059_43_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "place : top right",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are located in the top right of the scene and are partially occluded, have lengths ranging from approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.4799949750487946, 1534.993652, 175.64537, 1589.46521, 213.715393, 1.343233, 1.952712, 4.327701, 26.4743247056, -14.71534746, 124.233156566, 1.68995621531, 'blue']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2752.931514,0.000000,974.256137,0,0.000000,2933.382825,557.770655,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.01587107,-0.9847999,-0.1729661,6.89232635498"
+        }
+    ]
+]

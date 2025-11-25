@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_42_obstacle.json",
+            "public_properties": [
+                "length : 10.1 to 10.5 m",
+                "distance : 134.6 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are approximately 134.6 meters away and have a white appearance, range in length from 10.1 to 10.5 meters.",
+            "label_3": [
+                "['truck', 2, 0, -1.4662213739149275, 165.680115, 633.842529, 1049.500977, 1079.0, 2.632702, 2.682238, 10.346872, -1.0147411813, 4.14711861756, 12.2001540255, -1.54920482268, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_42_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "occlusion : no occluded",
+                "place : top right",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded, located in the top right of the scene, and facing sideways towards me, have a width ranging approximately from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.6702860903192853, 1887.881226, 305.140411, 1919.0, 349.784393, 0.875608, 1.846434, 3.97804, 26.6020690557, -5.64066665142, 57.4239009933, 3.10411033002, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67992_fa2sd4adatasetfa2sd4a09151_420_1626165236_1626165684_42_obstacle.json",
+            "public_properties": [
+                "width : 2.5 to 2.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 2.5 to 2.9 meters, are present in the scene.",
+            "label_3": [
+                "['truck', 2, 0, -1.4662213739149275, 165.680115, 633.842529, 1049.500977, 1079.0, 2.632702, 2.682238, 10.346872, -1.0147411813, 4.14711861756, 12.2001540255, -1.54920482268, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

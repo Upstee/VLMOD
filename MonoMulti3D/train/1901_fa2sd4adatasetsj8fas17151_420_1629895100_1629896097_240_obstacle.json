@@ -1,0 +1,50 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_240_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 25.3 m",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are approximately 25 meters away and facing away from me, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4356336560233331, 248.434296, 727.033752, 509.90976, 953.239257, 0.68841, 1.610042, 4.229103, -5.38132430548, 2.52463846414, 23.8310211707, -1.65772058771, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_240_obstacle.json",
+            "public_properties": [
+                "height : 0.5 to 0.9 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a height ranging from approximately 0.5 to 0.9 meters, are present in the scene.",
+            "label_3": [
+                "['car', 0, 0, -1.4356336560233331, 248.434296, 727.033752, 509.90976, 953.239257, 0.68841, 1.610042, 4.229103, -5.38132430548, 2.52463846414, 23.8310211707, -1.65772058771, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629895100_1629896097_240_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "appearance : white",
+                "facing_direction : facing away from me",
+                "objectName : car",
+                "distance : 25.3 m"
+            ],
+            "public_description": "Vehicles, which are white cars facing away from me and located approximately within 25 meters, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.4356336560233331, 248.434296, 727.033752, 509.90976, 953.239257, 0.68841, 1.610042, 4.229103, -5.38132430548, 2.52463846414, 23.8310211707, -1.65772058771, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

@@ -1,0 +1,47 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_133_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.5576867876157285, 1302.769043, 422.645477, 1590.106934, 538.37268, 1.223319, 1.761324, 4.090763, 7.69174590046, -0.848832964823, 34.9103495204, -0.340823143522, 'white']",
+                "['car', 0, 1, 2.9365573139341175, 1281.675293, 362.350372, 1537.063355, 448.051605, 1.096169, 1.919205, 4.350008, 8.32164931759, -2.46863931577, 41.0610210913, 3.13651446444, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_133_obstacle.json",
+            "public_properties": [
+                "length : 3.9 to 4.3 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a length of approximately 3.9 to 4.3 meters.",
+            "label_3": [
+                "['car', 0, 1, -0.5576867876157285, 1302.769043, 422.645477, 1590.106934, 538.37268, 1.223319, 1.761324, 4.090763, 7.69174590046, -0.848832964823, 34.9103495204, -0.340823143522, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "151276_sj8fas20n151d202112093dair_420_1637212148_1637213653_133_obstacle.json",
+            "public_properties": [
+                "length : 10.7 to 11.1 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a length ranging from approximately 10.7 to 11.1 meters, are present in the scene.",
+            "label_3": [
+                "['bus', 0, 0, 1.6685439574392118, 863.764404, 57.129082, 918.260742, 117.092469, 3.412869, 2.737259, 10.855721, -5.02481225654, -30.3479375513, 152.583315101, 1.63562425727, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.325677,0.000000,963.115065,0,0.000000,2322.860657,574.666108,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02307174,-0.9706346,-0.2394496,7.36359977722"
+        }
+    ]
+]

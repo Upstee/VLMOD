@@ -1,0 +1,55 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_292_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "appearance : black",
+                "place : top left",
+                "objectName : car",
+                "occlusion : partially occluded"
+            ],
+            "public_description": "Vehicles, which are black in appearance, located at the top left of the scene, partially occluded, and identified as cars, have a length ranging approximately from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.7642979541830155, 102.808754, 212.347672, 193.918457, 276.061402, 1.500468, 1.867574, 4.23183, -26.8190470447, -8.39313778633, 85.6762519555, 1.46093233257, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_292_obstacle.json",
+            "public_properties": [
+                "height : 1.0 to 1.4 m",
+                "facing_direction : facing away from me",
+                "occlusion : no occluded",
+                "distance : 20.8 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are facing away from me, not occluded, and located within approximately 20.8 meters, are cars with a height ranging from 1.0 to 1.4 meters.",
+            "label_3": [
+                "['car', 2, 0, 4.5635091783692925, 1073.77832, 834.793457, 1422.968628, 1079.0, 1.230764, 1.874355, 4.261978, 1.54311027986, 3.67492750807, 20.4064350899, 4.63898434344, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas17151_420_1629897100_1629898100_292_obstacle.json",
+            "public_properties": [
+                "height : 1.6 to 2.0 m",
+                "objectName : car",
+                "distance : 95.6 m",
+                "appearance : yellow-orange",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are cars with a yellow-orange appearance and are facing away from me at a distance of approximately 95 meters, have a height ranging from 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 4.330187596169378, 952.431091, 219.172562, 1045.02832, 296.3331, 1.815332, 1.123938, 4.720561, -0.629509991008, -7.73339493133, 84.5135127627, 4.32273910268, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2770.332815,0.000000,1017.598458,0,0.000000,2953.270275,558.767893,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.02902744,-0.9845373,-0.172753,7.01172065735"
+        }
+    ]
+]

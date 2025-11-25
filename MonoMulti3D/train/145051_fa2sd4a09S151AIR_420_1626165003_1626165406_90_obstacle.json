@@ -1,0 +1,52 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_90_obstacle.json",
+            "public_properties": [
+                "height : 1.3 to 1.7 m",
+                "facing_direction : side facing me",
+                "place : top right",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are side facing me and located at the top right of the scene, are cars with a height ranging approximately from 1.3 to 1.7 meters.",
+            "label_3": [
+                "['car', 0, 1, 0.35315101138446037, 1300.117676, 157.077316, 1381.292359, 188.541046, 1.531889, 1.939125, 4.309972, 22.1558324988, -21.6818114698, 130.21467691, 0.521685497949, 'white']",
+                "['car', 0, 1, 2.7881697808849166, 1599.799683, 286.263184, 1788.806641, 349.492615, 1.336901, 1.806312, 4.260619, 18.9809113464, -5.63362607235, 57.2850856504, 3.10812638162, 'black']",
+                "['car', 0, 1, 2.8024740158864994, 1691.903687, 278.978363, 1872.150391, 339.538361, 1.313014, 2.094826, 4.148952, 22.5431667266, -6.24565899476, 60.6744083749, 3.15821066985, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_90_obstacle.json",
+            "public_properties": [
+                "width : 1.9 to 2.3 m",
+                "facing_direction : side facing me",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are side facing me and have a black appearance, have a width ranging from approximately 1.9 to 2.3 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.8024740158864994, 1691.903687, 278.978363, 1872.150391, 339.538361, 1.313014, 2.094826, 4.148952, 22.5431667266, -6.24565899476, 60.6744083749, 3.15821066985, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145051_fa2sd4a09S151AIR_420_1626165003_1626165406_90_obstacle.json",
+            "public_properties": [
+                "width : 1.6 to 2.0 m",
+                "objectName : car",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black cars, have a width ranging from approximately 1.6 to 2.0 meters.",
+            "label_3": [
+                "['car', 0, 1, 2.7881697808849166, 1599.799683, 286.263184, 1788.806641, 349.492615, 1.336901, 1.806312, 4.260619, 18.9809113464, -5.63362607235, 57.2850856504, 3.10812638162, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

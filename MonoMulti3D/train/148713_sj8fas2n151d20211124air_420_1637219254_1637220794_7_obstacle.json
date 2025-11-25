@@ -1,0 +1,53 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "148713_sj8fas2n151d20211124air_420_1637219254_1637220794_7_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : no occluded",
+                "place : top left",
+                "appearance : black",
+                "facing_direction : facing me"
+            ],
+            "public_description": "Vehicles, which are not occluded, located at the top left of the scene, have a black appearance, and are facing me, have a width ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7837707291093359, 211.058167, 79.545418, 279.185395, 126.510246, 1.299575, 1.510233, 4.235415, -26.8083106036, -14.9159715888, 102.388190395, 1.52768921278, 'black']",
+                "['car', 0, 0, 1.8076093287984871, 128.802048, 164.751251, 234.208054, 240.945389, 1.221215, 1.361135, 4.23982, -18.5158613631, -7.1048286544, 65.1479783629, 1.53069878314, 'black']",
+                "['car', 0, 0, 1.6951371460003053, 499.469574, 63.587772, 553.991943, 106.839401, 1.300098, 1.571686, 4.213706, -17.5428315839, -16.6628440033, 109.543180066, 1.53634015913, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "148713_sj8fas2n151d20211124air_420_1637219254_1637220794_7_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a length ranging from approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.6979776289405635, 865.113281, 48.996716, 910.018677, 88.946167, 1.362403, 1.899083, 4.279041, -3.67750009147, -19.3250233576, 122.335882008, 4.66792599639, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "148713_sj8fas2n151d20211124air_420_1637219254_1637220794_7_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 82.1 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located approximately 80 meters away in the top left area, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 1, 1.8351813568519908, 124.534805, 131.805618, 215.180969, 192.298706, 1.170927, 1.289585, 4.260409, -22.2010900888, -9.57404853262, 76.891915622, 1.55409476321, 'black']",
+                "['car', 0, 0, 1.8076093287984871, 128.802048, 164.751251, 234.208054, 240.945389, 1.221215, 1.361135, 4.23982, -18.5158613631, -7.1048286544, 65.1479783629, 1.53069878314, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2763.176803,0.000000,970.573255,0,0.000000,2946.604873,550.709977,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.01091203,-0.9771157,-0.2124285,7.0043797493"
+        }
+    ]
+]

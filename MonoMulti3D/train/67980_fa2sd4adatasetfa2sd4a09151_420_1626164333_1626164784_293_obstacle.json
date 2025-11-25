@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_293_obstacle.json",
+            "public_properties": [
+                "length : 4.2 to 4.6 m",
+                "distance : 45.1 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 45 meters, have lengths ranging from 4.2 to 4.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.2777343329508068, 244.059998, 330.668152, 509.133667, 456.210785, 1.936522, 1.912095, 4.427029, -11.2356910941, -2.27658309521, 41.6319702595, 0.0141331177396, 'black']",
+                "['car', 0, 0, -1.5636880521556995, 824.854492, 616.055298, 1008.065918, 802.147095, 0.697277, 1.76036, 4.274304, -0.553353479179, 1.61613976164, 23.1461669305, -1.58759041559, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_293_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "distance : 43.2 m",
+                "objectName : car",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white cars located approximately within 43.2 meters, have a width ranging from 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5636880521556995, 824.854492, 616.055298, 1008.065918, 802.147095, 0.697277, 1.76036, 4.274304, -0.553353479179, 1.61613976164, 23.1461669305, -1.58759041559, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "67980_fa2sd4adatasetfa2sd4a09151_420_1626164333_1626164784_293_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "occlusion : no occluded",
+                "facing_direction : side facing me",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are not occluded and are side facing me, are cars that have a length of approximately 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 0.2777343329508068, 244.059998, 330.668152, 509.133667, 456.210785, 1.936522, 1.912095, 4.427029, -11.2356910941, -2.27658309521, 41.6319702595, 0.0141331177396, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2175.553931,0.000000,969.822873,0,0.000000,2320.125728,572.754040,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.0087356,-0.9774061,-0.2111897,6.71750974655"
+        }
+    ]
+]

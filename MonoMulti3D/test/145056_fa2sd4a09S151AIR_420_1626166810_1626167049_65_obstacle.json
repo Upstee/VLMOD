@@ -1,0 +1,13 @@
+{
+    "public_description": [
+        "Vehicles, which are approximately 77.0 meters away, facing me, and identified as cars, have a width ranging from 1.8 to 2.2 meters.",
+        "Vehicles, which are white in appearance, have a length of approximately 4.1 to 4.5 meters.",
+        "Vehicles, which are not occluded and located within approximately 62 meters, have a height ranging from 0.9 to 1.3 meters."
+    ],
+    "test_data": [
+        "car 0 0 1.632953635668984 588.092346 226.582626 652.441528 277.825744 1.300555 1.906507 4.273136 -12.0625305635 -9.78234063979 75.3920865417 1.47430100253 black",
+        "car 0 0 4.348850368599675 458.23111 336.844574 591.697205 420.347351 1.097055 1.376312 4.266168 -9.63199459592 -3.42430009718 47.0057588868 4.14673723412 white",
+        "van 0 0 3.916266208015 157.495346 258.677429 331.435425 339.53244 1.635673 2.034644 4.082254 -19.4499040905 -6.1099562321 58.5126186506 3.59535112319 silver-grey",
+        "car 0 0 -0.9658121926672438 1673.847168 441.524475 1913.297852 564.347351 1.20602 1.875647 3.367823 13.0278423713 -0.488305806602 34.5409023249 -0.605139141835 white"
+    ]
+}

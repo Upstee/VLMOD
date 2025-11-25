@@ -1,0 +1,51 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_36_obstacle.json",
+            "public_properties": [
+                "width : 1.7 to 2.1 m",
+                "occlusion : no occluded",
+                "appearance : white",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles, which are not occluded, white in appearance, and facing away from me, have a width ranging approximately from 1.7 to 2.1 meters.",
+            "label_3": [
+                "['car', 0, 0, -1.5404108748907188, 860.999817, 341.666412, 954.065308, 426.467895, 1.118758, 1.866693, 4.212678, -0.663629131838, -3.18781726224, 47.0662405889, -1.55450983735, 'white']",
+                "['car', 0, 0, 4.70824583657298, 832.579285, 254.248947, 899.39032, 314.605774, 1.22771, 1.891905, 4.255476, -2.20233552275, -7.24378042239, 64.4436583503, 4.67408454269, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_36_obstacle.json",
+            "public_properties": [
+                "width : 1.2 to 1.6 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are not occluded and have a width ranging from approximately 1.2 to 1.6 meters, are present in the scene.",
+            "label_3": [
+                "['van', 0, 0, 4.482351406652267, 1322.179321, 632.79303, 1565.195923, 894.286377, 1.225093, 1.402658, 4.571869, 5.11311061487, 2.39410849426, 22.8886806222, 4.70213324381, 'white']",
+                "['car', 0, 0, 1.847638543330569, 240.413116, 230.032455, 327.595245, 293.522399, 1.458185, 1.419044, 4.27634, -20.43343098, -8.2554208616, 68.2618986462, 1.55678851641, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1679_fa2sd4adatasetNorth151_420_1616056009_1616056314_36_obstacle.json",
+            "public_properties": [
+                "width : 1.1 to 1.5 m",
+                "appearance : white"
+            ],
+            "public_description": "Vehicles, which are white in appearance, have a width ranging from approximately 1.1 to 1.5 meters.",
+            "label_3": [
+                "['van', 0, 0, 4.482351406652267, 1322.179321, 632.79303, 1565.195923, 894.286377, 1.225093, 1.402658, 4.571869, 5.11311061487, 2.39410849426, 22.8886806222, 4.70213324381, 'white']",
+                "['car', 0, 0, 1.847638543330569, 240.413116, 230.032455, 327.595245, 293.522399, 1.458185, 1.419044, 4.27634, -20.43343098, -8.2554208616, 68.2618986462, 1.55678851641, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

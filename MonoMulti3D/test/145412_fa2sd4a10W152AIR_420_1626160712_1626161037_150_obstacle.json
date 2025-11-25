@@ -1,0 +1,12 @@
+{
+    "public_description": [
+        "Vehicles, which are cars and are not occluded, have a width ranging from approximately 1.9 to 2.3 meters.",
+        "Vehicles, which are approximately within 160 meters and have a black appearance, range in length from 4.5 to 4.9 meters.",
+        "Vehicles, which are identified as cars, have a length of approximately 4.0 to 4.4 meters."
+    ],
+    "test_data": [
+        "car 0 0 1.7991493236990175 245.64415 284.559723 346.177063 361.664185 1.303211 1.318184 4.156378 -15.7979769476 -4.82036066165 64.0747231615 1.55741513845 yellow-orange",
+        "car 0 0 -1.553768055540939 839.398315 149.654037 872.632263 179.136032 1.416777 1.82624 4.209461 -6.92819535504 -21.3260888409 158.250888423 -1.59751993679 black",
+        "car 1 0 -0.7702966491313554 1790.752319 389.936951 1919.0 561.545472 1.868026 2.119905 4.687135 14.778457376 -0.48145090403 41.245264786 -0.426240845862 black"
+    ]
+}

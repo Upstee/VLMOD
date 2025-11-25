@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_165_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "place : top",
+                "facing_direction : facing away from me"
+            ],
+            "public_description": "Vehicles which are located at the top and facing away from me, have a length of approximately 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.618504777176581, 946.075378, 206.715439, 1010.285949, 258.852844, 1.185686, 1.701703, 4.209439, -0.41556110476, -8.98410404126, 72.0771268663, 4.6127393351, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_165_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "place : top"
+            ],
+            "public_description": "Vehicles, which are located at the top of the scene, have a width ranging from approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.618504777176581, 946.075378, 206.715439, 1010.285949, 258.852844, 1.185686, 1.701703, 4.209439, -0.41556110476, -8.98410404126, 72.0771268663, 4.6127393351, 'white']",
+                "['van', 0, 0, -1.5517743399273434, 886.34845, 259.819519, 959.753907, 358.024475, 1.572375, 1.572161, 4.505933, -1.51470676597, -4.37942299754, 51.2470826984, -1.58132267377, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629927609_1629929146_165_obstacle.json",
+            "public_properties": [
+                "length : 4.3 to 4.7 m",
+                "objectName : van"
+            ],
+            "public_description": "Vehicles, which are vans, have a length of approximately 4.3 to 4.7 meters.",
+            "label_3": [
+                "['van', 0, 0, -1.5517743399273434, 886.34845, 259.819519, 959.753907, 358.024475, 1.572375, 1.572161, 4.505933, -1.51470676597, -4.37942299754, 51.2470826984, -1.58132267377, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

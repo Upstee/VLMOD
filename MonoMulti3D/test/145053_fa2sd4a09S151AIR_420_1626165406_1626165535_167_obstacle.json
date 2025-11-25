@@ -1,0 +1,11 @@
+{
+    "public_description": [
+        "Vehicles, which are not occluded, located in the top left of the scene, and have a white appearance, have a width ranging approximately from 2.4 to 2.8 meters.",
+        "Vehicles, which are located in the top left area of the scene and identified as trucks, have lengths ranging approximately from 4.5 to 4.9 meters.",
+        "Vehicles, which are trucks located approximately 134.3 meters away in the top left area and are side-facing me, have a height ranging from 2.8 to 3.2 meters."
+    ],
+    "test_data": [
+        "truck 0 0 3.9700782744356493 256.653839 209.545715 473.533539 359.244171 3.046924 2.61903 4.729255 -15.2243799284 -5.38191282801 55.0819564509 3.70041556281 white",
+        "car 0 1 0.2927411380630439 1298.85022 155.691223 1370.790161 188.144882 1.618221 1.865632 3.801409 21.8826528658 -21.7650165198 130.66811355 0.458668833058 white"
+    ]
+}

@@ -1,0 +1,48 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_133_obstacle.json",
+            "public_properties": [
+                "length : 4.6 to 5.0 m",
+                "appearance : black"
+            ],
+            "public_description": "Vehicles, which are black in appearance, have a length of approximately 4.6 to 5.0 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.277489819915598, 305.943054, 413.34256, 514.572937, 531.038513, 1.012739, 1.454231, 4.754796, -8.82805231351, -1.03836911913, 36.207277044, 4.03833618742, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_133_obstacle.json",
+            "public_properties": [
+                "height : 0.8 to 1.2 m",
+                "appearance : black",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are black cars, have a height ranging from approximately 0.8 to 1.2 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.277489819915598, 305.943054, 413.34256, 514.572937, 531.038513, 1.012739, 1.454231, 4.754796, -8.82805231351, -1.03836911913, 36.207277044, 4.03833618742, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1632_fa2sd4a11North151_420_1613724070_1613731267_133_obstacle.json",
+            "public_properties": [
+                "length : 3.7 to 4.1 m",
+                "appearance : yellow-orange",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles, which are yellow-orange in appearance and side facing me, have a length of approximately 3.7 to 4.1 meters.",
+            "label_3": [
+                "['van', 0, 1, 0.39186330387187823, 74.820435, 126.130905, 161.485001, 169.178512, 2.189743, 2.526129, 3.864792, -47.5224261851, -21.6981175808, 126.479787501, 0.0324515704506, 'yellow-orange']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2183.375019,0.000000,940.590363,0,0.000000,2329.297332,567.568513,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.008187128,-0.975265,-0.2208872,7.23388195038"
+        }
+    ]
+]

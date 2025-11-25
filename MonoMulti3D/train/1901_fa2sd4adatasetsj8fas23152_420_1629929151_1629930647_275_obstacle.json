@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_275_obstacle.json",
+            "public_properties": [
+                "height : 1.2 to 1.6 m",
+                "place : top right",
+                "facing_direction : side facing me"
+            ],
+            "public_description": "Vehicles located at the top right of the scene, which are side facing me, have a height ranging approximately from 1.2 to 1.6 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7135999467761387, 1661.873291, 202.083923, 1838.839844, 267.628967, 1.438828, 1.81637, 4.38406, 21.815067033, -7.57468699724, 62.8968659121, 3.04745568948, 'black']",
+                "['car', 1, 1, 2.6349740322272357, 1781.919922, 186.323822, 1919.0, 246.257095, 1.420087, 1.940736, 3.333577, 26.1796936337, -8.60082318384, 66.5982868179, 3.00951680917, 'black']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_275_obstacle.json",
+            "public_properties": [
+                "length : 4.0 to 4.4 m",
+                "distance : 85.8 m"
+            ],
+            "public_description": "Vehicles, which are located within approximately 85.8 meters, have lengths ranging from 4.0 to 4.4 meters.",
+            "label_3": [
+                "['car', 0, 0, 2.7135999467761387, 1661.873291, 202.083923, 1838.839844, 267.628967, 1.438828, 1.81637, 4.38406, 21.815067033, -7.57468699724, 62.8968659121, 3.04745568948, 'black']",
+                "['car', 0, 0, 1.6231691613013357, 738.264954, 182.421692, 794.154969, 226.430512, 1.213766, 1.875618, 4.183734, -8.62265348861, -11.6467557308, 84.5458429132, 1.5215326748, 'white']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "1901_fa2sd4adatasetsj8fas23152_420_1629929151_1629930647_275_obstacle.json",
+            "public_properties": [
+                "length : 3.1 to 3.5 m",
+                "objectName : car"
+            ],
+            "public_description": "Vehicles, which are cars, have a length of approximately 3.1 to 3.5 meters.",
+            "label_3": [
+                "['car', 1, 1, 2.6349740322272357, 1781.919922, 186.323822, 1919.0, 246.257095, 1.420087, 1.940736, 3.333577, 26.1796936337, -8.60082318384, 66.5982868179, 3.00951680917, 'black']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2184.084907,0.000000,990.488434,0,0.000000,2330.131664,541.755886,0,0.000000,0.000000,1.000000,0",
+            "denorm": "-0.02834169,-0.9742889,-0.2235133,7.50889968872"
+        }
+    ]
+]

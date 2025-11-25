@@ -1,0 +1,49 @@
+[
+    [
+        {
+            "ann_id": 0,
+            "image_file_name": "145409_fa2sd4a10W152AIR_420_1626159838_1626160089_268_obstacle.json",
+            "public_properties": [
+                "length : 4.1 to 4.5 m",
+                "distance : 53.2 m",
+                "occlusion : no occluded"
+            ],
+            "public_description": "Vehicles, which are approximately within 53.2 meters and not occluded, have lengths ranging from 4.1 to 4.5 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.675302110681105, 915.335571, 675.472107, 1124.698852, 906.398377, 0.894967, 1.70068, 4.269323, 0.308366729027, 2.2023150086, 24.7019194268, 4.68778497514, 'yellow-orange']",
+                "['car', 0, 0, -1.316371067200877, 62.307404, 791.61499, 392.305817, 1056.343872, 0.656391, 1.337558, 4.182486, -5.48707937928, 2.70980724435, 20.6557268077, -1.57601887333, 'white']"
+            ]
+        },
+        {
+            "ann_id": 1,
+            "image_file_name": "145409_fa2sd4a10W152AIR_420_1626159838_1626160089_268_obstacle.json",
+            "public_properties": [
+                "width : 1.4 to 1.8 m",
+                "place : top left"
+            ],
+            "public_description": "Vehicles, which are located in the top left of the scene, have a width ranging from approximately 1.4 to 1.8 meters.",
+            "label_3": [
+                "['car', 0, 0, 1.7701607058395121, 237.421356, 171.94957, 299.701721, 227.520478, 1.933496, 1.627488, 4.163105, -29.2708632071, -13.5280762125, 113.913292484, 1.51864469879, 'black']"
+            ]
+        },
+        {
+            "ann_id": 2,
+            "image_file_name": "145409_fa2sd4a10W152AIR_420_1626159838_1626160089_268_obstacle.json",
+            "public_properties": [
+                "width : 1.5 to 1.9 m",
+                "facing_direction : facing away from me",
+                "place : top"
+            ],
+            "public_description": "Vehicles facing away from me, which are located at the top, have a width of approximately 1.5 to 1.9 meters.",
+            "label_3": [
+                "['car', 0, 0, 4.018123397912456, 1192.80188, 289.600098, 1364.756348, 363.790161, 1.248572, 1.769541, 4.250313, 7.1745899595, -4.91524539919, 65.8006971421, 4.12672952627, 'white']"
+            ]
+        }
+    ],
+    [
+        {
+            "calib": "2749.350722,0.000000,976.724157,0,0.000000,2927.299584,571.917150,0,0.000000,0.000000,1.000000,0",
+            "denorm": "0.006244496,-0.9844581,-0.1755085,6.67366790771"
+        }
+    ]
+]
